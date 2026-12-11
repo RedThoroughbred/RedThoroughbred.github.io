@@ -392,16 +392,15 @@ pre.copy{white-space:pre-wrap;background:var(--s1);border:1px solid var(--line);
   .doorway a{transition:none}
 }
 
-/* The app's icon above the hero, and "Coming soon" as a badge of our own (Apple's badge waits for
-   the store page: its rules allow it only once the app, or a pre-order, is live). */
+/* The app's icon above the hero, and Apple's "Download on the App Store" badge now the store page is live:
+   the white badge on the dark theme, the black one on the light theme (it follows the header's toggle).
+   Apple asks for clear space of a quarter of the badge's height around it. */
 .hero .appicon{display:block;width:104px;height:104px;margin:0 auto 18px;filter:drop-shadow(0 10px 28px rgba(255,120,80,.28))}
-.storebadge{display:inline-flex;align-items:center;gap:12px;padding:8px 20px 8px 9px;border-radius:16px;border:1.5px solid transparent;
-  background:linear-gradient(var(--s1),var(--s1)) padding-box,conic-gradient(from 210deg,#ff8a3d,#ff4f7b,#a86bff,#40c4ff,#ffb547,#ff8a3d) border-box;
-  color:var(--t1);text-decoration:none;cursor:default;box-shadow:0 6px 24px rgba(0,0,0,.18)}
-.storebadge img{width:42px;height:42px;border-radius:10px;flex:none}
-.storebadge .l{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15;text-align:left}
-.storebadge small{font:500 12px var(--display);color:var(--t2);letter-spacing:.01em}
-.storebadge b{font:650 18px var(--display);letter-spacing:-.01em}
+.appstore{display:inline-flex;align-self:center;margin:0 4px;border-radius:9px;line-height:0}
+.appstore img{display:block;height:52px;width:auto}
+.appstore .on-light{display:none}
+:root[data-theme="light"] .appstore .on-light{display:block}:root[data-theme="light"] .appstore .on-dark{display:none}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .appstore .on-light{display:block}:root:not([data-theme="dark"]) .appstore .on-dark{display:none}}
 
 /* See it play: the store's films, phone-shaped, autoplaying muted in view; a tap for sound. */
 .films{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
