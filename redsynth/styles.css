@@ -363,7 +363,7 @@ pre.copy{white-space:pre-wrap;background:var(--s1);border:1px solid var(--line);
   .doorway{grid-template-columns:minmax(0,1fr)}
   .roles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .doc{grid-template-columns:minmax(0,1fr);gap:0;padding-top:20px}
-  .toc{position:static;max-height:none;border:1px solid var(--line);border-radius:14px;background:var(--s1);padding:12px;margin-bottom:28px}
+  .toc{position:static;max-height:none;border:1px solid var(--line);border-radius:14px;background:var(--s1);padding:12px;order:2;margin-top:36px}
   .toc a.sub{display:none}
   .strip{grid-auto-columns:82%}
   section{padding-top:68px}
