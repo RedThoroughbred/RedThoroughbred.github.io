@@ -1,0 +1,44 @@
+# RedSynth Pad
+
+> RedSynth Pad turns a photo into a synthesizer you play with your fingers, on iPhone, iPad and Mac, and loads as an AUv3 Audio Unit instrument (checked in GarageBand and Logic Pro on the Mac). $9.99 once for all three, no subscription, no account, no data collected, no network access.
+
+- Platforms: iOS 18 or later (iPhone), iPadOS 18 or later, macOS 15 or later on Apple silicon. App Store: https://apps.apple.com/app/id6834988862 . $9.99 once, Universal Purchase, Family Sharing, no in-app purchases.
+- A photo plays three ways: Scan (a line reads it as a wave), Strike (one photo as one of seven instruments: a ringing object, a plucked string, a ladder bass, a clean lead, a bowed string, an organ or a breathy flute) and Space (two or three photos as a 3D block). The photo picks the instrument from twelve measures; you can pick another.
+- The pad has seven modes: Lanes, Chords, Drums, Photo, Touch FX, Loops, Samples. Four knobs under it: Tone, Space, Grit, Wobble. Sculpt paints on a photo or into a space.
+- The synth: 16 voices, 144 built-in sounds, nine synthesized drums, a 16-slot sampler, six effects. Edit shows 176 controls on six pages; the Audio Unit exposes 177 parameters.
+- Play it with touch, Apple Pencil (iPad), a Mac trackpad with Force Touch, or a MIDI/MPE keyboard.
+- Privacy: no data collected, no account, no analytics, no ads, no network access. Photos stay on the device.
+- Not in the app: AI features, Siri or Shortcuts actions. An AI can still help you learn it, plan sounds and sessions, and play it over MIDI (see Things you can do).
+
+## Docs
+
+- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/llms-full.txt): all 9 pages below, joined
+- [RedSynth Pad](https://redthoroughbred.github.io/redsynth/index.md): what the app is, the seven instruments, the pad, the Mac and GarageBand, in one page
+- [How RedSynth Pad turns a photo into an instrument](https://redthoroughbred.github.io/redsynth/how.md): step by step: rows become waves, the strike, the sing, the vowel, shimmer, the seven instruments, Space and Sculpt
+- [Things you can do with RedSynth Pad](https://redthoroughbred.github.io/redsynth/ideas.md): ideas with ready prompts to paste into an AI assistant, and four ways to use AI with the app
+- [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.md): tap Photo, choose a picture, play it: what the app does with it
+- [A photo as an instrument in Logic Pro or GarageBand](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.md): load the Audio Unit on a Software Instrument track, give it a photo, play, save and automate
+- [Watch RedSynth Pad being played](https://redthoroughbred.github.io/redsynth/watch.md): short films, each with what it shows
+- [RedSynth Pad support](https://redthoroughbred.github.io/redsynth/support.md): what you need, quick fixes and how to reach the developer
+- [RedSynth Pad privacy](https://redthoroughbred.github.io/redsynth/privacy.md): no data collected, no account, no network access
+- [RedSynth Pad press kit](https://redthoroughbred.github.io/redsynth/press.md): the pitch and every key fact in one table
+
+## The guide
+
+- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/guide/llms-full.txt): all 11 pages below, joined
+- [The RedSynth Pad guide: start here](https://redthoroughbred.github.io/redsynth/guide/index.md): first launch to first sound in five minutes
+- [Help & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.md): 35 short how-tos, from your first photo to loops, samples, spaces and GarageBand
+- [The pad](https://redthoroughbred.github.io/redsynth/guide/pad.md): seven modes, the key, the pad's colours, touch, trackpad and Pencil, loops and samples
+- [The photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.md): getting a photo in, what it becomes, the seven instruments, the scan line, Play view
+- [Sounds and the synth](https://redthoroughbred.github.io/redsynth/guide/sounds.md): your photo sounds, the 144 built-in sounds, the macros and Edit
+- [Space and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.md): two or three photos as a 3D space; Sculpt, the brush that changes a sound by hand
+- [GarageBand and MIDI](https://redthoroughbred.github.io/redsynth/guide/hosts.md): the Audio Unit, automation, MIDI and MPE controllers
+- [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.md): all 176 controls of Edit, page by page, with ranges and what each does
+- [Try this](https://redthoroughbred.github.io/redsynth/guide/recipes.md): ten recipes, step by step: a beat, your voice chopped, a space, a sound for a friend, GarageBand
+- [Synth basics: what the knobs mean](https://redthoroughbred.github.io/redsynth/guide/basics.md): waves, filters, envelopes, LFOs, oscillators and effects, one idea at a time
+- [Fixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.md): troubleshooting, FAQ, shortcuts and a glossary
+
+## Optional
+
+- [RedSynth Pad on the App Store](https://apps.apple.com/app/id6834988862): the listing
+- [Seth's other apps](https://redthoroughbred.github.io/llms.txt): an index of every app's docs

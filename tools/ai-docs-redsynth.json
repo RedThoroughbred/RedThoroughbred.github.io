@@ -1,0 +1,64 @@
+{
+ "base": "https://redthoroughbred.github.io/redsynth",
+ "root": "../redsynth",
+ "name": "RedSynth Pad",
+ "summary": "RedSynth Pad turns a photo into a synthesizer you play with your fingers, on iPhone, iPad and Mac, and loads as an AUv3 Audio Unit instrument (checked in GarageBand and Logic Pro on the Mac). $9.99 once for all three, no subscription, no account, no data collected, no network access.",
+ "page_note": "Plain-text copy of a RedSynth Pad web page, made for pasting into an AI assistant. Pictures and sound clips are linked by URL; the words are the same as the web page.",
+ "facts": [
+  "- Platforms: iOS 18 or later (iPhone), iPadOS 18 or later, macOS 15 or later on Apple silicon. App Store: https://apps.apple.com/app/id6834988862 . $9.99 once, Universal Purchase, Family Sharing, no in-app purchases.",
+  "- A photo plays three ways: Scan (a line reads it as a wave), Strike (one photo as one of seven instruments: a ringing object, a plucked string, a ladder bass, a clean lead, a bowed string, an organ or a breathy flute) and Space (two or three photos as a 3D block). The photo picks the instrument from twelve measures; you can pick another.",
+  "- The pad has seven modes: Lanes, Chords, Drums, Photo, Touch FX, Loops, Samples. Four knobs under it: Tone, Space, Grit, Wobble. Sculpt paints on a photo or into a space.",
+  "- The synth: 16 voices, 144 built-in sounds, nine synthesized drums, a 16-slot sampler, six effects. Edit shows 176 controls on six pages; the Audio Unit exposes 177 parameters.",
+  "- Play it with touch, Apple Pencil (iPad), a Mac trackpad with Force Touch, or a MIDI/MPE keyboard.",
+  "- Privacy: no data collected, no account, no analytics, no ads, no network access. Photos stay on the device.",
+  "- Not in the app: AI features, Siri or Shortcuts actions. An AI can still help you learn it, plan sounds and sessions, and play it over MIDI (see Things you can do)."
+ ],
+ "prompt": "Read {md}: it is the \"{title}\" page of the docs for {name}, a photo-to-synth app. Use it to answer my questions about {name}, and tell me when the page does not cover something. My question: ",
+ "how_url": "/redsynth/ideas.html#ai",
+ "strip": [
+  "<nav\\b[^>]*>.*?</nav>",
+  "<audio\\b.*?</audio>",
+  "<video\\b.*?</video>"
+ ],
+ "sections": [
+  {
+   "title": "Docs",
+   "full": "llms-full.txt",
+   "pages": [
+    {"file": "index.html", "url": "/", "title": "RedSynth Pad", "desc": "what the app is, the seven instruments, the pad, the Mac and GarageBand, in one page"},
+    {"file": "how.html", "url": "/how.html", "title": "How RedSynth Pad turns a photo into an instrument", "desc": "step by step: rows become waves, the strike, the sing, the vowel, shimmer, the seven instruments, Space and Sculpt"},
+    {"file": "ideas.html", "url": "/ideas.html", "title": "Things you can do with RedSynth Pad", "desc": "ideas with ready prompts to paste into an AI assistant, and four ways to use AI with the app"},
+    {"file": "photo-to-sound.html", "url": "/photo-to-sound.html", "title": "How do I turn a photo into a sound?", "desc": "tap Photo, choose a picture, play it: what the app does with it"},
+    {"file": "photo-instrument-in-logic-pro-or-garageband.html", "url": "/photo-instrument-in-logic-pro-or-garageband.html", "title": "A photo as an instrument in Logic Pro or GarageBand", "desc": "load the Audio Unit on a Software Instrument track, give it a photo, play, save and automate"},
+    {"file": "watch.html", "url": "/watch.html", "title": "Watch RedSynth Pad being played", "desc": "short films, each with what it shows"},
+    {"file": "support.html", "url": "/support.html", "title": "RedSynth Pad support", "desc": "what you need, quick fixes and how to reach the developer"},
+    {"file": "privacy.html", "url": "/privacy.html", "title": "RedSynth Pad privacy", "desc": "no data collected, no account, no network access"},
+    {"file": "press.html", "url": "/press.html", "title": "RedSynth Pad press kit", "desc": "the pitch and every key fact in one table"}
+   ]
+  },
+  {
+   "title": "The guide",
+   "full": "guide/llms-full.txt",
+   "pages": [
+    {"file": "guide/index.html", "url": "/guide/", "title": "The RedSynth Pad guide: start here", "desc": "first launch to first sound in five minutes"},
+    {"file": "guide/howto.html", "url": "/guide/howto.html", "title": "Help & How-To", "desc": "35 short how-tos, from your first photo to loops, samples, spaces and GarageBand"},
+    {"file": "guide/pad.html", "url": "/guide/pad.html", "title": "The pad", "desc": "seven modes, the key, the pad's colours, touch, trackpad and Pencil, loops and samples"},
+    {"file": "guide/photo.html", "url": "/guide/photo.html", "title": "The photo instrument", "desc": "getting a photo in, what it becomes, the seven instruments, the scan line, Play view"},
+    {"file": "guide/sounds.html", "url": "/guide/sounds.html", "title": "Sounds and the synth", "desc": "your photo sounds, the 144 built-in sounds, the macros and Edit"},
+    {"file": "guide/space.html", "url": "/guide/space.html", "title": "Space and Sculpt", "desc": "two or three photos as a 3D space; Sculpt, the brush that changes a sound by hand"},
+    {"file": "guide/hosts.html", "url": "/guide/hosts.html", "title": "GarageBand and MIDI", "desc": "the Audio Unit, automation, MIDI and MPE controllers"},
+    {"file": "guide/knobs.html", "url": "/guide/knobs.html", "title": "Every knob", "desc": "all 176 controls of Edit, page by page, with ranges and what each does"},
+    {"file": "guide/recipes.html", "url": "/guide/recipes.html", "title": "Try this", "desc": "ten recipes, step by step: a beat, your voice chopped, a space, a sound for a friend, GarageBand"},
+    {"file": "guide/basics.html", "url": "/guide/basics.html", "title": "Synth basics: what the knobs mean", "desc": "waves, filters, envelopes, LFOs, oscillators and effects, one idea at a time"},
+    {"file": "guide/help.html", "url": "/guide/help.html", "title": "Fixes, questions, words", "desc": "troubleshooting, FAQ, shortcuts and a glossary"}
+   ]
+  },
+  {
+   "title": "Optional",
+   "links": [
+    {"title": "RedSynth Pad on the App Store", "url": "https://apps.apple.com/app/id6834988862", "desc": "the listing"},
+    {"title": "Seth's other apps", "url": "https://redthoroughbred.github.io/llms.txt", "desc": "an index of every app's docs"}
+   ]
+  }
+ ]
+}

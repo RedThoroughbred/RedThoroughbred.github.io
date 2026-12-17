@@ -518,3 +518,55 @@ article .film video{border:0;border-radius:0}
   ol.firstmin .in>b{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){article h2 .hash{transition:none}}
+
+/* ---- Ask an AI (2026-12-17): the Copy for AI bar on every docs page, made by
+   tools/build-ai-docs.py; the copying is /assets/ai-share.js. ---- */
+.ai-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:18px 0 6px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--s1);max-width:760px}
+.how-hero .ai-share,.hero .ai-share{margin-left:auto;margin-right:auto}
+.ai-share-h{font:600 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--t3);margin-right:4px}
+.ai-btn{display:inline-flex;align-items:center;font:600 14px var(--display);padding:7px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--s2);color:var(--t1);text-decoration:none;cursor:pointer;white-space:nowrap}
+.ai-btn:hover{background:var(--s3)}
+.ai-btn.primary{background:var(--pbg);color:var(--pfg);border-color:transparent}
+.ai-btn.done{background:var(--accent2);color:var(--pfg);border-color:transparent}
+.ai-link{font-size:13.5px;color:var(--t2);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+.ai-link:hover{color:var(--t1)}
+
+/* ---- Things you can do (ideas.html) ---- */
+.ideas-page{max-width:1120px}
+.ideas-page .lede{max-width:760px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:22px 0 8px}
+.way{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--t2);font-size:15px}
+.way .t{display:block;font:600 17px var(--display);color:var(--t1);margin-bottom:6px}
+.way i{font:600 12px var(--mono);font-style:normal;color:var(--accent);display:block;margin-bottom:6px}
+.idea-filter{position:sticky;top:57px;z-index:10;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0;margin:26px 0 6px;background:var(--bg)}
+.idea-filter::-webkit-scrollbar{display:none}
+.idea-filter button{font:600 13.5px var(--display);padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:var(--s1);color:var(--t2);cursor:pointer;white-space:nowrap}
+.idea-filter button[aria-pressed="true"]{background:var(--pbg);color:var(--pfg);border-color:transparent}
+.ideas-cat-h{font-size:24px;margin:40px 0 4px}
+.ideas-cat-h + p{color:var(--t3);margin:0 0 14px;font-size:15px}
+.idea-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:900px){.idea-grid{grid-template-columns:1fr 1fr}}
+.idea{--cat:var(--amber);display:flex;flex-direction:column;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;min-width:0}
+.idea[data-cat="play"]{--cat:var(--teal)}.idea[data-cat="photo"]{--cat:var(--amber)}.idea[data-cat="space"]{--cat:var(--violet)}
+.idea[data-cat="make"]{--cat:var(--pink)}.idea[data-cat="mac"]{--cat:var(--blue)}.idea[data-cat="learn"]{--cat:var(--ember)}.idea[data-cat="ai"]{--cat:var(--rose)}
+.idea-media{background:var(--screen);border-bottom:1px solid var(--line);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.idea-media img,.idea-media video{width:100%;height:100%;object-fit:contain;display:block}
+.idea-media.soon{background:radial-gradient(120% 90% at 30% 20%,color-mix(in srgb,var(--cat) 30%,transparent),transparent 60%),var(--screen);color:var(--t2);font:600 15px var(--display);padding:24px;text-align:center}
+.idea-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.idea .n{font:600 12px var(--mono);color:var(--cat)}
+.idea .tag{display:inline-block;margin-left:8px;font:600 11px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--t3)}
+.idea h3{font-size:20px;line-height:1.2}
+.idea p{margin:0;color:var(--t2);font-size:15.5px}
+.idea ol{margin:0;padding-left:20px;color:var(--t2);font-size:15px}
+.idea ol li{margin-bottom:3px}
+.idea .more{font-size:14px}
+.idea .cap{font-size:13px;color:var(--t3)}
+.prompt{margin-top:4px;border:1px solid var(--line2);border-left:3px solid var(--cat);border-radius:12px;background:var(--s2);padding:10px 12px}
+.prompt-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;font:600 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--t3)}
+.prompt pre{margin:0;white-space:pre-wrap;word-break:break-word;font:13.5px/1.5 var(--mono);color:var(--t1)}
+.prompt mark{background:color-mix(in srgb,var(--cat) 28%,transparent);color:inherit;border-radius:4px;padding:0 2px}
+.prompt .ai-btn{padding:5px 12px;font-size:13px}
+.note-box{border:1px solid var(--line2);border-radius:14px;padding:12px 14px;background:var(--s1);color:var(--t2);font-size:15px;margin:14px 0}
+.idea-fig{order:-1;margin:0;border-bottom:1px solid var(--line)}
+.idea-fig .idea-media{border-bottom:0}
+.idea-fig figcaption{font-size:13px;color:var(--t3);padding:8px 18px 0}
