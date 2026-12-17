@@ -572,3 +572,9 @@ article .film video{border:0;border-radius:0}
 .idea-fig figcaption{font-size:13px;color:var(--t3);padding:8px 18px 0}
 .way mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;border-radius:4px;padding:0 2px}
 .ideas-cat .ideas-cat-h{margin-top:22px}
+
+/* Picture rows on the deep-help pages (2026-12-17) */
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0;align-items:start}
+.shots figure{margin:0}
+.devs li{line-height:1.5}
+main p code,main li code{overflow-wrap:anywhere;word-break:break-all;white-space:normal}
