@@ -47,7 +47,7 @@ On your device, in WattBench's Documents folder (Files app → On My iPhone or O
 
 Is there a subscription?
 
-No. WattBench is \$2.99 on the App Store, with no subscription, account, ads or analytics.
+No. WattBench is \$1.99 on the App Store, with no subscription, account, ads or analytics.
 
 I bought it but don't have an FNB58. Can I get a refund?
 

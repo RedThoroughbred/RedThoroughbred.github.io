@@ -8,7 +8,7 @@ Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-17 · Wa
 
 Live power meter for the FNIRSI FNB58, on your iPhone, iPad and Mac.
 
-Version 2.0 · iPhone, iPad and Mac with Apple silicon · iOS 17 or later · \$2.99, no subscription · Requires an FNB58 with Bluetooth ([FNB58 BT](https://www.fnirsi.com/products/fnb58))
+Version 2.0 · iPhone, iPad and Mac with Apple silicon · iOS 17 or later · \$1.99, no subscription · Requires an FNB58 with Bluetooth ([FNB58 BT](https://www.fnirsi.com/products/fnb58))
 
 **DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.**
 

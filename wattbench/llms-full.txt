@@ -1,6 +1,6 @@
 # WattBench: Docs (all pages)
 
-> WattBench is a live power meter app for the FNIRSI FNB58 USB meter (the Bluetooth model), on iPhone, iPad and Mac with Apple silicon: live volts, amps and watts, recordings, guided tests, two meters, reports, alerts, widgets and Siri. $2.99 once. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
+> WattBench is a live power meter app for the FNIRSI FNB58 USB meter (the Bluetooth model), on iPhone, iPad and Mac with Apple silicon: live volts, amps and watts, recordings, guided tests, two meters, reports, alerts, widgets and Siri. $1.99 once. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
 Index of every page: https://redthoroughbred.github.io/wattbench/llms.txt
 
@@ -14,7 +14,7 @@ Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-17 · Wa
 
 Live power meter for the FNIRSI FNB58, on your iPhone, iPad and Mac.
 
-Version 2.0 · iPhone, iPad and Mac with Apple silicon · iOS 17 or later · \$2.99, no subscription · Requires an FNB58 with Bluetooth ([FNB58 BT](https://www.fnirsi.com/products/fnb58))
+Version 2.0 · iPhone, iPad and Mac with Apple silicon · iOS 17 or later · \$1.99, no subscription · Requires an FNB58 with Bluetooth ([FNB58 BT](https://www.fnirsi.com/products/fnb58))
 
 **DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.**
 
@@ -1208,7 +1208,7 @@ On your device, in WattBench's Documents folder (Files app → On My iPhone or O
 
 Is there a subscription?
 
-No. WattBench is \$2.99 on the App Store, with no subscription, account, ads or analytics.
+No. WattBench is \$1.99 on the App Store, with no subscription, account, ads or analytics.
 
 I bought it but don't have an FNB58. Can I get a refund?
 

@@ -2,11 +2,11 @@
  "base": "https://redthoroughbred.github.io/wattbench",
  "root": "../wattbench",
  "name": "WattBench",
- "summary": "WattBench is a live power meter app for the FNIRSI FNB58 USB meter (the Bluetooth model), on iPhone, iPad and Mac with Apple silicon: live volts, amps and watts, recordings, guided tests, two meters, reports, alerts, widgets and Siri. $2.99 once. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.",
+ "summary": "WattBench is a live power meter app for the FNIRSI FNB58 USB meter (the Bluetooth model), on iPhone, iPad and Mac with Apple silicon: live volts, amps and watts, recordings, guided tests, two meters, reports, alerts, widgets and Siri. $1.99 once. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.",
  "page_note": "Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.",
  "facts": [
   "- DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE. WattBench needs an FNIRSI FNB58 with Bluetooth; without one it only shows demo data.",
-  "- Platforms: WattBench 2.0 on iPhone and iPad (iOS 17 or later) and on Macs with Apple silicon, one purchase. App Store: https://apps.apple.com/app/id6816404264 . $2.99 once, no subscription, no in-app purchases.",
+  "- Platforms: WattBench 2.0 on iPhone and iPad (iOS 17 or later) and on Macs with Apple silicon, one purchase. App Store: https://apps.apple.com/app/id6816404264 . $1.99 once, no subscription, no in-app purchases.",
   "- Tests: Power Bank Capacity, Device Charge, Cable & Charger Check (resistance grades: Excellent up to 150 mΩ, Good up to 300, Fair up to 500, Poor above), Data Cable Check.",
   "- Two meters (a second FNB58): Efficiency, Cable and Compare modes.",
   "- Exports: Copy Summary (one line of text), Spreadsheet (CSV), PDF Report, and a .wattbench file that only WattBench opens. Give an AI the CSV or the PDF.",
