@@ -1376,6 +1376,18 @@ Source: https://redthoroughbred.github.io/redsynth/guide/mac.html · Updated 202
 
 The Mac app is the same instrument as on iPhone and iPad, with a menu bar, keyboard shortcuts, a trackpad you play with your fingers, and your computer keyboard as a piano. It needs a Mac with Apple silicon and macOS 15 or later.
 
+## How it started
+
+> “I got a Magic Trackpad for my Mac mini and badly wanted it to become an instrument. I spent so much time on that, and on making it possible to add a MIDI keyboard with it, and maybe even another Magic Trackpad that controls drums or something else.”
+>
+> Seth Egger, who made RedSynth Pad
+
+That's why the Mac app is built around the trackpad. It began as a small Mac app that turned the trackpad into a controller for RedSynth, the synthesizer Seth had made for himself. That playing surface became the pad in RedSynth Pad, on the Mac and on the iPhone and iPad screen.
+
+- **The trackpad is the instrument.** All seven modes play on it, and Force Touch is the pressure. [The trackpad and the mouse](https://redthoroughbred.github.io/redsynth/guide/mac.html#trackpad)
+- **A MIDI keyboard plays with it, at the same time.** Play the keys with one hand and Touch FX on the trackpad with the other, or the tune on the keys while the trackpad plays Drums. [MIDI keyboards](https://redthoroughbred.github.io/redsynth/guide/mac.html#midi)
+- **A second Magic Trackpad is still an idea.** Today a second trackpad doesn't get a part of its own. Maybe one day.
+
 ## The window
 
 RedSynth Pad opens in one window, 1180 by 820 points the first time. Make it bigger, use **Window › Zoom**, or go full screen with **View › Enter Full Screen**. The pad, the photo and the knobs share the window; **Pad** (or ⌘⇧K) hides the pad, and the photo grows across the window with a four-octave keyboard under it.

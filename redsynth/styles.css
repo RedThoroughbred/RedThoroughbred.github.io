@@ -579,3 +579,7 @@ article .film video{border:0;border-radius:0}
 .devs li{line-height:1.5}
 main p code,main li code{overflow-wrap:anywhere;word-break:break-all;white-space:normal}
 article figure.fit img{width:auto;max-width:100%;height:auto}
+/* A quote on the guide pages (How it started, 2026-12-17) */
+article blockquote{margin:22px 0;padding:6px 0 6px 20px;border-left:3px solid var(--accent)}
+article blockquote p{margin:0;font-size:clamp(17px,2vw,19px);line-height:1.55}
+article blockquote p.by{margin-top:10px;font-size:14px;color:var(--t2)}
