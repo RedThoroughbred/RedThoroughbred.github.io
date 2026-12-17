@@ -570,3 +570,5 @@ article .film video{border:0;border-radius:0}
 .idea-fig{order:-1;margin:0;border-bottom:1px solid var(--line)}
 .idea-fig .idea-media{border-bottom:0}
 .idea-fig figcaption{font-size:13px;color:var(--t3);padding:8px 18px 0}
+.way mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;border-radius:4px;padding:0 2px}
+.ideas-cat .ideas-cat-h{margin-top:22px}
