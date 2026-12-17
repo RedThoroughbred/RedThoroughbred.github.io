@@ -1,0 +1,47 @@
+{
+ "base": "https://redthoroughbred.github.io/wattbench",
+ "root": "../wattbench",
+ "name": "WattBench",
+ "summary": "WattBench is a live power meter app for the FNIRSI FNB58 USB meter (the Bluetooth model), on iPhone, iPad and Mac with Apple silicon: live volts, amps and watts, recordings, guided tests, two meters, reports, alerts, widgets and Siri. $2.99 once. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.",
+ "page_note": "Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.",
+ "facts": [
+  "- DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE. WattBench needs an FNIRSI FNB58 with Bluetooth; without one it only shows demo data.",
+  "- Platforms: WattBench 2.0 on iPhone and iPad (iOS 17 or later) and on Macs with Apple silicon, one purchase. App Store: https://apps.apple.com/app/id6816404264 . $2.99 once, no subscription, no in-app purchases.",
+  "- Tests: Power Bank Capacity, Device Charge, Cable & Charger Check (resistance grades: Excellent up to 150 mΩ, Good up to 300, Fair up to 500, Poor above), Data Cable Check.",
+  "- Two meters (a second FNB58): Efficiency, Cable and Compare modes.",
+  "- Exports: Copy Summary (one line of text), Spreadsheet (CSV), PDF Report, and a .wattbench file that only WattBench opens. Give an AI the CSV or the PDF.",
+  "- CSV columns (one meter): timestamp, voltage_v, current_a, power_w, elapsed_s, marker_label, and with data-line readings dplus_v, dminus_v, temp_c. Two meters, one row every 0.2 s: timestamp, elapsed_s, in_voltage_v, in_current_a, in_power_w, out_voltage_v, out_current_a, out_power_w, efficiency_pct, loss_w, drop_v, resistance_mohm, marker_label.",
+  "- Siri and Shortcuts: Current Reading (speaks or returns volts, amps and watts), Start Recording, Show Live. Widgets, Control Center controls, and on iPhone a Live Activity on the Lock Screen, Dynamic Island, StandBy and the Apple Watch Smart Stack.",
+  "- Privacy: no AI inside, no network access, no account, no analytics, no ads. Recordings stay on the device until you share them."
+ ],
+ "prompt": "Read {md}: it is the \"{title}\" page of the docs for {name}, an app for the FNIRSI FNB58 USB meter. Use it to answer my questions, and tell me when the page does not cover something. My question: ",
+ "how_url": "/wattbench/ideas.html#ai",
+ "strip": [
+  "<header\\b[^>]*class=\"top\"[^>]*>.*?</header>",
+  "<nav\\b[^>]*>.*?</nav>",
+  "<footer\\b.*?</footer>",
+  "<video\\b.*?</video>",
+  "<div class=\"toc\">.*?</div>"
+ ],
+ "sections": [
+  {
+   "title": "Docs",
+   "full": "llms-full.txt",
+   "pages": [
+    {"file": "index.html", "url": "/", "title": "WattBench", "desc": "what the app does, features, quick start and FAQ"},
+    {"file": "guide.html", "url": "/guide.html", "title": "WattBench user guide", "desc": "every screen: connecting, Live, data lines, recording, tests, two meters, sessions, insights, compare, export, AI, alerts, widgets and Siri, settings, troubleshooting"},
+    {"file": "recipes.html", "url": "/recipes.html", "title": "WattBench test recipes", "desc": "eleven real-world tests, step by step, and how to read each result"},
+    {"file": "ideas.html", "url": "/ideas.html", "title": "Things you can do with WattBench", "desc": "ideas with ready prompts to paste into an AI assistant, and four ways to use AI with the app"},
+    {"file": "support.html", "url": "/support.html", "title": "WattBench support", "desc": "what you need, FAQ and how to reach the developer"},
+    {"file": "privacy.html", "url": "/privacy.html", "title": "WattBench privacy policy", "desc": "no data collected; what stays on your device"}
+   ]
+  },
+  {
+   "title": "Optional",
+   "links": [
+    {"title": "WattBench on the App Store", "url": "https://apps.apple.com/app/id6816404264", "desc": "the listing"},
+    {"title": "Seth's other apps", "url": "https://redthoroughbred.github.io/llms.txt", "desc": "an index of every app's docs"}
+   ]
+  }
+ ]
+}

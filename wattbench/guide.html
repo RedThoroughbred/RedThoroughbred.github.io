@@ -1,14 +1,15 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WattBench user guide</title>
 <meta name="description" content="How to use and read WattBench, the iPhone companion for the FNIRSI FNB58 USB power meter: live readings, USB data lines, recordings, tests, the Data Cable Check, two meters, session reports, compare, PDF, alerts, widgets, Lock Screen and Siri.">
-<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="styles.css?v=4"></head><body><div class="wrap">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="styles.css?v=5"><script src="/assets/ai-share.js?v=1" defer></script><link rel="alternate" type="text/markdown" href="https://redthoroughbred.github.io/wattbench/guide.md" /></head><body><div class="wrap">
 <header class="top"><a class="brand" href="./"><img src="assets/icon.png" alt="">WattBench</a><nav><a href="./">Home</a><a href="guide.html">User guide</a><a href="recipes.html">Test recipes</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="https://github.com/RedThoroughbred/FNB58-MacOS">GitHub</a></nav></header>
 
 <section class="guide" style="border-top:0">
 <h2>WattBench user guide</h2>
 <p class="meta">Looking for step-by-step experiments? See the <a href="recipes.html">test recipes</a>. For WattBench 2.0 on iPhone, iPad and Mac with Apple silicon (iOS 17 or later). Button and screen names are quoted exactly as they appear in the app.</p>
+<!-- ai-share --><div class="ai-share" data-md="/wattbench/guide.md"><span class="ai-share-h">Ask an AI about this page</span><button type="button" class="ai-btn primary" data-copy-ai>Copy for AI</button><a class="ai-btn" href="https://claude.ai/new?q=Read%20https%3A%2F%2Fredthoroughbred.github.io%2Fwattbench%2Fguide.md%3A%20it%20is%20the%20%22WattBench%20user%20guide%22%20page%20of%20the%20docs%20for%20WattBench%2C%20an%20app%20for%20the%20FNIRSI%20FNB58%20USB%20meter.%20Use%20it%20to%20answer%20my%20questions%2C%20and%20tell%20me%20when%20the%20page%20does%20not%20cover%20something.%20My%20question%3A%20" target="_blank" rel="noopener">Open in Claude</a><a class="ai-link" href="/wattbench/guide.md">Markdown</a><a class="ai-link" href="/wattbench/llms.txt">llms.txt</a><a class="ai-link" href="/wattbench/ideas.html#ai">How this works</a></div><!-- /ai-share -->
 <div class="toc">
-<a href="#ipad">iPad and Mac</a><a href="#numbers">Understanding the numbers</a><a href="#connect">Connecting</a><a href="#live">Live tab</a><a href="#lines">USB data lines</a><a href="#record">Recording</a><a href="#tests">Tests</a><a href="#dual">Two meters</a><a href="#sessions">Sessions &amp; reports</a><a href="#insights">Insights charts</a><a href="#compare">Compare &amp; PDF</a><a href="#export">Share menu and CSV</a><a href="#files">Recordings as Files</a><a href="#alerts">Alerts</a><a href="#lock">Widgets, Lock Screen, Watch &amp; Siri</a><a href="#menus">Menus &amp; settings</a><a href="#trouble">Troubleshooting</a>
+<a href="#ipad">iPad and Mac</a><a href="#numbers">Understanding the numbers</a><a href="#connect">Connecting</a><a href="#live">Live tab</a><a href="#lines">USB data lines</a><a href="#record">Recording</a><a href="#tests">Tests</a><a href="#dual">Two meters</a><a href="#sessions">Sessions &amp; reports</a><a href="#insights">Insights charts</a><a href="#compare">Compare &amp; PDF</a><a href="#export">Share menu and CSV</a><a href="#files">Recordings as Files</a><a href="#ai">Use your data with an AI</a><a href="#alerts">Alerts</a><a href="#lock">Widgets, Lock Screen, Watch &amp; Siri</a><a href="#menus">Menus &amp; settings</a><a href="#trouble">Troubleshooting</a>
 </div>
 
 <h2 id="ipad">iPad and Mac</h2>
@@ -230,6 +231,17 @@
 <li>On the other device, tap the file. It opens as a session in WattBench, and a copy is added to Sessions.</li>
 </ol>
 <p>Send the same file again and WattBench says <strong>Already in Sessions</strong>. A damaged or too-large file shows a message and adds nothing. A recording leaves your device only when you share it.</p>
+
+<h2 id="ai">Use your data with an AI</h2>
+<p>WattBench has no AI inside and no network access. When you want a second opinion on a recording, you can hand the numbers to an AI assistant you already use. Nothing leaves your device until you share it.</p>
+<ol>
+<li><strong>A one-line summary.</strong> In an open session, the <strong>…</strong> menu has <strong>Copy Summary</strong> (also in a session's menu in the Sessions list). It copies the name, energy, duration and peak power, and for two meters the mode's headline, like the efficiency. Paste it into a chat.</li>
+<li><strong>Every sample.</strong> <strong>Share</strong> › <strong>Spreadsheet (CSV)</strong>. Attach the file to a chat, or paste it if it's short. The columns are listed in <a href="#export">Share menu and CSV</a>. For a two-meter session, the <strong>…</strong> menu also shares each meter's own samples as <strong><em>meter name</em> Samples (CSV)</strong>.</li>
+<li><strong>The report.</strong> <strong>Share</strong> › <strong>PDF Report</strong> holds the tiles, highlights, charts and the test result. Settings › Export chooses whether it includes the meter's temperature and the Insights charts, and landscape pages.</li>
+</ol>
+<p>A <code>.wattbench</code> file is for WattBench only: an AI can't read it. Use the CSV or the PDF.</p>
+<p class="tip"><strong>What you're sharing:</strong> the CSV holds the readings, times and marker labels; the PDF also shows the session's name and the meter's name, which usually ends in its serial number. Rename the session first if its name says more than you want to share.</p>
+<p>Ready prompts for this are on <a href="ideas.html">Things you can do</a>, and each page of this site has a <strong>Copy for AI</strong> button that copies the page itself.</p>
 
 <h2 id="alerts">Alerts</h2>
 <p>Open the gear menu → <strong>Alert Rules</strong>. Rules: <strong>Over-voltage</strong>, <strong>Under-voltage</strong>, <strong>Over-current</strong>, <strong>Over-power</strong>, <strong>Current below</strong>, <strong>Voltage drop</strong>, <strong>Disconnected</strong>, <strong>Over-temperature</strong> (default 45 °C) and <strong>Fast charge lost</strong> (the charger falls back from fast charging for 3 seconds). Presets: <strong>USB-C 65 W</strong>, <strong>5 V device</strong>, <strong>Power bank drain</strong>, <strong>Heat &amp; fast-charge watch</strong>.</p>

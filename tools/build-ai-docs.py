@@ -196,8 +196,10 @@ def main() -> int:
                 alt = '<link rel="alternate" type="text/markdown" href="' + md_url(p) + '" />'
                 if ALT.search(html):
                     html = ALT.sub(alt, html, count=1)
-                else:
+                elif re.search(r'<link rel="canonical"', html):
                     html = re.sub(r'(\n(\s*)<link rel="canonical"[^>]*>)', lambda m: m.group(1) + "\n" + m.group(2) + alt, html, count=1)
+                else:  # a page with no canonical link: just before </head>
+                    html = html.replace("</head>", alt + "</head>", 1)
                 files[src] = html
 
     stale = []
