@@ -379,4 +379,4 @@ Your controller and the clock. No sound saves these.
 |----|----|----|----|
 | Drum Channel | Channel 10 · Offdouble-tap: Channel 10 | Which MIDI channel plays the drum kit. Channel 10 is the usual one; Off for no drums. |  |
 
-[BeforeSynth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html)[NextGarageBand and MIDI](https://redthoroughbred.github.io/redsynth/guide/hosts.html)
+[BeforeSynth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html)[NextEvery setting](https://redthoroughbred.github.io/redsynth/guide/settings.html)

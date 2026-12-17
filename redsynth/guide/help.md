@@ -119,7 +119,7 @@ Two counts, with the maths shown. At least 10^(28,275) different spaces can be s
 
 ## Keyboard shortcuts
 
-On a Mac, and on an iPad with a keyboard attached.
+On a Mac, and on an iPad with a keyboard attached. The full list, with where each one works, is in [On a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html#keys).
 
 | Keys | Does |
 |----|----|
@@ -128,6 +128,7 @@ On a Mac, and on an iPad with a keyboard attached.
 | ⌘⇧K | Pad or on-screen keyboard |
 | ⌘⇧T | Hold the pointer over the pad (Mac). Esc frees it. |
 | ⌘/ | Help lines on every control |
+| ⌘S | Save the sound in My sounds (on a Mac, Sound › Save Sound…) |
 | ⌘E | Edit: every control of the sound (on a Mac, Sound › Edit Sound) |
 | ⌘. | All Notes Off |
 | ⌘L | Open the Loop or Sample Editor |

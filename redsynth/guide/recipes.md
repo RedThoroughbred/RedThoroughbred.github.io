@@ -250,4 +250,4 @@ Next, try: [saving what you made](https://redthoroughbred.github.io/redsynth/gui
 
 [↑ All recipes](https://redthoroughbred.github.io/redsynth/guide/recipes.html#list)
 
-[BeforeHelp & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html)[NextThe photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.html)
+[BeforeHelp & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html)[NextEvery screen](https://redthoroughbred.github.io/redsynth/guide/screens.html)

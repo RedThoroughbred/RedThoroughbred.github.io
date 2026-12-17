@@ -25,7 +25,7 @@ Start with one minute. Then try a recipe, or read a chapter when you want to kno
 
 Looking for one task? [Help & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html) has 35 short how-tos, the FAQ and the fixes on one page.
 
-Two common questions have their own short pages: [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.html) and [How do I use a photo as an instrument in Logic Pro or GarageBand?](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html)
+Three common questions have their own short pages: [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.html) [How do I use a photo as an instrument in Logic Pro or GarageBand?](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html) and [How do I play a synth with my Mac's keyboard?](https://redthoroughbred.github.io/redsynth/play-a-synth-with-your-mac-keyboard.html)
 
 New to synthesizers? [Synth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html) explains what the knobs mean, with drawings and sounds, and [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html) lists every control in Edit.
 
@@ -37,7 +37,7 @@ A few things people can make today, each with its recipe.
 
 ## The chapters
 
-[*★* **Try this** Ten recipes, step by step: a beat, your own samples, a space, sending a sound, GarageBand.](https://redthoroughbred.github.io/redsynth/guide/recipes.html) [*01* **The photo instrument** Getting a photo in, what it becomes, the scan line and how it moves, Play view.](https://redthoroughbred.github.io/redsynth/guide/photo.html) [*02* **Space and Sculpt** Two or three photos as a room you strike and fly a loop through, and a brush to change any photo sound by hand.](https://redthoroughbred.github.io/redsynth/guide/space.html) [*03* **The pad** Seven modes, the key, the pad's colours, fingers, trackpad and Pencil, loops and samples.](https://redthoroughbred.github.io/redsynth/guide/pad.html) [*04* **Sounds and the synth** Your photo sounds, the 144 built-in ones, four macros, Edit, and every control in one line each.](https://redthoroughbred.github.io/redsynth/guide/sounds.html) [*05* **GarageBand and MIDI** Loading the Audio Unit, automation, keyboards and controllers.](https://redthoroughbred.github.io/redsynth/guide/hosts.html) [*06* **Fixes, questions, words** When something's wrong, the FAQ, every shortcut, a glossary.](https://redthoroughbred.github.io/redsynth/guide/help.html)
+[*★* **Try this** Ten recipes, step by step: a beat, your own samples, a space, sending a sound, GarageBand.](https://redthoroughbred.github.io/redsynth/guide/recipes.html) [*01* **The photo instrument** Getting a photo in, what it becomes, the scan line and how it moves, Play view.](https://redthoroughbred.github.io/redsynth/guide/photo.html) [*02* **Space and Sculpt** Two or three photos as a room you strike and fly a loop through, and a brush to change any photo sound by hand.](https://redthoroughbred.github.io/redsynth/guide/space.html) [*03* **The pad** Seven modes, the key, the pad's colours, fingers, trackpad and Pencil, loops and samples.](https://redthoroughbred.github.io/redsynth/guide/pad.html) [*04* **Sounds and the synth** Your photo sounds, the 144 built-in ones, four macros, Edit, and every control in one line each.](https://redthoroughbred.github.io/redsynth/guide/sounds.html) [*05* **GarageBand and MIDI** Loading the Audio Unit, automation, keyboards and controllers.](https://redthoroughbred.github.io/redsynth/guide/hosts.html) [*★* **Every screen** Each screen, panel and sheet in the order you meet them, with Mac pictures.](https://redthoroughbred.github.io/redsynth/guide/screens.html) [*⌘* **On a Mac** The window, every menu and shortcut, the trackpad, the letters as a piano, Logic Pro and GarageBand.](https://redthoroughbred.github.io/redsynth/guide/mac.html) [*☝* **On iPhone and iPad** The … menu, upright and sideways, Split View, fingers and Pencil, recording a video.](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html) [*⚙* **Every setting** Every choice outside Edit, with its options and where it starts.](https://redthoroughbred.github.io/redsynth/guide/settings.html) [*06* **Fixes, questions, words** When something's wrong, the FAQ, every shortcut, a glossary.](https://redthoroughbred.github.io/redsynth/guide/help.html)
 
 ## What you need
 
@@ -96,7 +96,11 @@ On a narrow window, or an iPad held upright, the buttons shrink to icons and may
 | Sculpt's brush | A finger; the brush's settings rise from the bottom | A finger or Apple Pencil; the Pencil's pressure is the strength | The trackpad or a mouse; scroll sizes the brush |
 | Help on a control | Hold a finger still on it | Hold a finger still on it | Rest the pointer on it |
 | About | The **…** menu, top right | The small "i", bottom right | The app menu |
-| Keyboard shortcuts | With a keyboard attached | With a keyboard attached | Always ([the list](https://redthoroughbred.github.io/redsynth/guide/help.html#keys)) |
+| Keyboard shortcuts | With a keyboard attached | With a keyboard attached | Always ([the list](https://redthoroughbred.github.io/redsynth/guide/mac.html#keys)) |
+| The computer keyboard as a piano | No | No | In Play view: [the letters play notes](https://redthoroughbred.github.io/redsynth/guide/mac.html#typing) |
+| Record a video of the screen | The **…** menu › **Record a video** | No | No |
+
+Each has its own chapter, with pictures: [On a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html) (every menu, every shortcut, the trackpad, the plugin) and [On iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html) (the … menu, sideways, Split View, Pencil, recording a video). [Every screen](https://redthoroughbred.github.io/redsynth/guide/screens.html) walks through each screen, and [Every setting](https://redthoroughbred.github.io/redsynth/guide/settings.html) lists every choice outside Edit.
 
 ## Where your things are kept
 
@@ -1106,6 +1110,564 @@ Related: [Support](https://redthoroughbred.github.io/redsynth/support.html) · [
 
 ---
 
+# Every screen
+
+Source: https://redthoroughbred.github.io/redsynth/guide/screens.html · Updated 2026-12-17 · RedSynth Pad
+
+> Plain-text copy of a RedSynth Pad web page, made for pasting into an AI assistant. Pictures and sound clips are linked by URL; the words are the same as the web page.
+
+Every screen, panel and sheet in RedSynth Pad, in the order you meet them. The pictures are from the Mac app; where the iPhone or iPad differs, it says so under the picture.
+
+## The start screen
+
+The first time you open the app there is no photo yet. The card says **A photo becomes an instrument**, with **Pick a photo** and four photos to try: Bridge, Hoops, Canyon and Night. The pad already plays a sound called Warm pad, so you can play before you pick anything.
+
+![RedSynth Pad on a Mac before any photo: the pad in Lanes mode, the four knobs, and a card that says A photo becomes an instrument with a Pick a photo button and four starter photos](https://redthoroughbred.github.io/redsynth/assets/mac/start.webp)
+
+The start screen on a Mac. The pad plays Warm pad until a photo comes in.
+
+- MacClick **Pick a photo**, or drag a photo from the Finder or Photos onto the window. Two or three photos dropped together make a space.
+- iPhoneThe card says *or try one of these* under the button; the photo button is at the top.
+- iPadAs on the Mac: tap **Pick a photo**, or drag photos in from another app in Split View.
+
+## The photo comes apart
+
+When a photo comes in, you watch the app read it: the colours stacked by hue, the light and dark, the shape. It takes a few seconds, and you hear the sound the photo is becoming while it plays.
+
+![The photo coming apart on a Mac: pixels stacked into bars by colour on a wheel, with the caption The colour, Every pixel by its hue, 16,384 pixels stacked dark to light then rolled into the wheel](https://redthoroughbred.github.io/redsynth/assets/mac/apart-colour.webp)
+
+The colour step: every pixel, by its hue.
+
+![The photo coming apart: a ring with a few bright pieces of the photo still flying in to the centre](https://redthoroughbred.github.io/redsynth/assets/mac/photo-comes-apart.webp)
+
+Near the end: the last pieces fly into place.
+
+- MacPress Esc to skip it.
+- iPhone iPadTap anywhere to skip it.
+
+## The photo tips
+
+The first photo you play brings five short tips, one at a time, beside the photo. The fourth one, **What the photo set**, is the useful one: it tells you what this photo became and why, in plain words. It shows once; **Guide › The photo guide** brings it back.
+
+![Tip four of five beside the Canyon photo: What the photo set. It became a clean lead; warm, so the filter opened; colourful, one copy of each note; busy to calm; bright, so a short attack](https://redthoroughbred.github.io/redsynth/assets/mac/tour-photo-set.webp)
+
+What the photo set: each line is something in the photo and what it changed.
+
+![The last tip: Play. Every note plays the picture; the macros shape it. Skip and Done buttons](https://redthoroughbred.github.io/redsynth/assets/mac/tour-5.webp)
+
+The last tip. **Done** closes them.
+
+- MacReturn is Next, Esc is Skip.
+- iPhone iPadTap **Next** or **Skip**.
+
+## The main screen
+
+Everything else starts here. At the top: the sound's name and what it is, then the buttons. Under them, the pad on the left, the photo and the four knobs on the right, and a strip along the bottom that names the chord you play.
+
+![The main screen on a Mac with the Canyon photo: the name Canyon and a line describing the sound, the buttons Sounds, Save, Photo, Strike Clean lead, Sculpt, Pad, Edit, Help, Guide and Play, the pad in Lanes with notes C3 to C5, the photo on the right with the line across it, the four knobs, and the Play something strip](https://redthoroughbred.github.io/redsynth/assets/mac/main-lanes.webp)
+
+The main screen on a Mac.
+
+| Button | What it opens |
+|----|----|
+| **Sounds** | The list of sounds: My sounds, Your photos, the library. [Below](https://redthoroughbred.github.io/redsynth/guide/screens.html#sounds). |
+| **Save** | Save this sound in My sounds, or send it. [Below](https://redthoroughbred.github.io/redsynth/guide/screens.html#save). |
+| **Photo** | A new photo; add a second or third for a space; remove them. The button reads **2 photos** or **3 photos** when there are more. |
+| **Scan** / **Strike: …** / **Space** | How the photo plays. Its name says which, and for Strike, what the photo became (Clean lead, Bowed string…). |
+| **Sculpt** | Paint on the photo to change its sound. [Below](https://redthoroughbred.github.io/redsynth/guide/screens.html#sculpt). |
+| **Pad** | Hide or show the pad. Hidden, the photo grows and a piano keyboard appears. |
+| **Edit** | Every control of the sound, on six pages. [Below](https://redthoroughbred.github.io/redsynth/guide/screens.html#edit). |
+| **Help** | A line of help under every control. |
+| **Guide** | **The photo guide** (the tips, again) or **Guide and recipes** (this website). |
+| **Play** | Play view: just the photo and the playing. [Below](https://redthoroughbred.github.io/redsynth/guide/screens.html#play). |
+
+- MacAll the buttons sit in one row along the top, as in the picture.
+- iPhoneUpright, the top bar keeps the sound's name (tap it for the sounds), the photo button, **Play** and **…**; the rest are in the **…** menu. See [On iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html#upright).
+- iPadThe same row of buttons as on the Mac.
+
+## The pad's seven modes
+
+The row of small icons above the pad picks how the pad plays. Each mode says what to do in one line at the top of the pad.
+
+| Mode | What the app says about it |
+|----|----|
+| **Lanes** | Across is the note, up is brighter. Slide to the next lane. |
+| **Chords** | Land on a chord. Slide across it to strum, into the next to change. |
+| **Drums** | Sixteen drums. Land high for loud. |
+| **Photo** | Across is the note. Up and down is the row of the photo you hear. |
+| **Touch FX** | Pick an effect on the strip, then play it on the pad. |
+| **Loops** | Tap an empty cell to record into it. Tap a loop: it starts on the next bar. Hold one to rename, resize or delete it. |
+| **Samples** | Tap an empty pad to record or import a sound for it. Land high for loud. |
+
+![Chords mode on a Mac: two rows of chord pads, C, Dm, Em, F, G, Am, B diminished, then the sevenths](https://redthoroughbred.github.io/redsynth/assets/mac/mode-chords.webp)
+
+Chords: the chords of the key, triads on top and sevenths below.
+
+![Drums mode: sixteen pads named Mid Tom, Hi-Mid Tom, High Tom, Snap 2, Floor Tom, Floor Tom 2, Tom, Bell, Tick, Pedal Tick, Tss, Rim, Boom, Long Boom, Snap, Clap](https://redthoroughbred.github.io/redsynth/assets/mac/mode-drums.webp)
+
+Drums: sixteen pads. Boom, the kick, is bottom left.
+
+![Photo mode: the whole pad is the Canyon photo, with the notes along the bottom](https://redthoroughbred.github.io/redsynth/assets/mac/mode-photo.webp)
+
+Photo: the pad is the picture. Up and down picks the row you hear.
+
+![Touch FX mode: a strip of six effects, Filter, Delay, Repeat, Gate, Crush, Reverb, with Filter chosen and the word FILTER across the pad](https://redthoroughbred.github.io/redsynth/assets/mac/mode-touchfx.webp)
+
+Touch FX: pick one of six effects, then play it with a finger.
+
+![Loops mode: twelve empty cells that say Tap to record, three Scene buttons below, and a transport with play, record and tempo 120 above](https://redthoroughbred.github.io/redsynth/assets/mac/mode-loops.webp)
+
+Loops: twelve cells, three scenes, and the clock above.
+
+![Samples mode with eight pads filled by slices of a beat called Two-bar beat, and eight empty pads that say Tap to add](https://redthoroughbred.github.io/redsynth/assets/mac/samples-pad.webp)
+
+Samples: sixteen pads; here, eight slices of a beat.
+
+- MacThe modes are icons above the pad, on the left.
+- iPhone iPadOn an iPhone the modes are tabs along the bottom, with names. On an iPad they are icons above the pad, as on the Mac.
+
+## Above the pad
+
+The bar above the pad changes with the mode. In Lanes, Chords and Photo it has the key, the scale, the octave, how many octaves the pad spans, and **Steps** or **Glide**. In Loops and Samples it has the clock instead: play, record, the tempo and the editor. Every mode ends with the pad's colours and, on a Mac, the pointer button. All of them are listed with their choices in [Every setting](https://redthoroughbred.github.io/redsynth/guide/settings.html#pad).
+
+![The Pad colours panel open over the pad: nine schemes, Photo, One colour, Gradient, Mono, Amber, Phosphor, Ice, Brass, Signal; Glow at 100 percent; Trail at 0.6 seconds; Usual glow and trail](https://redthoroughbred.github.io/redsynth/assets/mac/pad-colours.webp)
+
+Pad colours: nine schemes, a glow and a trail.
+
+## Sounds
+
+Every sound you can open: **My sounds** (saved by you, under the names you gave them), **Your photos** (every photo you play is kept here by itself: the newest 24) and the **Library**, 144 built-in sounds in groups. Search looks at names and the words that describe them.
+
+![The Sounds list open on a Mac: a search box that says Search 144 sounds, Your photos with Canyon playing now, and the library groups Pad 23, Pluck 17, Lead 20, Keys 18, Bass 27, Wild 16, Texture 16](https://redthoroughbred.github.io/redsynth/assets/mac/sounds.webp)
+
+Sounds on a Mac: a panel under the button.
+
+- MacA panel under the button. The **…** on a sound sends, renames or deletes it; ⌘← goes back to all sounds, ⌘Z undoes a delete.
+- iPhone iPadA sheet from the bottom. The **…** on a sound sends, renames or deletes it.
+
+## Save
+
+**Save this sound** keeps exactly what you hear, in My sounds: every knob, the photos, the sculpt. Give it a name and pick a group under **Goes under**. **Send this sound…** makes one file, with your photo inside, for AirDrop, Messages, Mail or Files; a friend opens it in RedSynth Pad.
+
+![The Save panel: Name Canyon, Goes under with Pad, Pluck, Lead, Keys, Bass, Wild, Texture and Photo chosen, a Save to My sounds button, and Send this sound below](https://redthoroughbred.github.io/redsynth/assets/mac/save.webp)
+
+Save: the name, the group, and Send this sound.
+
+- Mac⌘S, or **Sound › Save Sound…**
+- iPhone **…** › **Save in My sounds…**
+- iPadThe **Save** button, or ⌘S with a keyboard.
+
+## The line
+
+When the photo plays as Scan, a line reads one row of it, and the **Line** button on the photo opens this panel: which way the line runs, how it moves, how fast, and how much of the photo it covers. Choosing a movement while the photo plays as Strike switches it to Scan; **Back to Strike** switches it back.
+
+![The Line panel open over the Bridge photo: Which way, Down, Across or Slant; eight movements Hold, Sweep, Bounce, Fall, Rise, Jump, Random, Drift with Sweep chosen; Speed, Free or To the beat, a lap every 2.6 seconds; How much of the photo, a few rows to all of it; Hold here; Back to Strike](https://redthoroughbred.github.io/redsynth/assets/mac/line-panel.webp)
+
+The line on a Mac, with the pad hidden so the photo is big.
+
+- MacA panel beside the photo.
+- iPhoneA sheet from the bottom.
+- iPadA panel beside the photo, as on the Mac.
+
+## Sculpt
+
+Sculpt paints on the photo, and what you hear is the photo as painted. Four tools (Paint, Ripple, Smooth, Restore), seven materials and an eyedropper, each material saying what it does to the sound, a brush with size, strength and edge, and mirroring. Along the bottom, the object's tones move as you paint.
+
+![Sculpt on a Mac: the Canyon photo with one pink stroke painted across it, the brush circle, and on the right Tool Paint, Colour Rose, which says the vowel follows the photo's average colour, enough rose and a held note sings ee, and the Brush with Size 13 rows wide, Strength 70 percent, Edge 30 percent](https://redthoroughbred.github.io/redsynth/assets/mac/sculpt.webp)
+
+Sculpt, after one stroke of Rose.
+
+- MacScroll sizes the brush; I is the eyedropper; ⌘Z undoes a stroke; Esc is Done.
+- iPhone iPadApple Pencil's pressure is the strength; a fingertip's size can size the brush (the switch under Brush).
+
+## Edit
+
+Every control of the sound, on six pages, with a search box (*cutoff, delay, attack…*). Each page says what is on it:
+
+| Page | What it holds |
+|----|----|
+| **Sound** | The oscillators, the filter, the envelopes and how notes play. |
+| **Motion** | The two LFOs, the macros and what your hands do. |
+| **Effects** | The chain after the voices, in order, and the sampler. |
+| **Photo** | How the photo is played: the line, the strike, the space. |
+| **Drums** | The drum kit on channel 10. A kit, not part of the sound. |
+| **Setup** | Your controller and the clock. No sound saves these. |
+
+![On a Mac the Edit Sound window sits to the left of the main window: Oscillator 1, Oscillator 2 and Filter knobs on the Sound page, the instrument on the right](https://redthoroughbred.github.io/redsynth/assets/mac/edit-beside.webp)
+
+On a Mac, Edit is its own window, beside the instrument.
+
+- MacIts own window: ⌘E, **Sound › Edit Sound** or **Window › Edit Sound**. Drag it wherever you like; it starts beside the instrument.
+- iPhoneA sheet: half height lets you keep playing the pad above it; pull it up for the full height.
+- iPadA panel beside the instrument, on the same screen.
+
+Every knob is listed in [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html); the other choices in [Every setting](https://redthoroughbred.github.io/redsynth/guide/settings.html).
+
+## Help lines
+
+**Help** puts a line of plain words under every control, so you can read the screen without leaving it.
+
+![Help switched on: each of the four knobs has a caption, for example Tone, one knob for brightness, up opens the filter and adds edge, down is darker and softer; the photo has one too](https://redthoroughbred.github.io/redsynth/assets/mac/help-captions.webp)
+
+Help lines on, in the Mac app.
+
+- Mac⌘/. Resting the pointer on a knob or the photo for half a second shows its line too.
+- iPhone iPadHold a knob or the photo for a moment to see its line.
+
+## Play view
+
+Play view hides everything but the photo and the playing, for performing or filming. Drag on the photo to play Touch FX.
+
+![Play view on a Mac: the Canyon photo large in the middle with the line across it, and a keyboard strip along the bottom with letters on the keys and the hint type the letters, Z and X move an octave, and a Leave button](https://redthoroughbred.github.io/redsynth/assets/mac/play-view.webp)
+
+Play view on a Mac. The letters on the keys are the computer keys that play them.
+
+- MacV or ⌘⇧P; Esc leaves. Here your Mac's keyboard plays notes: see [Play with the letters](https://redthoroughbred.github.io/redsynth/guide/mac.html#typing).
+- iPhoneTap **Play**. The pad sits under the photo; **Leave** is in the strip.
+- iPadTap **Play**; V and Esc work with a keyboard attached.
+
+## The Loop Editor
+
+Every loop's notes on a grid: draw, erase, quantise, transpose, change its length, play it and record into it. The starter loops (Pop chords, Arpeggio, Bass line, Beat, Beat · busy) are locked; **Make it mine** makes your own copy, and **Assign to a cell** puts a loop on the Loops pad.
+
+![The Loop Editor on a Mac: the list of loops on the left with Notes and Drums, Pop chords open on a piano-roll grid with bars 1, 2, 4, 8, 16, Grid 1/16, Snap, Quantise, Play and Rec, Make it mine and Assign to a cell, and a velocity lane under the notes](https://redthoroughbred.github.io/redsynth/assets/mac/loop-editor.webp)
+
+The Loop Editor with the Pop chords starter loop open.
+
+- Mac⌘L in Loops mode. Space plays the loop, Delete removes the selected notes, ⌘A, ⌘C, ⌘V and ⌘D select, copy, paste and duplicate.
+- iPhone iPadThe editor button in the bar above the Loops pad.
+
+## The Sample Editor
+
+Record a sound from the microphone or import one (WAV, AIFF, MP3 or M4A, up to 60 seconds), find its tempo, cut it into slices and put them on the sixteen pads. One-shot, Gate or Loop sets how a slice plays; a choke group lets one pad cut another off.
+
+![The empty Sample Editor: No samples yet. Record one from the mic, or import a WAV, AIFF, MP3 or M4A. Record and Import buttons](https://redthoroughbred.github.io/redsynth/assets/mac/sample-editor-empty.webp)
+
+Before the first sample.
+
+![The Sample Editor with a beat called Two-bar beat: the waveform cut into eight slices, Tempo found 120 or 60, 240, 40, 8 beats, 2 bars, Slices by onsets, and the bank with slots 1 to 8 filled by the slices](https://redthoroughbred.github.io/redsynth/assets/mac/sample-editor.webp)
+
+After Detect, By onsets and Fill pads from the slices.
+
+- Mac⌘L in Samples mode; ⌘I imports; Space previews; drag audio files from the Finder onto it.
+- iPhone iPadThe editor button in the bar above the Samples pad; **Import** opens Files.
+
+## About
+
+The version, and three promises: no subscription (one purchase: iPhone, iPad and Mac), no data collected (nothing leaves this device; no account, no analytics), and it works inside GarageBand as an Audio Unit. **Acknowledgements** lists the open-source code inside.
+
+![The About RedSynth Pad window: Version 1.0 (7); No subscription; No data collected; Works inside GarageBand; Made by Seth Egger in Walton, Kentucky; Acknowledgements button](https://redthoroughbred.github.io/redsynth/assets/mac/about.webp)
+
+About, on a Mac.
+
+- Mac **RedSynth › About RedSynth Pad**, or **Window › About RedSynth Pad**.
+- iPhone **…** › About.
+- iPadThe **ⓘ** button at the bottom right.
+
+[BeforeTry this](https://redthoroughbred.github.io/redsynth/guide/recipes.html)[NextOn a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html)
+
+---
+
+# RedSynth Pad on a Mac
+
+Source: https://redthoroughbred.github.io/redsynth/guide/mac.html · Updated 2026-12-17 · RedSynth Pad
+
+> Plain-text copy of a RedSynth Pad web page, made for pasting into an AI assistant. Pictures and sound clips are linked by URL; the words are the same as the web page.
+
+The Mac app is the same instrument as on iPhone and iPad, with a menu bar, keyboard shortcuts, a trackpad you play with your fingers, and your computer keyboard as a piano. It needs a Mac with Apple silicon and macOS 15 or later.
+
+## The window
+
+RedSynth Pad opens in one window, 1180 by 820 points the first time. Make it bigger, use **Window › Zoom**, or go full screen with **View › Enter Full Screen**. The pad, the photo and the knobs share the window; **Pad** (or ⌘⇧K) hides the pad, and the photo grows across the window with a four-octave keyboard under it.
+
+![RedSynth Pad on a Mac with the Bridge photo playing as Scan: the buttons along the top, the pad in Lanes, the photo and four knobs on the right](https://redthoroughbred.github.io/redsynth/assets/mac/main-scan.webp)
+
+The Mac window, with the Bridge photo.
+
+![The same window with the pad hidden: the Bridge photo wide across the window with a Line button on it, the knobs in a column on the right, and a four-octave piano keyboard along the bottom](https://redthoroughbred.github.io/redsynth/assets/mac/pad-hidden.webp)
+
+Pad hidden (⌘⇧K): the photo grows and a keyboard appears.
+
+## The menu bar
+
+Next to the usual macOS menus, RedSynth Pad has two of its own: **Sound** and **Play**.
+
+| Menu | Items |
+|----|----|
+| **RedSynth** | About RedSynth Pad (its own window), Services, Hide RedSynth Pad, Hide Others, Show All, Quit RedSynth Pad |
+| **File** | New Window, Close, Close All |
+| **Edit** | Undo, Redo, Cut, Copy, Paste, Delete, Select All, AutoFill, Emoji & Symbols |
+| **View** | Show Tab Bar, Show All Tabs, Enter Full Screen |
+| **Sound** | Save Sound… ⌘S · Edit Sound ⌘E |
+| **Play** | Play View ⌘⇧P (it reads Leave Play View while you're in it) · Hide the Pad / Show the Pad ⌘⇧K · All Notes Off ⌘. · Play / Stop the Clock · Record a Loop ⌘⇧R |
+| **Window** | Minimize, Zoom, Fill, Center, Move & Resize, Full Screen Tile, **Edit Sound**, **About RedSynth Pad**, and the tab and window items |
+| **Help** | RedSynth Pad Guide and Recipes: opens this guide in your browser |
+
+## Every keyboard shortcut
+
+| Keys | Does | Where |
+|----|----|----|
+| ⌘S | Save the sound in My sounds | Anywhere |
+| ⌘E | Edit Sound: open or close the Edit window | Anywhere |
+| ⌘/ | Help lines on every control | Anywhere |
+| V or ⌘⇧P | Play view | Anywhere |
+| Esc | Leave Play view; skip the photo coming apart; free the pointer | Anywhere |
+| ⌘⇧K | Hide or show the pad | Anywhere |
+| ⌘⇧T | Hold the pointer over the pad, so the trackpad plays it | The pad |
+| ⌘. | All Notes Off | Anywhere |
+| ⌘⇧R | Record a loop | Anywhere |
+| A to ', Z, X | Play notes; move an octave down or up. [The map](https://redthoroughbred.github.io/redsynth/guide/mac.html#typing) | Play view |
+| Space | Play or stop the clock | Loops, Samples |
+| ⌘R | Record | Loops, Samples |
+| ⌘L | Open the Loop Editor or the Sample Editor | Loops, Samples |
+| Space | Play this loop | Loop Editor |
+| Delete | Delete the selected notes | Loop Editor |
+| ⌘A ⌘C ⌘V ⌘D | Select all, copy, paste, duplicate notes | Loop Editor |
+| ⌘Z, ⌘⇧Z | Undo, redo | Loop Editor, Sample Editor, Sculpt |
+| Space | Preview the sample | Sample Editor |
+| ⌘I | Import a sample | Sample Editor |
+| I | The eyedropper | Sculpt |
+| Esc | Close (Done) | Loop Editor, Sample Editor, Sculpt |
+| ⌘← | Back to all sounds | Sounds |
+| ⌘Z | Undo a delete | Sounds |
+| Return, Esc | Next, Skip | The photo tips |
+
+## Play with the letters
+
+In Play view your Mac's keyboard is a piano. The middle row is the white keys and the row above is the black keys, the way many music apps lay it out. Z and X move everything an octave down or up. The letters start at middle C and reach from C1 to C7. Each key plays at the same loudness (velocity 100). Keys held with ⌘, Control or Option don't play, so shortcuts still work.
+
+![Play view on a Mac: the photo large, and the keyboard strip with letters A, S, D, F, G, H, J, K, L, semicolon and apostrophe on the white keys and W, E, T, Y, U, O, P on the black keys](https://redthoroughbred.github.io/redsynth/assets/mac/play-view.webp)
+
+The keys show their letters in Play view.
+
+| Row | Key → note |
+|----|----|
+| White keys (middle row) | A C · S D · D E · F F · G G · H A · J B · K C · L D · ; E · ' F |
+| Black keys (row above) | W C♯ · E E♭ · T F♯ · Y G♯ · U A♯ · O C♯ · P D♯ |
+| Octave | Z down · X up |
+
+The letters only play in Play view, and only while the RedSynth Pad window is in front. Switch to another app and any held notes stop. There is a whole page on it: [How do I play a synth with my Mac's keyboard?](https://redthoroughbred.github.io/redsynth/play-a-synth-with-your-mac-keyboard.html)
+
+## The trackpad and the mouse
+
+The pad says it at the top: *Rest the pointer here and play the trackpad · ⌘⇧T holds it there*. While the pointer rests on the pad, every finger on the trackpad is a finger on the pad, several at once, and a Force Touch trackpad sends how hard you press. Scrolling, pinching and swiping do nothing on the pad, so they never get in the way.
+
+- **Hold the pointer** (⌘⇧T, or the arrow button at the end of the bar above the pad) keeps the pointer on the pad so you can't slide off it. The button then says *Esc frees the pointer*. It also lets go when you switch to another window or app.
+- **A mouse**, or a click, plays as one finger, when no finger is on the trackpad.
+- **In Loops and Samples** a click plays where the pointer is; the trackpad plays those pads only while the pointer is held.
+- **How loud:** in Drums and Samples, land higher on a pad for a louder hit.
+- **Knobs:** drag up or down. Hold Option while you drag for fine steps. Rest the pointer on a knob for half a second to see what it does.
+
+## Getting photos in
+
+- **Photo › A new photo** opens a file window; choose a photo and click **Play**. Choose two or three at once for a space.
+- **Drag** one, two or three photos from the Finder or the Photos app onto the window. The sound is named after the file.
+- **Add a second photo** (the side view) and **Add a third photo** (the view from above) are in the Photo menu, with **Remove** for each.
+- **A sound you were sent** (a `.redsynth` file): double-click it, or drag it onto the window.
+
+![The Canyon photo just after it came in: the line across it and the first tip, The line reads one row of the picture. You hear that row](https://redthoroughbred.github.io/redsynth/assets/mac/tour-1.webp)
+
+A new photo, with the first tip.
+
+## Edit in its own window
+
+On a Mac, Edit Sound is a window of its own, so it never covers the pad. ⌘E opens it beside the instrument, 540 points wide; make it as tall or as narrow as you like (down to 380 by 420). It changes the sound that is playing, so you can play with one hand and turn knobs with the other.
+
+![The Edit Sound window to the left of the main window, showing Oscillator 1, Oscillator 2 and the Filter](https://redthoroughbred.github.io/redsynth/assets/mac/edit-beside.webp)
+
+Edit beside the instrument.
+
+![Edit's Motion page: Expression, LFO 1 and LFO 2](https://redthoroughbred.github.io/redsynth/assets/mac/edit-motion.webp)
+
+Motion
+
+![Edit's Effects page: Crush, Distortion, Chorus and Phaser, each with an on and off switch](https://redthoroughbred.github.io/redsynth/assets/mac/edit-effects.webp)
+
+Effects
+
+![Edit's Photo page: The photo, with Scan, Scan Motion, Picture Width, Sing, Shimmer, Vowel, Bloom, the Space controls and Strike it as](https://redthoroughbred.github.io/redsynth/assets/mac/edit-photo.webp)
+
+Photo
+
+## Loops, samples and the clock
+
+The Loops and Samples modes work as on the iPad, with keys: Space plays or stops the clock, ⌘R records, ⌘L opens the editor. In the Sample Editor, **Import** (⌘I) takes WAV, AIFF, MP3 or M4A files, several at once, or drag them in from the Finder. A sample can be up to 60 seconds.
+
+![The Sample Editor on a Mac with a two-bar beat cut into eight slices and the slices filling pads 1 to 8](https://redthoroughbred.github.io/redsynth/assets/mac/sample-editor.webp)
+
+A beat, sliced and on the pads.
+
+**Recording from the microphone** asks for permission the first time. If you said no, the editor says *The microphone isn't allowed: System Settings → Privacy → Microphone*. Turn on RedSynth Pad there.
+
+## In GarageBand and Logic Pro
+
+RedSynth Pad is also an Audio Unit instrument called **RedSynth Pad** by **RedSynth**. Open the app once after installing it so your Mac finds the plugin. Then, in GarageBand or Logic Pro, make a software instrument track and choose **AU Instruments › RedSynth › RedSynth Pad**.
+
+- The plugin shows the same instrument, laid out for the plugin's panel. Pick a photo in it as you would in the app.
+- Your song keeps the sound and its photos, and the knobs can be automated.
+- It follows the song's tempo.
+- The built-in sounds are its presets, and you can save your own in the music app.
+- What it can't do: record from the microphone, record samples, or see the samples, loops and My sounds you made in the app. The app and the plugin keep separate folders for now.
+
+Step by step, with pictures: [GarageBand on a Mac](https://redthoroughbred.github.io/redsynth/guide/hosts.html#gb-mac) and [How do I use a photo as an instrument in Logic Pro or GarageBand?](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html)
+
+## MIDI keyboards
+
+Plug in a MIDI keyboard or controller and play; there is nothing to choose. RedSynth Pad listens to every MIDI source your Mac has, and picks up a keyboard you plug in while it's open. It reads notes, velocity, pitch bend, pressure, controllers and the MIDI clock. It doesn't send MIDI out to other gear.
+
+- **A Bluetooth MIDI keyboard:** connect it first in **Audio MIDI Setup › Window › Show MIDI Studio**, with the Bluetooth button. Then RedSynth Pad sees it like any other.
+- **An MPE controller:** turn on **MPE Zone** on Edit's Setup page.
+- **Drums from your keyboard** play on channel 10 (Drum Channel, on the Setup page). The sample pads are on channel 11.
+
+## Where your things are kept
+
+Everything stays on your Mac, inside the app's own folder: `~/Library/Containers/com.thebench.redsynth/Data/Library/Application Support/RedSynth/`, with one folder each for My sounds, Your photos, loops and samples. You don't need to open it: use **Save** to keep a sound and **Send this sound…** to move one to another device. A Time Machine backup includes it. More in [Where your photos and sounds are kept](https://redthoroughbred.github.io/redsynth/guide/howto.html#data-h).
+
+## Fixes on a Mac
+
+### The trackpad doesn't play
+
+Rest the pointer on the pad first, or press ⌘⇧T to hold it there. The RedSynth Pad window needs to be in front.
+
+### The letters don't play notes
+
+They only play in Play view (V), with the window in front, and not while ⌘, Control or Option is down.
+
+### A note won't stop
+
+⌘. is All Notes Off.
+
+### The plugin isn't in GarageBand or Logic Pro
+
+Open RedSynth Pad once, quit the music app and open it again. More in [The plugin isn't in my music app](https://redthoroughbred.github.io/redsynth/guide/help.html#plugin-fix).
+
+### Recording says the microphone isn't allowed
+
+System Settings › Privacy & Security › Microphone, then turn on RedSynth Pad.
+
+### A file won't open
+
+The app says why in a line, for example *Couldn't read* and the file's name. Photos can be PNG, JPEG or HEIC; samples WAV, AIFF, MP3 or M4A.
+
+Everything else: [Fixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html).
+
+[BeforeEvery screen](https://redthoroughbred.github.io/redsynth/guide/screens.html)[NextOn iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html)
+
+---
+
+# RedSynth Pad on iPhone and iPad
+
+Source: https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html · Updated 2026-12-17 · RedSynth Pad
+
+> Plain-text copy of a RedSynth Pad web page, made for pasting into an AI assistant. Pictures and sound clips are linked by URL; the words are the same as the web page.
+
+One purchase covers iPhone, iPad and Mac. It needs iOS 18 or iPadOS 18 or later. The instrument is the same on each; the screen is laid out for the size you hold. The iPhone pictures here are the app's App Store screenshots.
+
+## iPhone, upright
+
+Upright, the iPhone keeps four things at the top: the sound's name (tap it for the sounds; under it, *Tap for the sounds*, *Plays as …* or *Edited · not saved*), the photo button, **Play** and **…**. Under them, the photo with its **Line** button, the four knobs, the bar for the key and scale, the pad, and the seven modes as tabs along the bottom.
+
+![RedSynth Pad on an iPhone, upright: the Sunset sound at the top with the photo button, Play and the … button, the sunset photo with the line, the four knobs, the key bar, the pad in Photo mode with two fingers down, and the seven modes as tabs](https://redthoroughbred.github.io/redsynth/assets/iphone/photo.webp)
+
+Upright, in Photo mode.
+
+![Chords mode on an iPhone: the Neon city photo at the top, and the chord pads below, one held and one slid into](https://redthoroughbred.github.io/redsynth/assets/iphone/chords.webp)
+
+Chords.
+
+![Loops mode on an iPhone: the loop grid with Pop chords, Bass line, Beat, Arpeggio, Beat busy and Beat 120, and three scenes](https://redthoroughbred.github.io/redsynth/assets/iphone/loops.webp)
+
+Loops.
+
+The **…** menu holds the rest:
+
+| Item | Does |
+|----|----|
+| **Save in My sounds…** | Name the sound and keep it, or send it |
+| **Edit the sound** | Every control, in a sheet |
+| **Sculpt** | Paint on the photo |
+| **Plays as: …** | Scan, Strike or Space |
+| **Record a video** | The screen with its sound. [Below](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html#video) |
+| **Hide the pad (the keyboard)** | Swap the pad for a piano keyboard |
+| **Show what each control does** | Help lines under every control |
+| **The photo guide** | The five tips, again |
+| **Guide and recipes** | This website |
+| **About** | The version and the promises: no subscription, no data collected |
+
+## iPhone, sideways
+
+Turn the iPhone and the pad gets the width. The buttons become a rail of round buttons down the left side, and the four knobs go into a drawer. The on-screen keyboard spans three octaves from C3 sideways, two octaves from middle C upright.
+
+## iPad
+
+An iPad shows the whole instrument at once, like the Mac: the row of buttons along the top, the pad on the left, the photo and knobs on the right. It turns to any of its four sides.
+
+- **Edit** opens as a panel beside the instrument, on the same screen (on a Mac it is a window; on an iPhone, a sheet).
+- **Split View and Slide Over:** when RedSynth Pad gets a narrow strip of the screen, it switches to the iPhone's layout, so nothing is cut off.
+- **Drag photos in** from Photos or Files in Split View: one for a sound, two or three for a space.
+- **About** is the **ⓘ** button at the bottom right.
+- **The on-screen keyboard** (with the pad hidden) spans four octaves from C2 on a wide screen, three from C3 on a narrower one.
+
+Fresh iPad pictures for this page are on the way. Until then, the [screen tour in Help & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html#screen-h) and the [Mac pictures in Every screen](https://redthoroughbred.github.io/redsynth/guide/screens.html) show the same buttons in the same places.
+
+## Fingers and Apple Pencil
+
+The pad takes up to ten fingers at once. How loud a note plays comes from your finger itself: a light fingertip plays soft, a flat finger plays loud, and landing fast adds a little. With an Apple Pencil, how hard you press is the whole story, for loudness and for pressure while you hold. The on-screen piano keys play at one loudness.
+
+- **Knobs:** drag up or down. Hold a knob for a moment to see its help line.
+- **The photo:** drag the line to move it.
+- **Sculpt:** Pencil pressure is the brush's strength; turn on *A fingertip's size sizes it* to size the brush with your finger.
+
+On a Mac the trackpad plays instead: see [The trackpad and the mouse](https://redthoroughbred.github.io/redsynth/guide/mac.html#trackpad).
+
+## A keyboard on an iPad
+
+With a keyboard attached, these work on an iPad too: V for Play view and Esc to leave it, ⌘S to save, ⌘E for Edit, ⌘/ for help lines, ⌘⇧K for the pad, and in Loops and Samples Space, ⌘R and ⌘L. The letters don't play notes on an iPad; that is a Mac thing. The full list is in [Every keyboard shortcut](https://redthoroughbred.github.io/redsynth/guide/mac.html#keys).
+
+## Getting photos in
+
+The photo button opens the system's photo picker. You choose the photos; the app never sees the rest of your library, so it doesn't ask for permission. Photos from Files or another app come in by drag and drop on an iPad. There is no camera button: take the picture with the Camera app first.
+
+## Record a video (iPhone)
+
+On an iPhone, **…** › **Record a video** films the screen with the app's own sound, not the microphone. A red **Stop** button sits at the top while it records. When you stop, the share sheet opens: send it, or **Save to Photos** (the first time, the app asks to add to your photo library). The video is an MP4; the app deletes its own copy when the sheet closes. If the screen is being mirrored or recorded already, it says *Recording isn't available right now*.
+
+## Recording samples
+
+In the Sample Editor, **Record** uses the microphone: 1, 2, 4 or 8 bars at the clock's tempo, or until you press Stop, with a count-in. The first time, iOS asks; the app's reason reads *RedSynth records samples from the microphone when you press Record in the Sample Editor. Nothing leaves the device.* **Import** opens Files for WAV, AIFF, MP3 or M4A, up to 60 seconds.
+
+## GarageBand on iPhone and iPad
+
+The same Audio Unit works in GarageBand and other Audio Unit apps on iPhone and iPad. Open RedSynth Pad once first. Step by step: [GarageBand on an iPad](https://redthoroughbred.github.io/redsynth/guide/hosts.html#gb-ipad).
+
+## MIDI keyboards
+
+A USB MIDI keyboard plugged into the iPhone or iPad plays right away; RedSynth Pad listens to every MIDI source and needs no setup. It has no Bluetooth pairing screen of its own. An MPE controller wants **MPE Zone** on Edit's Setup page.
+
+## Fixes on iPhone and iPad
+
+### Notes sound late
+
+Bluetooth headphones add a delay you can hear. Wired headphones or the speaker are quicker. More in [Notes sound late](https://redthoroughbred.github.io/redsynth/guide/help.html#late).
+
+### Recording says the microphone isn't allowed
+
+Settings › Privacy & Security › Microphone, then turn on RedSynth Pad.
+
+### Record a video doesn't start
+
+Stop screen mirroring or any other screen recording first.
+
+### The screen looks like an iPhone's on my iPad
+
+RedSynth Pad has a narrow strip in Split View or Slide Over. Give it more of the screen.
+
+Everything else: [Fixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html).
+
+[BeforeOn a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html)[NextThe photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.html)
+
+---
+
 # The pad
 
 Source: https://redthoroughbred.github.io/redsynth/guide/pad.html · Updated 2026-12-17 · RedSynth Pad
@@ -1574,7 +2136,7 @@ The **Guide** button walks a first photo through in five small steps, over the p
 - **Try your own paintings and drawings.** A brush stroke is a pattern too.
 - The same scene at a different time of day is a different instrument. Take two and compare.
 
-[BeforeTry this](https://redthoroughbred.github.io/redsynth/guide/recipes.html)[NextSpace and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.html)
+[BeforeOn iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html)[NextSpace and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.html)
 
 ---
 
@@ -2146,7 +2708,7 @@ Everything is also reachable by touch. You never need a controller.
 - **GarageBand may send everything on one channel**, so the drum kit and the samples might not be reachable from GarageBand's own keyboard. The plugin's own pad plays them: use its Drums and Samples modes.
 - **Several copies share memory.** On an iPhone or iPad, all the copies of a plugin in one song share a fixed amount of memory set by the system. If a song with many copies misbehaves, freeze or bounce some tracks.
 
-[BeforeEvery knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html)[NextFixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html)
+[BeforeEvery setting](https://redthoroughbred.github.io/redsynth/guide/settings.html)[NextFixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html)
 
 ---
 
@@ -2531,7 +3093,130 @@ Your controller and the clock. No sound saves these.
 |----|----|----|----|
 | Drum Channel | Channel 10 · Offdouble-tap: Channel 10 | Which MIDI channel plays the drum kit. Channel 10 is the usual one; Off for no drums. |  |
 
-[BeforeSynth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html)[NextGarageBand and MIDI](https://redthoroughbred.github.io/redsynth/guide/hosts.html)
+[BeforeSynth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html)[NextEvery setting](https://redthoroughbred.github.io/redsynth/guide/settings.html)
+
+---
+
+# Every setting
+
+Source: https://redthoroughbred.github.io/redsynth/guide/settings.html · Updated 2026-12-17 · RedSynth Pad
+
+> Plain-text copy of a RedSynth Pad web page, made for pasting into an AI assistant. Pictures and sound clips are linked by URL; the words are the same as the web page.
+
+RedSynth Pad has no Settings screen: each choice sits next to the thing it changes. This page collects them all, with every option and where it starts. The knobs in Edit have their own page, [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html).
+
+## The pad
+
+In the bar above the pad, for Lanes, Chords and Photo. In the other modes the key controls are dimmed.
+
+| Setting | Choices | Starts at |
+|----|----|----|
+| Mode | Lanes, Chords, Drums, Photo, Touch FX, Loops, Samples | Lanes |
+| Key | C, C♯, D, E♭, E, F, F♯, G, A♭, A, B♭, B | C |
+| Scale | Chromatic, Major, Natural minor, Major pentatonic, Minor pentatonic, Blues, Dorian | Major pentatonic |
+| Octave | − and + move the lowest note | C3 |
+| Octaves across | 1, 2 or 3 octaves | 2 |
+| Steps or Glide | Steps lands on the scale's notes; Glide slides between them (Lanes and Photo) | Steps |
+| Hold the pointer | Mac only: ⌘⇧T, Esc frees it | Off |
+
+## Pad colours
+
+The round button at the end of the bar.
+
+![The Pad colours panel: nine schemes, Glow and Trail sliders](https://redthoroughbred.github.io/redsynth/assets/mac/pad-colours.webp)
+
+Pad colours.
+
+| Setting | Choices | Starts at |
+|----|----|----|
+| Scheme | Photo (the photo's own colours), One colour, Gradient, Mono, Amber, Phosphor, Ice, Brass, Signal | Photo |
+| Colour wells | One colour has **Colour**; Gradient has **Low notes** and **High notes** |  |
+| Glow | 35 to 160 % | 100 % |
+| Trail | Off, up to three times the usual length | 0.6 s |
+| Usual glow and trail | Puts Glow and Trail back |  |
+
+## The clock and loops
+
+In the bar above the pad in Loops and Samples. Inside GarageBand or Logic Pro the tempo follows the song and reads *host*.
+
+| Setting | Choices | Starts at |
+|----|----|----|
+| Tempo | 40 to 240 beats per minute; quick picks 80, 90, 100, 110, 120, 128, 140, 160, 174 | 120 |
+| A new loop's length | 1, 2, 4, 8 or 16 bars | 2 bars |
+| Count-in | Off, 1 bar, 2 bars | 1 bar |
+| Click | Off, While recording, Always | While recording |
+| Quantise on input | Snap what you record to the grid |  |
+| Stop | Stop all loops at the bar, or Stop everything now |  |
+
+## The line
+
+The **Line** button on the photo, when the photo plays as Scan.
+
+| Setting | Choices |
+|----|----|
+| Which way | Down, Across, Slant |
+| How it moves | Hold, Sweep, Bounce, Fall, Rise, Jump, Random, Drift |
+| Speed | Free (slow to fast; the panel says how long a lap takes) or To the beat |
+| How much of the photo | From a few rows to all of it |
+| Hold here | Stops the line where it is |
+| Back to Strike | Plays the photo as Strike again |
+
+## How the photo plays
+
+| Setting | Choices |
+|----|----|
+| Plays as | Scan (a line reads the photo), Strike (the photo is an object you strike), Space (two or three photos make a room) |
+| What Strike makes | Ringing object, Plucked string, Ladder bass, Clean lead, Bowed string, Organ, Breathy flute: the photo picks one; **Strike it as** on Edit's Photo page changes it |
+| Filter | Original, Cartoon, Sketch, Dream, Spectrum, Thermal |
+| Photos | One for a sound; a second (the side view) and a third (the view from above) make a space |
+
+More in [The photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.html) and [Space and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.html).
+
+## Edit's Setup page
+
+The last page of Edit is for your controller and the clock. *No sound saves these*: they stay as you set them whichever sound you open.
+
+![Edit's Setup page: Global with Bend Range 2 semitones and Tempo 120 BPM; Expression with MPE Zone Off and Note Bend 48 semitones; Drums with Drum Channel 10](https://redthoroughbred.github.io/redsynth/assets/mac/edit-setup.webp)
+
+The Setup page.
+
+| Setting      | What it is                            | Starts at    |
+|--------------|---------------------------------------|--------------|
+| Bend Range   | How far the pitch wheel bends         | 2 semitones  |
+| Tempo        | The clock's tempo                     | 120 BPM      |
+| MPE Zone     | Turn on for an MPE controller         | Off          |
+| Note Bend    | How far one note bends in MPE         | 48 semitones |
+| Drum Channel | The MIDI channel that plays the drums | Channel 10   |
+
+## Samples
+
+In the Sample Editor, for the sample that is open.
+
+| Setting | Choices |
+|----|----|
+| How a slice plays | One-shot (plays to the end), Gate (while you hold), Loop |
+| Volume | The sample's volume, in % |
+| Choke | No choke, or Choke group 1 to 8: a pad cuts off the others in its group |
+| Tempo | Detect, Tap, type it, halve (÷ 2) or double (× 2) |
+| Slices | By onsets (with a sensitivity slider), Grid 8, Grid 16, Whole |
+| The bank | Fill pads from the slices, Whole sample → slot, Clear the bank; 16 slots on MIDI channel 11 |
+| Recording | 1, 2, 4 or 8 bars at the clock's tempo, or until Stop |
+
+## The four knobs and Edit
+
+**Tone** (brighter), **Space** (bigger), **Grit** (dirtier) and **Wobble** (moving) are on every screen. Edit holds every control of the sound on six pages: Sound, Motion, Effects, Photo, Drums and Setup. Each one is listed in [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html).
+
+## What is remembered, and where
+
+| Kept in | What |
+|----|----|
+| A saved sound (My sounds, or a file you send) | Every knob, the photos, the sculpt: exactly what you hear |
+| Your photos | Every photo you play, by itself: the newest 24 |
+| The app, between launches | The last sound you played, the pad colours, the tempo, a new loop's length, the count-in and the click |
+| Your song, in GarageBand or Logic Pro | The plugin's sound and its photos; the plugin keeps its own pad colours |
+| Nowhere else | No account, no cloud, no analytics: nothing leaves the device |
+
+[BeforeEvery knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html)[NextGarageBand and MIDI](https://redthoroughbred.github.io/redsynth/guide/hosts.html)
 
 ---
 
@@ -2787,7 +3472,7 @@ Next, try: [saving what you made](https://redthoroughbred.github.io/redsynth/gui
 
 [↑ All recipes](https://redthoroughbred.github.io/redsynth/guide/recipes.html#list)
 
-[BeforeHelp & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html)[NextThe photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.html)
+[BeforeHelp & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html)[NextEvery screen](https://redthoroughbred.github.io/redsynth/guide/screens.html)
 
 ---
 
@@ -3148,7 +3833,7 @@ Two counts, with the maths shown. At least 10^(28,275) different spaces can be s
 
 ## Keyboard shortcuts
 
-On a Mac, and on an iPad with a keyboard attached.
+On a Mac, and on an iPad with a keyboard attached. The full list, with where each one works, is in [On a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html#keys).
 
 | Keys | Does |
 |----|----|
@@ -3157,6 +3842,7 @@ On a Mac, and on an iPad with a keyboard attached.
 | ⌘⇧K | Pad or on-screen keyboard |
 | ⌘⇧T | Hold the pointer over the pad (Mac). Esc frees it. |
 | ⌘/ | Help lines on every control |
+| ⌘S | Save the sound in My sounds (on a Mac, Sound › Save Sound…) |
 | ⌘E | Edit: every control of the sound (on a Mac, Sound › Edit Sound) |
 | ⌘. | All Notes Off |
 | ⌘L | Open the Loop or Sample Editor |

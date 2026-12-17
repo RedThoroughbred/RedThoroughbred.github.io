@@ -6,18 +6,20 @@
 - A photo plays three ways: Scan (a line reads it as a wave), Strike (one photo as one of seven instruments: a ringing object, a plucked string, a ladder bass, a clean lead, a bowed string, an organ or a breathy flute) and Space (two or three photos as a 3D block). The photo picks the instrument from twelve measures; you can pick another.
 - The pad has seven modes: Lanes, Chords, Drums, Photo, Touch FX, Loops, Samples. Four knobs under it: Tone, Space, Grit, Wobble. Sculpt paints on a photo or into a space.
 - The synth: 16 voices, 144 built-in sounds, nine synthesized drums, a 16-slot sampler, six effects. Edit shows 176 controls on six pages; the Audio Unit exposes 177 parameters.
-- Play it with touch, Apple Pencil (iPad), a Mac trackpad with Force Touch, or a MIDI/MPE keyboard.
+- Play it with touch (up to ten fingers), Apple Pencil (iPad), a Mac trackpad with Force Touch, the Mac's own keyboard in Play view (the letters are piano keys), or a MIDI/MPE keyboard. MIDI in only; no MIDI out.
+- On iPhone only, … › Record a video films the screen with the app's sound (not the microphone) as an MP4 to share or save to Photos. The Mac has its own menu bar: Sound (Save Sound… ⌘S, Edit Sound ⌘E) and Play (Play View ⇧⌘P, Hide the Pad ⇧⌘K, All Notes Off ⌘., Play / Stop the Clock, Record a Loop ⇧⌘R); Edit opens in its own window on a Mac.
 - Privacy: no data collected, no account, no analytics, no ads, no network access. Photos stay on the device.
 - Not in the app: AI features, Siri or Shortcuts actions. An AI can still help you learn it, plan sounds and sessions, and play it over MIDI (see Things you can do).
 
 ## Docs
 
-- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/llms-full.txt): all 9 pages below, joined
+- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/llms-full.txt): all 10 pages below, joined
 - [RedSynth Pad](https://redthoroughbred.github.io/redsynth/index.md): what the app is, the seven instruments, the pad, the Mac and GarageBand, in one page
 - [How RedSynth Pad turns a photo into an instrument](https://redthoroughbred.github.io/redsynth/how.md): step by step: rows become waves, the strike, the sing, the vowel, shimmer, the seven instruments, Space and Sculpt
 - [Things you can do with RedSynth Pad](https://redthoroughbred.github.io/redsynth/ideas.md): ideas with ready prompts to paste into an AI assistant, and four ways to use AI with the app
 - [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.md): tap Photo, choose a picture, play it: what the app does with it
 - [A photo as an instrument in Logic Pro or GarageBand](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.md): load the Audio Unit on a Software Instrument track, give it a photo, play, save and automate
+- [How do I play a synth with my Mac's keyboard?](https://redthoroughbred.github.io/redsynth/play-a-synth-with-your-mac-keyboard.md): in Play view the letters A to ' are piano keys; Z and X move an octave
 - [Watch RedSynth Pad being played](https://redthoroughbred.github.io/redsynth/watch.md): short films, each with what it shows
 - [RedSynth Pad support](https://redthoroughbred.github.io/redsynth/support.md): what you need, quick fixes and how to reach the developer
 - [RedSynth Pad privacy](https://redthoroughbred.github.io/redsynth/privacy.md): no data collected, no account, no network access
@@ -25,15 +27,19 @@
 
 ## The guide
 
-- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/guide/llms-full.txt): all 11 pages below, joined
+- [Everything in this section, one file](https://redthoroughbred.github.io/redsynth/guide/llms-full.txt): all 15 pages below, joined
 - [The RedSynth Pad guide: start here](https://redthoroughbred.github.io/redsynth/guide/index.md): first launch to first sound in five minutes
 - [Help & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.md): 35 short how-tos, from your first photo to loops, samples, spaces and GarageBand
+- [Every screen](https://redthoroughbred.github.io/redsynth/guide/screens.md): each screen, panel and sheet in order, with Mac pictures and what differs on iPhone and iPad
+- [RedSynth Pad on a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.md): the window, every menu, every keyboard shortcut, the trackpad, the letters as a piano, Edit's window, Logic Pro and GarageBand, MIDI, files, fixes
+- [RedSynth Pad on iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.md): the … menu, upright and sideways, the iPad and Split View, fingers and Pencil, a keyboard on an iPad, recording a video, samples, MIDI, fixes
 - [The pad](https://redthoroughbred.github.io/redsynth/guide/pad.md): seven modes, the key, the pad's colours, touch, trackpad and Pencil, loops and samples
 - [The photo instrument](https://redthoroughbred.github.io/redsynth/guide/photo.md): getting a photo in, what it becomes, the seven instruments, the scan line, Play view
 - [Sounds and the synth](https://redthoroughbred.github.io/redsynth/guide/sounds.md): your photo sounds, the 144 built-in sounds, the macros and Edit
 - [Space and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.md): two or three photos as a 3D space; Sculpt, the brush that changes a sound by hand
 - [GarageBand and MIDI](https://redthoroughbred.github.io/redsynth/guide/hosts.md): the Audio Unit, automation, MIDI and MPE controllers
 - [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.md): all 176 controls of Edit, page by page, with ranges and what each does
+- [Every setting](https://redthoroughbred.github.io/redsynth/guide/settings.md): every choice outside the Edit knobs with its options and starting value, and what the app remembers
 - [Try this](https://redthoroughbred.github.io/redsynth/guide/recipes.md): ten recipes, step by step: a beat, your voice chopped, a space, a sound for a friend, GarageBand
 - [Synth basics: what the knobs mean](https://redthoroughbred.github.io/redsynth/guide/basics.md): waves, filters, envelopes, LFOs, oscillators and effects, one idea at a time
 - [Fixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.md): troubleshooting, FAQ, shortcuts and a glossary

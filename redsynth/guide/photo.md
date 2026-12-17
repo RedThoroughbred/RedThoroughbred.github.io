@@ -248,4 +248,4 @@ The **Guide** button walks a first photo through in five small steps, over the p
 - **Try your own paintings and drawings.** A brush stroke is a pattern too.
 - The same scene at a different time of day is a different instrument. Take two and compare.
 
-[BeforeTry this](https://redthoroughbred.github.io/redsynth/guide/recipes.html)[NextSpace and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.html)
+[BeforeOn iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html)[NextSpace and Sculpt](https://redthoroughbred.github.io/redsynth/guide/space.html)

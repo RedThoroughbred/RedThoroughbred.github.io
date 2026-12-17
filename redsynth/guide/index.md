@@ -19,7 +19,7 @@ Start with one minute. Then try a recipe, or read a chapter when you want to kno
 
 Looking for one task? [Help & How-To](https://redthoroughbred.github.io/redsynth/guide/howto.html) has 35 short how-tos, the FAQ and the fixes on one page.
 
-Two common questions have their own short pages: [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.html) and [How do I use a photo as an instrument in Logic Pro or GarageBand?](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html)
+Three common questions have their own short pages: [How do I turn a photo into a sound?](https://redthoroughbred.github.io/redsynth/photo-to-sound.html) [How do I use a photo as an instrument in Logic Pro or GarageBand?](https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html) and [How do I play a synth with my Mac's keyboard?](https://redthoroughbred.github.io/redsynth/play-a-synth-with-your-mac-keyboard.html)
 
 New to synthesizers? [Synth basics](https://redthoroughbred.github.io/redsynth/guide/basics.html) explains what the knobs mean, with drawings and sounds, and [Every knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html) lists every control in Edit.
 
@@ -31,7 +31,7 @@ A few things people can make today, each with its recipe.
 
 ## The chapters
 
-[*★* **Try this** Ten recipes, step by step: a beat, your own samples, a space, sending a sound, GarageBand.](https://redthoroughbred.github.io/redsynth/guide/recipes.html) [*01* **The photo instrument** Getting a photo in, what it becomes, the scan line and how it moves, Play view.](https://redthoroughbred.github.io/redsynth/guide/photo.html) [*02* **Space and Sculpt** Two or three photos as a room you strike and fly a loop through, and a brush to change any photo sound by hand.](https://redthoroughbred.github.io/redsynth/guide/space.html) [*03* **The pad** Seven modes, the key, the pad's colours, fingers, trackpad and Pencil, loops and samples.](https://redthoroughbred.github.io/redsynth/guide/pad.html) [*04* **Sounds and the synth** Your photo sounds, the 144 built-in ones, four macros, Edit, and every control in one line each.](https://redthoroughbred.github.io/redsynth/guide/sounds.html) [*05* **GarageBand and MIDI** Loading the Audio Unit, automation, keyboards and controllers.](https://redthoroughbred.github.io/redsynth/guide/hosts.html) [*06* **Fixes, questions, words** When something's wrong, the FAQ, every shortcut, a glossary.](https://redthoroughbred.github.io/redsynth/guide/help.html)
+[*★* **Try this** Ten recipes, step by step: a beat, your own samples, a space, sending a sound, GarageBand.](https://redthoroughbred.github.io/redsynth/guide/recipes.html) [*01* **The photo instrument** Getting a photo in, what it becomes, the scan line and how it moves, Play view.](https://redthoroughbred.github.io/redsynth/guide/photo.html) [*02* **Space and Sculpt** Two or three photos as a room you strike and fly a loop through, and a brush to change any photo sound by hand.](https://redthoroughbred.github.io/redsynth/guide/space.html) [*03* **The pad** Seven modes, the key, the pad's colours, fingers, trackpad and Pencil, loops and samples.](https://redthoroughbred.github.io/redsynth/guide/pad.html) [*04* **Sounds and the synth** Your photo sounds, the 144 built-in ones, four macros, Edit, and every control in one line each.](https://redthoroughbred.github.io/redsynth/guide/sounds.html) [*05* **GarageBand and MIDI** Loading the Audio Unit, automation, keyboards and controllers.](https://redthoroughbred.github.io/redsynth/guide/hosts.html) [*★* **Every screen** Each screen, panel and sheet in the order you meet them, with Mac pictures.](https://redthoroughbred.github.io/redsynth/guide/screens.html) [*⌘* **On a Mac** The window, every menu and shortcut, the trackpad, the letters as a piano, Logic Pro and GarageBand.](https://redthoroughbred.github.io/redsynth/guide/mac.html) [*☝* **On iPhone and iPad** The … menu, upright and sideways, Split View, fingers and Pencil, recording a video.](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html) [*⚙* **Every setting** Every choice outside Edit, with its options and where it starts.](https://redthoroughbred.github.io/redsynth/guide/settings.html) [*06* **Fixes, questions, words** When something's wrong, the FAQ, every shortcut, a glossary.](https://redthoroughbred.github.io/redsynth/guide/help.html)
 
 ## What you need
 
@@ -90,7 +90,11 @@ On a narrow window, or an iPad held upright, the buttons shrink to icons and may
 | Sculpt's brush | A finger; the brush's settings rise from the bottom | A finger or Apple Pencil; the Pencil's pressure is the strength | The trackpad or a mouse; scroll sizes the brush |
 | Help on a control | Hold a finger still on it | Hold a finger still on it | Rest the pointer on it |
 | About | The **…** menu, top right | The small "i", bottom right | The app menu |
-| Keyboard shortcuts | With a keyboard attached | With a keyboard attached | Always ([the list](https://redthoroughbred.github.io/redsynth/guide/help.html#keys)) |
+| Keyboard shortcuts | With a keyboard attached | With a keyboard attached | Always ([the list](https://redthoroughbred.github.io/redsynth/guide/mac.html#keys)) |
+| The computer keyboard as a piano | No | No | In Play view: [the letters play notes](https://redthoroughbred.github.io/redsynth/guide/mac.html#typing) |
+| Record a video of the screen | The **…** menu › **Record a video** | No | No |
+
+Each has its own chapter, with pictures: [On a Mac](https://redthoroughbred.github.io/redsynth/guide/mac.html) (every menu, every shortcut, the trackpad, the plugin) and [On iPhone and iPad](https://redthoroughbred.github.io/redsynth/guide/iphone-ipad.html) (the … menu, sideways, Split View, Pencil, recording a video). [Every screen](https://redthoroughbred.github.io/redsynth/guide/screens.html) walks through each screen, and [Every setting](https://redthoroughbred.github.io/redsynth/guide/settings.html) lists every choice outside Edit.
 
 ## Where your things are kept
 

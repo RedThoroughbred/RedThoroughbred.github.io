@@ -100,4 +100,4 @@ Everything is also reachable by touch. You never need a controller.
 - **GarageBand may send everything on one channel**, so the drum kit and the samples might not be reachable from GarageBand's own keyboard. The plugin's own pad plays them: use its Drums and Samples modes.
 - **Several copies share memory.** On an iPhone or iPad, all the copies of a plugin in one song share a fixed amount of memory set by the system. If a song with many copies misbehaves, freeze or bounce some tracks.
 
-[BeforeEvery knob](https://redthoroughbred.github.io/redsynth/guide/knobs.html)[NextFixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html)
+[BeforeEvery setting](https://redthoroughbred.github.io/redsynth/guide/settings.html)[NextFixes, questions, words](https://redthoroughbred.github.io/redsynth/guide/help.html)
