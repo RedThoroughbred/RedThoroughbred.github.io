@@ -445,7 +445,7 @@ ol.firstmin .dev{display:block;margin-top:10px;padding-top:10px;border-top:1px s
 ol.firstmin .dev>span{display:block}
 ol.firstmin .dev>span+span{margin-top:5px}
 ol.firstmin .dev .badge{margin:0 6px 0 0}
-.after{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.after{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
 .after a{font-size:14.5px;text-decoration:none;border:1px solid var(--line2);background:var(--s1);border-radius:999px;padding:7px 14px;color:var(--t1)}
 .after a:hover{background:var(--s2)}
 
@@ -578,3 +578,4 @@ article .film video{border:0;border-radius:0}
 .shots figure{margin:0}
 .devs li{line-height:1.5}
 main p code,main li code{overflow-wrap:anywhere;word-break:break-all;white-space:normal}
+article figure.fit img{width:auto;max-width:100%;height:auto}
