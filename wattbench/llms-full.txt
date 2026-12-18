@@ -6,7 +6,7 @@ Index of every page: https://redthoroughbred.github.io/wattbench/llms.txt
 
 # WattBench
 
-Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -156,7 +156,7 @@ Open **Settings → Diagnostics** in the app to see the Bluetooth log and raw fr
 
 # WattBench user guide
 
-Source: https://redthoroughbred.github.io/wattbench/guide.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/guide.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -544,7 +544,7 @@ Gear menu → **Diagnostics** → **Share**, then send it with your question fro
 
 # WattBench test recipes
 
-Source: https://redthoroughbred.github.io/wattbench/recipes.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/recipes.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -665,7 +665,7 @@ Lithium packs with small JST plugs have no USB, so the FNB58 can't measure them 
 
 # Things you can do with WattBench
 
-Source: https://redthoroughbred.github.io/wattbench/ideas.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/ideas.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -1161,7 +1161,7 @@ The test recipes, read by your AI
 
 # WattBench support
 
-Source: https://redthoroughbred.github.io/wattbench/support.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/support.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -1234,7 +1234,7 @@ If you use GitHub, you can also [open an issue](https://github.com/RedThoroughbr
 
 # WattBench privacy policy
 
-Source: https://redthoroughbred.github.io/wattbench/privacy.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/privacy.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 

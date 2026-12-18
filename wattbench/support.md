@@ -1,6 +1,6 @@
 # WattBench support
 
-Source: https://redthoroughbred.github.io/wattbench/support.html · Updated 2026-12-17 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/support.html · Updated 2026-12-18 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
