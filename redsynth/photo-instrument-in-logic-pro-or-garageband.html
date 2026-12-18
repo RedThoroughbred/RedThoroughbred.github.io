@@ -1,71 +1,12 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How do I use a photo as an instrument in Logic Pro or GarageBand? · RedSynth Pad</title>
-<meta name="description" content="Load RedSynth Pad as an Audio Unit instrument on a Software Instrument track in Logic Pro or GarageBand on a Mac, then give it a photo and play. Steps, saving, automation and what has been tested.">
-<meta name="theme-color" content="#0c0d10" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)"><script>try{var t=localStorage.getItem('rs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="canonical" href="https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html">
-<link rel="alternate" type="text/markdown" href="https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.md" />
-<link rel="icon" href="assets/icon.png?v=2"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2"><link rel="stylesheet" href="styles.css?v=19"><script src="site.js?v=7" defer></script><script src="/assets/ai-share.js?v=1" defer></script><meta property="og:type" content="article"><meta property="og:title" content="How do I use a photo as an instrument in Logic Pro or GarageBand?"><meta property="og:description" content="Load RedSynth Pad as an Audio Unit instrument on a Software Instrument track in Logic Pro or GarageBand on a Mac, then give it a photo and play. Steps, saving, automation and what has been tested."><meta property="og:url" content="https://redthoroughbred.github.io/redsynth/photo-instrument-in-logic-pro-or-garageband.html"><meta property="og:image" content="https://redthoroughbred.github.io/redsynth/assets/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do I use a photo as an instrument in Logic Pro or GarageBand? · RedSynth Pad · moved to redsynthpad.com</title>
+<link rel="canonical" href="https://redsynthpad.com/photo-instrument-in-logic-pro-or-garageband">
+<meta name="robots" content="noindex,follow">
+<script>location.replace("https://redsynthpad.com/photo-instrument-in-logic-pro-or-garageband"+location.hash);</script>
+<meta http-equiv="refresh" content="0; url=https://redsynthpad.com/photo-instrument-in-logic-pro-or-garageband">
+<style>body{font:17px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;background:#000;color:#f5f5f7;display:grid;place-items:center;min-height:90vh;margin:0;padding:24px;text-align:center}a{color:#6cb6ff}</style>
 </head><body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="./"><img src="assets/icon.png?v=2" alt="" width="30" height="30"><span>RedSynth Pad</span></a><nav aria-label="Site"><a href="./">Home</a><a href="how.html">How it works</a><a href="watch.html">Watch</a><a href="guide/">Guide</a><a href="press.html">Press</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav><button class="theme" type="button" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button></header>
-<main id="main" class="plain">
-<h1>How do I use a photo as an instrument in Logic Pro or GarageBand?</h1>
-<p class="lede">RedSynth Pad is an Audio Unit instrument, so it loads on a Software Instrument track in Logic Pro or GarageBand on a Mac, and the photo you gave it is the instrument. Open the app once first, so the Mac knows the plugin exists.</p>
-<!-- ai-share --><div class="ai-share" data-md="/redsynth/photo-instrument-in-logic-pro-or-garageband.md"><span class="ai-share-h">Ask an AI about this page</span><button type="button" class="ai-btn primary" data-copy-ai>Copy for AI</button><a class="ai-btn" href="https://claude.ai/new?q=Read%20https%3A%2F%2Fredthoroughbred.github.io%2Fredsynth%2Fphoto-instrument-in-logic-pro-or-garageband.md%3A%20it%20is%20the%20%22A%20photo%20as%20an%20instrument%20in%20Logic%20Pro%20or%20GarageBand%22%20page%20of%20the%20docs%20for%20RedSynth%20Pad%2C%20a%20photo-to-synth%20app.%20Use%20it%20to%20answer%20my%20questions%20about%20RedSynth%20Pad%2C%20and%20tell%20me%20when%20the%20page%20does%20not%20cover%20something.%20My%20question%3A%20" target="_blank" rel="noopener">Open in Claude</a><a class="ai-link" href="/redsynth/photo-instrument-in-logic-pro-or-garageband.md">Markdown</a><a class="ai-link" href="/redsynth/llms.txt">llms.txt</a><a class="ai-link" href="/redsynth/ideas.html#ai">How this works</a></div><!-- /ai-share -->
-
-<div class="pair"><figure><img src="assets/au-panel.jpg" alt="The RedSynth Pad plugin's compact panel in a music app on a Mac: a photo with its line, a few buttons and the four knobs" width="1600" height="667"><figcaption>The plugin's panel, inside a music app.</figcaption></figure></div>
-
-<h2>First: open the app once</h2>
-<p>The plugin lives inside the app. Opening RedSynth Pad once tells your Mac that the plugin exists. After that, music apps can find it as <b>RedSynth Pad</b>, made by <b>RedSynth</b>. If a music app was already open, quit it and open it again.</p>
-
-<h2>Logic Pro on a Mac</h2>
-<ol>
-<li>Create a project and add a Software Instrument track.</li>
-<li>Click the track's instrument slot.</li>
-<li>Choose <b>AU Instruments</b>, then <b>RedSynth</b>, then <b>RedSynth Pad</b>.</li>
-<li>Click the plugin's name to open its window, choose or drop in a photo, and play.</li>
-</ol>
-
-<h2>GarageBand on a Mac</h2>
-<ol>
-<li>Create a project and add a Software Instrument track.</li>
-<li>Open Smart Controls (press <kbd>B</kbd>).</li>
-<li>In the plug-in area on the left, click the instrument slot.</li>
-<li>Choose <b>AU Instruments</b>, then <b>RedSynth</b>, then <b>RedSynth Pad</b>.</li>
-<li>Click the plugin's name to open its window, and play.</li>
-</ol>
-<p>If you don't see AU Instruments, look in GarageBand, Settings, Audio/MIDI for <b>Enable Audio Units</b> and tick it.</p>
-
-<h2>Using the photo</h2>
-<ul>
-<li>You can drop a photo on the plugin's window on a Mac. Drop two or three together and they become one sound, a space.</li>
-<li>The plugin has a Pad button that swaps the photo for the pad, so you can play the photo by touch or trackpad inside the music app.</li>
-<li>The photo, or the two or three photos of a space, and every control are saved inside your project. The song opens with its instrument, even on another device with RedSynth Pad installed. Reopening a project doesn't replay the breakdown.</li>
-<li>The app's built-in sounds appear as the plugin's presets.</li>
-</ul>
-
-<h2>Recording and automation</h2>
-<p>Everything you can turn is a parameter your music app can see and automate. The most useful to record are the four macros (Tone, Space, Grit and Wobble), Scan, which is the scan line travelling through the photo, the space's loop, Cutoff and any effect's mix. The Touch FX effects are parameters too.</p>
-<p>Inside a music app, RedSynth Pad follows the song's tempo. Synced delay, LFOs, the Touch FX delay and gate, sample loops and your own loops all keep the beat. One limit today: loops launch on RedSynth Pad's own bar line, which may not be the song's bar line, so start them by ear or record their output.</p>
-
-<h2>What has been tested, and the limits</h2>
-<ul>
-<li>It has been tested in GarageBand and Logic Pro on the Mac. It passes Apple's Audio Unit validation tool.</li>
-<li>On iPhone and iPad, no music app has been tested yet. Other Audio Unit hosts on the Mac have not been tried yet either.</li>
-<li>Apps that only load VST or CLAP plugins can't load it.</li>
-<li>There is no microphone inside a music app, because Apple doesn't let plugins record. Record samples in the app.</li>
-<li>GarageBand may send everything on one channel, so the drum kit and the samples might not be reachable from GarageBand's own keyboard. The plugin's own pad plays them, in its Drums and Samples modes.</li>
-</ul>
-
-<h2>The app</h2>
-<p>RedSynth Pad turns a photo into a synthesizer you play with your fingers, on iPhone (iOS 18 or later), iPad (iPadOS 18 or later) and Mac (macOS 15 or later, Apple silicon). The Audio Unit comes with the same purchase: $9.99 once, no subscription. GarageBand and Logic Pro are Apple's apps and are not included. <a href="https://apps.apple.com/app/id6834988862">RedSynth Pad on the App Store</a>.</p>
-<p>More: <a href="guide/hosts.html">GarageBand and MIDI</a> in the guide, and <a href="photo-to-sound.html">how to turn a photo into a sound</a>.</p>
-</main>
-<footer>
-<nav aria-label="Footer"><a href="./">Home</a><a href="how.html">How it works</a><a href="watch.html">Watch</a><a href="guide/">Guide</a><a href="press.html">Press kit</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="../">More apps by Seth Egger</a></nav>
-<p>Made by <a href="../">Seth Egger</a>, an independent developer in Kentucky.</p>
-<p>Apple, iPhone, iPad, Mac, Apple Pencil and GarageBand are trademarks of Apple Inc. App Store is a service mark of Apple Inc. RedSynth Pad is not affiliated with or endorsed by Apple.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<p>RedSynth Pad has its own website now.<br><a href="https://redsynthpad.com/photo-instrument-in-logic-pro-or-garageband">redsynthpad.com/photo-instrument-in-logic-pro-or-garageband</a></p>
+</body></html>

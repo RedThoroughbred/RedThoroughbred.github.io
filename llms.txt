@@ -4,6 +4,6 @@
 
 ## Apps
 
-- [RedSynth Pad](https://redthoroughbred.github.io/redsynth/llms.txt): turns a photo into a synthesizer you play with your fingers, on iPhone, iPad and Mac, and an AUv3 Audio Unit. Everything in one file: https://redthoroughbred.github.io/redsynth/llms-full.txt and https://redthoroughbred.github.io/redsynth/guide/llms-full.txt
+- [RedSynth Pad](https://redsynthpad.com/llms.txt): turns a photo into a synthesizer you play with your fingers, on iPhone, iPad and Mac, and an AUv3 Audio Unit. Everything in one file: https://redsynthpad.com/llms-full.txt
 - [WattBench](https://redthoroughbred.github.io/wattbench/llms.txt): a live power meter app for the FNIRSI FNB58 USB meter, on iPhone, iPad and Mac. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE. Everything in one file: https://redthoroughbred.github.io/wattbench/llms-full.txt
 - [Repot](https://therepotapp.com/llms.txt): plant care and worm bins on iPhone, on its own site. Everything in one file: https://therepotapp.com/llms-full.txt
