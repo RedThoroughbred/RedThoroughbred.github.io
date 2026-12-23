@@ -1,0 +1,23 @@
+title: Base stations and the Den
+short: Base station
+desc: A Den is optional in Wildcat Mesh. Turn a plugged-in Meshtastic node into a base station in one tap, and what the full Den is, which is not public yet.
+answer: A Den is optional: every game works with just phones and nodes. In one tap you can turn a node that stays plugged in into a simple base station. A fuller, computer-based Den exists but its software isn't public yet.
+order: 130
+old: den
+related: base-station coverage-walk fix:den-offline
+---
+## The one-tap base station
+For a node that stays plugged in at home or up high. Connect it, open **Node settings** and tap **Make this node my Den**.
+
+It gets a fixed position (where your phone is now), an hourly position and heartbeat, a relaying role, and store and forward where the board supports it. It restarts once. Full steps: [make a base station](/how-to/base-station.html).
+
+This needs no computer and works today.
+
+## The full Den
+A Raspberry Pi or other computer with a node plugged in, running the Wildcat Den software. It listens day and night and adds a week of message history, node lists, coverage maps, Territory and refereed hunts.
+
+!warn The Den software isn't public yet. The screens for it are in the app (**≡** › **Den (base station)**, **Coverage walk / drive**, **Territory**, **Host on the Den**), but without a Den they stay empty. Nothing else in the app depends on it.
+
+If you do run one: open **≡** › **Den (base station)**, tap **Enter Den address** and type its address and port. The phone must be on the same network, or on the same Tailscale network. Sending messages through the Den also needs its operator password, which is kept in the phone's Keychain. The app connects only to the address you type.
+
+Trouble reaching it: [the Den is offline](/fix/den-offline.html).

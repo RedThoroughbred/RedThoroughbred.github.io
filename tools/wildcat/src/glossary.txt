@@ -1,0 +1,190 @@
+title: Mesh words: a short glossary for Meshtastic, MeshCore and Reticulum
+desc: Node, hop, SNR, RSSI, channel, repeater, region, LoRa and more: each mesh radio word in one sentence and one paragraph, with two primary sources.
+answer: The words you meet in Wildcat Mesh and on any LoRa mesh, each in one sentence, then one paragraph. Every entry names two sources you can read for yourself.
+---
+## Mesh {#mesh}
+A mesh is a network where radios pass messages along for each other, so a message can travel further than any one radio reaches.
+
+There is no tower and no central server. If your radio can't reach the person you are writing to, a radio in between repeats the message. How the repeating is done differs: Meshtastic lets most nodes rebroadcast, MeshCore leaves it to dedicated repeaters, and Reticulum routes over whatever links exist.
+
+Sources: [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/), [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore)
+
+## Node {#node}
+A node is one radio on the mesh.
+
+In Wildcat Mesh, "your node" is the radio your phone is connected to over Bluetooth. The phone is only the screen and keyboard; the node does the sending and receiving. On Meshtastic every device is called a node. MeshCore gives its nodes jobs: companion, repeater or room server.
+
+Sources: [Meshtastic: Overview](https://meshtastic.org/docs/overview/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## LoRa {#lora}
+LoRa is the radio technique these networks use: it trades speed for range, so a small low-power radio can be heard kilometres away.
+
+Semtech, which owns it, describes LoRa as a spread spectrum modulation technique derived from chirp spread spectrum. In plain words, each bit is spread over a long sweeping tone that a receiver can pick out even when it is weaker than the background noise. The price is speed: a short text message can take a second or more to send. LoRa is only the radio layer. It is not the same thing as LoRaWAN, which is a separate network standard none of these meshes use.
+
+Sources: [Semtech: What is LoRa?](https://www.semtech.com/lora/what-is-lora), [Reticulum manual: Communications hardware](https://reticulum.network/manual/hardware.html)
+
+## Hop {#hop}
+A hop is one relay: each time another radio repeats your message, that is one hop.
+
+A message heard straight from the sender is *direct*, with no hops. Every packet carries a limit on how many times it may be repeated, so that it doesn't circulate for ever. On Meshtastic the default limit is 3 and the most allowed is 7. MeshCore allows paths of up to 64 hops, because only repeaters forward. More hops is not better: each one uses airtime that everyone shares.
+
+Sources: [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## RSSI {#rssi}
+RSSI is how strong a received signal was, in dBm.
+
+The number is negative, and closer to zero is stronger: −60 dBm is a strong signal, −120 dBm a very weak one. RSSI rises as you walk towards a transmitter, which is why Fox Hunt uses it. On its own it doesn't tell you whether the message could be read; for that you need the SNR too.
+
+Sources: [The Things Network: RSSI and SNR](https://www.thethingsnetwork.org/docs/lorawan/rssi-and-snr/), [Semtech: What is LoRa?](https://www.semtech.com/lora/what-is-lora)
+
+## SNR {#snr}
+SNR, the signal-to-noise ratio, is how far a signal stood above (or below) the background noise, in dB.
+
+A positive number means the signal was louder than the noise. LoRa is unusual because it can still be read when the number is negative, down to about −7.5 dB on the fastest settings and −20 dB on the slowest. As a rule of thumb in the app: above 0 dB is a comfortable link, and below about −10 dB is near the edge. Meshtastic also uses SNR to decide who repeats first: a node that heard a message weakly is probably further away, so it gets the first turn.
+
+Sources: [The Things Network: RSSI and SNR](https://www.thethingsnetwork.org/docs/lorawan/rssi-and-snr/), [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/)
+
+## dBm {#dbm}
+dBm is a unit of radio power, counted on a scale where every 10 more is ten times the power.
+
+0 dBm is one milliwatt, 10 dBm is 10 milliwatts, 20 dBm is 100 milliwatts and 30 dBm is one watt. You meet it twice: as transmit power, a positive number you set on the node, and as RSSI, a negative number for the tiny power that arrives. The legal limit depends on your region.
+
+Sources: [Meshtastic: LoRa configuration](https://meshtastic.org/docs/configuration/radio/lora/), [The Things Network: RSSI and SNR](https://www.thethingsnetwork.org/docs/lorawan/rssi-and-snr/)
+
+## Region {#region}
+The region setting tells a Meshtastic node which country's radio rules to follow: which frequencies and how much power.
+
+A new Meshtastic node has no region and will not transmit until you pick one. Radio bands differ around the world, so a node set for one region can't hear a mesh in another, and may be breaking the local rules. MeshCore has no region list; you choose a preset for your area, or type the frequency yourself.
+
+Sources: [Meshtastic: LoRa configuration](https://meshtastic.org/docs/configuration/radio/lora/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## Preset {#preset}
+A preset is a named bundle of radio settings, so that everyone can match by choosing one name.
+
+On Meshtastic the default preset is LongFast. Each preset fixes the bandwidth, spreading factor and coding rate together; slower presets reach further, faster ones carry more traffic. Two nodes on different presets can't hear each other. MeshCore uses presets by area, such as the USA and Canada one on 910.525 MHz.
+
+Sources: [Meshtastic: Radio settings](https://meshtastic.org/docs/overview/radio-settings/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## Spreading factor, bandwidth and coding rate {#sf-bw-cr}
+These three numbers set how a LoRa radio trades speed against range, and both ends must use the same ones.
+
+The **spreading factor** (SF) is how long each symbol is stretched: a higher one reaches further and is slower. The **bandwidth** (BW) is how wide a slice of spectrum the signal uses: narrower is slower and more sensitive. The **coding rate** (CR) is how much error-correction is added: more of it survives interference better and takes longer. Together with the frequency, they are the four numbers on the MeshCore tab, and the five things an RNode needs once you add transmit power.
+
+Sources: [Meshtastic: Radio settings](https://meshtastic.org/docs/overview/radio-settings/), [Semtech: What is LoRa?](https://www.semtech.com/lora/what-is-lora)
+
+## Frequency slot {#slot}
+A frequency slot is which of the numbered frequencies inside your region a Meshtastic node uses.
+
+A region's band is divided into slots, their number depending on the preset's bandwidth. Left on its default, the node works the slot out from the name of its primary channel. That is why renaming the primary channel can move a node to a different frequency, where it no longer hears its neighbours. A group can also agree a slot and set it by hand.
+
+Sources: [Meshtastic: LoRa configuration](https://meshtastic.org/docs/configuration/radio/lora/), [Meshtastic: Radio settings](https://meshtastic.org/docs/overview/radio-settings/)
+
+## Channel {#channel}
+A channel is a named group for messages, protected by a key: radios with the same name and key can read each other.
+
+It is not a frequency. On Meshtastic, a node holds up to eight channels, one primary and seven secondary, all on the same frequency. The default primary channel uses a well-known key, so anyone can read it. MeshCore has a public channel, private channels with their own key, and hashtag channels that anyone can join by name.
+
+Sources: [Meshtastic: Channel configuration](https://meshtastic.org/docs/configuration/radio/channels/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## Key {#key}
+A key is the secret that scrambles a channel's messages, so that only radios holding the same key can read them.
+
+On Meshtastic a channel's key can be empty (no encryption), the short default one that everyone has, or a private one of 16 or 32 bytes. Sharing a channel by QR code or link hands over the name and the key together, so share it only with people you want in the group. Direct messages use a separate key pair for each node.
+
+Sources: [Meshtastic: Channel configuration](https://meshtastic.org/docs/configuration/radio/channels/), [Meshtastic: Encryption](https://meshtastic.org/docs/overview/encryption/)
+
+## Role {#role}
+A role tells a Meshtastic node how to behave on the mesh: whether it repeats messages for others, and how much it says by itself.
+
+The usual role is Client, which repeats when no one else has. Client Mute never repeats. Router and Repeater roles are for well-placed fixed nodes and should be used sparingly, because a badly placed one makes the mesh worse. MeshCore handles the same question with different firmware for each job.
+
+Sources: [Meshtastic: Device configuration](https://meshtastic.org/docs/configuration/radio/device/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## Repeater {#repeater}
+A repeater is a radio whose job is to pass other people's messages along.
+
+On MeshCore this is a distinct kind of node, running repeater firmware, usually mounted high and left alone. Phones' companion nodes do not repeat, so repeaters are what make a MeshCore network reach beyond one radio's range. A repeater has no phone connection of its own; its owner manages it over the radio with a password. On Meshtastic, most ordinary nodes repeat as part of the mesh.
+
+Sources: [MeshCore FAQ](https://docs.meshcore.io/faq/), [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore)
+
+## Companion {#companion}
+A companion is a MeshCore node that pairs with a phone, so a person can send and read messages.
+
+It is the only kind of MeshCore node that Wildcat Mesh connects to over Bluetooth. It doesn't forward other people's traffic. Many companions use the default pairing code 123456 until the owner changes it.
+
+Sources: [MeshCore FAQ](https://docs.meshcore.io/faq/), [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore)
+
+## Room server {#room-server}
+A room server is a MeshCore node that keeps a shared message board, so people who were away can catch up.
+
+You log in to it over the radio, and it hands you the posts you missed. It is a separate firmware from the companion and the repeater.
+
+Sources: [MeshCore FAQ](https://docs.meshcore.io/faq/), [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore)
+
+## Advert {#advert}
+An advert is the short packet a MeshCore node sends to say who it is: its name, its public key and, if shared, its position.
+
+Your node adds a contact when it hears their advert, and they add you when they hear yours. A *zero hop* advert reaches only radios in direct range. A *flood* advert is repeated across the network. The **Advert** key on the MeshCore tab sends yours.
+
+Sources: [MeshCore FAQ](https://docs.meshcore.io/faq/), [MeshCore on GitHub](https://github.com/meshcore-dev/MeshCore)
+
+## Acknowledgement {#ack}
+An acknowledgement, or ack, is a short reply that says a message arrived.
+
+It is what turns one tick into two. On Meshtastic, a channel message has no real ack: your node only listens for a neighbour repeating it, which shows it got at least one step. A direct message gets a true ack from the other person's node. That is why "sent" is normal on a channel and "delivered" is possible only one-to-one.
+
+Sources: [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/), [MeshCore FAQ](https://docs.meshcore.io/faq/)
+
+## Traceroute {#traceroute}
+A traceroute asks the network to report every radio a message passed through on its way to one node, and back.
+
+The answer lists each hop with the SNR it was heard at, which shows where a path is weak. It costs airtime, so Meshtastic firmware allows one every 30 seconds, and the route can be recorded for up to eight hops each way.
+
+Sources: [Meshtastic: Traceroute module](https://meshtastic.org/docs/configuration/module/traceroute/), [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/)
+
+## Airtime {#airtime}
+Airtime is the time a radio spends transmitting, on a channel that every radio nearby has to share.
+
+Only one radio in range can usefully transmit at a time. LoRa packets are slow, so a busy mesh fills up quickly. Some regions also set a legal limit on how much of each hour one radio may transmit. This is why the app limits pings and traces, and why short messages are good manners.
+
+Sources: [Meshtastic: LoRa configuration](https://meshtastic.org/docs/configuration/radio/lora/), [Meshtastic: Mesh broadcast algorithm](https://meshtastic.org/docs/overview/mesh-algo/)
+
+## Reticulum {#reticulum}
+Reticulum is a networking system for building private, encrypted networks over almost any link, including LoRa radio and the internet.
+
+It has no central authority. Every destination has an address made from its own key, written as 32 letters and digits, and everything is encrypted by default. In Wildcat Mesh it is the third network, marked beta.
+
+Sources: [Reticulum manual: Understanding Reticulum](https://reticulum.network/manual/understanding.html), [Reticulum manual: Interfaces](https://reticulum.network/manual/interfaces.html)
+
+## RNode {#rnode}
+An RNode is a LoRa radio modem for Reticulum: it sends and receives raw packets and leaves the networking to the device it is attached to.
+
+It runs RNode firmware on common LoRa boards. It uses plain LoRa modulation and has nothing to do with LoRaWAN. Because it is only a modem, it must be told its frequency, bandwidth, spreading factor, coding rate and power each time it starts.
+
+Sources: [Reticulum manual: Communications hardware](https://reticulum.network/manual/hardware.html), [Reticulum manual: Interfaces](https://reticulum.network/manual/interfaces.html)
+
+## Announce {#announce}
+An announce is the packet a Reticulum user sends to tell the network that their address exists and how to reach it.
+
+Until your announce has reached someone, they can't find a path to you, and until theirs has reached you, you can't write to them. Wildcat Mesh never announces by itself; you tap the button.
+
+Sources: [Reticulum manual: Understanding Reticulum](https://reticulum.network/manual/understanding.html), [LXMF on GitHub](https://github.com/markqvist/LXMF)
+
+## LXMF {#lxmf}
+LXMF is the message format used on Reticulum, a little like email for mesh networks.
+
+Any two apps that speak LXMF can exchange messages if they can reach each other. An LXMF address is the 32-character address you copy and paste to start a chat. The format also allows for nodes that hold messages for people who are offline.
+
+Sources: [LXMF on GitHub](https://github.com/markqvist/LXMF), [Reticulum manual: Understanding Reticulum](https://reticulum.network/manual/understanding.html)
+
+## Where these come from {#sources}
+Every entry above was written from the projects' own documentation and from the makers of the radio technology:
+
+- [Meshtastic documentation](https://meshtastic.org/docs/)
+- [MeshCore FAQ](https://docs.meshcore.io/faq/) and [MeshCore source](https://github.com/meshcore-dev/MeshCore)
+- [Reticulum manual](https://reticulum.network/manual/)
+- [LXMF](https://github.com/markqvist/LXMF)
+- [Semtech: What is LoRa?](https://www.semtech.com/lora/what-is-lora)
+- [The Things Network: RSSI and SNR](https://www.thethingsnetwork.org/docs/lorawan/rssi-and-snr/)
+
+Meshtastic, MeshCore and Reticulum are independent projects. Wildcat Mesh is not affiliated with any of them.

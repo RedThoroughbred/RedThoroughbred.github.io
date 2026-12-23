@@ -1,0 +1,37 @@
+title: When something doesn't work
+short: Troubleshooting
+desc: Quick answers for the commonest Wildcat Mesh problems, with links to a full page for each: radio not found, pairing, delivery, region, GPS and games.
+answer: Start with the radio pill at the top left: is the radio connected? Most problems are a missing connection, another app holding the node, or radio settings that don't match the people around you.
+order: 150
+old: trouble
+related: radio-log check-firmware
+---
+## Connecting
+| Problem | First thing to try | Full page |
+| The node isn't in the list | Close any other app that uses it | [Radio not found](/fix/radio-not-found.html) |
+| Pairing fails or asks for a PIN | The node's own PIN, often 123456 | [Pairing fails](/fix/pairing-fails.html) |
+| Bluetooth off or not allowed | iPhone Settings | [Bluetooth is off](/fix/bluetooth-off.html) |
+
+## Messages
+| Problem | First thing to try | Full page |
+| Nobody hears me | Region, preset and slot, or the four MeshCore radio numbers | [Messages not delivered](/fix/messages-not-delivered.html) |
+| No region, or the wrong one | Set it for where you are | [Wrong region](/fix/wrong-region.html) |
+| No alerts | Allow notifications; keep the node connected | [No notifications](/fix/no-notifications.html) |
+| A setting didn't save | Reconnect and save again | [Settings did not save](/fix/settings-did-not-save.html) |
+| The bridge relays nothing | Both radios connected, two private channels | [Bridge not live](/fix/bridge-not-live.html) |
+
+## Games and location
+| Problem | First thing to try | Full page |
+| Join gets no answer | Scan the host's QR code again, near the host | [Invite not arriving](/fix/game-invite-not-arriving.html) |
+| The fox is silent | Tap **Ping now** | [Can't hear the fox](/fix/cant-hear-the-fox.html) |
+| Waiting for GPS | Allow location, go outside | [No GPS](/fix/no-gps.html) |
+| The Den is offline | Only matters if you run a full Den | [Den offline](/fix/den-offline.html) |
+
+## Look at the log
+**≡** › **Radio log** lists what each radio did, newest first. **Copy all** puts it on the clipboard. See [the radio log](/how-to/radio-log.html).
+
+## Check the firmware
+**≡** › **Firmware** › **Check for updates** tells you whether your node's firmware is the latest stable release. See [check firmware](/how-to/check-firmware.html).
+
+## Still stuck
+Email [redthoroughbreds@gmail.com](mailto:redthoroughbreds@gmail.com) with your iPhone model, iOS version, which radio you use and its firmware version.
