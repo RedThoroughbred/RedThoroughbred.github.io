@@ -22,7 +22,7 @@ SRC = HERE / "src"
 BASE = os.environ.get("WILDCAT_BASE", "https://redthoroughbred.github.io/wildcat").rstrip("/")
 STORE = "https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"
 MAIL = "redthoroughbreds@gmail.com"
-CSS_V = "5"
+CSS_V = "6"
 
 NETS = {"mt": "Meshtastic", "mc": "MeshCore", "rn": "RNode"}
 TOPICS = ["Connect", "Chat", "Games", "Nodes", "Fix"]
@@ -659,7 +659,7 @@ def patch_static():
         s2 = re.sub(r'<header class="top">.*?</header>', lambda m: relink(path, header(path)), s, count=1, flags=re.S)
         s2 = s2.replace('href="guide.html"', 'href="guide/"')
         s2 = re.sub(r'href="https://apps\.apple\.com/app/id6816781840"', f'href="{STORE}"', s2)
-        s2 = s2.replace("styles.css?v=4", f"styles.css?v={CSS_V}")
+        s2 = re.sub(r"styles\.css\?v=\d+", f"styles.css?v={CSS_V}", s2)
         if '<a href="how-to/">How-To</a>' not in s2.split("<footer>")[-1]:
             s2 = re.sub(r'(<footer>\s*<nav class="links"[^>]*>.*?)<a href="guide/">User guide</a>',
                         r'\1<a href="how-to/">How-To</a><a href="guide/">User guide</a><a href="fix/">Troubleshooting</a><a href="glossary.html">Mesh words</a>', s2, count=1, flags=re.S)

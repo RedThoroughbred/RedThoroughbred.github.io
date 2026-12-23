@@ -313,3 +313,8 @@ footer .official a:hover{color:var(--t1)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rings{display:none}
 }
+/* five menu links: on a phone the icon alone stands for the name, and the menu may scroll sideways */
+header.top nav{min-width:0;overflow-x:auto;scrollbar-width:none}
+header.top nav::-webkit-scrollbar{display:none}
+header.top nav a{white-space:nowrap}
+@media (max-width:520px){.brand span{display:none}header.top nav a{padding:6px 7px;font-size:14px}}
