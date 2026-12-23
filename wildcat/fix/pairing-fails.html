@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why does pairing fail or keep asking for a PIN? · Wildcat Mesh</title>
+<meta name="description" content="Fix Bluetooth pairing between Wildcat Mesh and a Meshtastic, MeshCore or RNode radio: which PIN to type, and how to clear an old pairing on the iPhone.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="Why does pairing fail or keep asking for a PIN?">
+<meta property="og:description" content="Fix Bluetooth pairing between Wildcat Mesh and a Meshtastic, MeshCore or RNode radio: which PIN to type, and how to clear an old pairing on the iPhone.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/fix/pairing-fails.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/fix/pairing-fails.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Troubleshooting", "item": "https://redthoroughbred.github.io/wildcat/fix/"}, {"@type": "ListItem", "position": 3, "name": "Why does pairing fail or keep asking for a PIN?", "item": "https://redthoroughbred.github.io/wildcat/fix/pairing-fails.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does pairing fail or keep asking for a PIN?", "acceptedAnswer": {"@type": "Answer", "text": "Type the PIN the node shows on its screen. A node with no screen usually uses 123456. If the phone paired with this node before it was reset or re-flashed, make the iPhone forget it in Settings › Bluetooth, then connect again."}}, {"@type": "Question", "name": "Couldn't subscribe. If asked for a PIN, try 123456.", "acceptedAnswer": {"@type": "Answer", "text": "Shown for a MeshCore node when pairing didn't complete. Connect again and type the PIN, or clear the old pairing as above."}}, {"@type": "Question", "name": "Pairing didn't finish. Put the RNode in pairing mode", "acceptedAnswer": {"@type": "Answer", "text": "An RNode only pairs for a short time after it enters pairing mode. Start pairing mode on the RNode, connect within 35 seconds, and type the 6-digit PIN it shows."}}, {"@type": "Question", "name": "Your iPhone remembers this RNode from before it was flashed", "acceptedAnswer": {"@type": "Answer", "text": "The phone has old keys the RNode no longer has. Follow the steps under Clear an old pairing ."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/">Guide</a><a href="../fix/" aria-current="page">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="task">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../fix/">Troubleshooting</a><span class="sep">/</span><span aria-current="page">Why does pairing fail or keep asking for a PIN?</span></nav>
+<header class="task-head">
+<p class="pills"><span class="topic-pill">Fix</span><span class="net-pill mt"><i></i>Meshtastic</span><span class="net-pill mc"><i></i>MeshCore</span><span class="net-pill rt"><i></i>RNode</span></p>
+<h1>Why does pairing fail or keep asking for a PIN?</h1>
+<p class="answer">Type the PIN the node shows on its screen. A node with no screen usually uses 123456. If the phone paired with this node before it was reset or re-flashed, make the iPhone forget it in Settings › Bluetooth, then connect again.</p>
+
+</header>
+<div class="task-grid">
+<div class="task-body">
+<h2 id="which-pin">Which PIN</h2>
+<ul><li><b class="lead">A node with a screen</b> shows a 6-digit PIN when the phone asks. Type that one.</li><li><b class="lead">A node without a screen</b> usually uses 123456, unless someone changed it.</li><li><strong>An RNode</strong> shows its PIN on its serial console when it is put in pairing mode.</li></ul>
+<p>The PIN box belongs to iOS, not to Wildcat Mesh. The app has no PIN field of its own.</p>
+<h2 id="clear-an-old-pairing">Clear an old pairing</h2>
+<p>Do this when the node was erased, re-flashed or had its PIN changed since the phone last used it.</p>
+<ol class="steps"><li>Open the iPhone&#x27;s Settings and tap Bluetooth.</li><li>Under My Devices, find the node&#x27;s name.</li><li>Tap the ⓘ beside it, then Forget This Device.</li><li>Go back to Wildcat Mesh and connect again. Type the PIN when asked.</li></ol>
+<div class="warn">Forget only the entry for this node. Leave other devices alone.</div>
+<h2 id="what-the-app-s-messages-mean">What the app&#x27;s messages mean</h2>
+<div class="faq"><details><summary>Couldn&#x27;t subscribe. If asked for a PIN, try 123456.</summary><p>Shown for a MeshCore node when pairing didn&#x27;t complete. Connect again and type the PIN, or clear the old pairing as above.</p></details><details><summary>Pairing didn&#x27;t finish. Put the RNode in pairing mode</summary><p>An RNode only pairs for a short time after it enters pairing mode. Start pairing mode on the RNode, connect within 35 seconds, and type the 6-digit PIN it shows.</p></details><details><summary>Your iPhone remembers this RNode from before it was flashed</summary><p>The phone has old keys the RNode no longer has. Follow the steps under <em>Clear an old pairing</em>.</p></details></div>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>Changing a MeshCore node&#x27;s PIN in the app makes the phone pair again next time. See <a href="../how-to/meshcore-bluetooth-pin.html">change the MeshCore PIN</a>.</li><li>When exactly iOS shows the PIN box depends on the node&#x27;s firmware. Some nodes never ask.</li></ul>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/connect-meshtastic.html"><span class="kind">How-To</span>How do I connect a Meshtastic radio?</a></li><li><a href="../how-to/connect-meshcore.html"><span class="kind">How-To</span>How do I connect a MeshCore radio?</a></li><li><a href="../how-to/connect-rnode.html"><span class="kind">How-To</span>How do I connect an RNode?</a></li><li><a href="../how-to/meshcore-bluetooth-pin.html"><span class="kind">How-To</span>How do I change my MeshCore node&#x27;s Bluetooth PIN?</a></li><li><a href="../fix/radio-not-found.html"><span class="kind">Fix</span>Why can&#x27;t Wildcat Mesh find my radio?</a></li></ul></section>
+</div>
+
+</div>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../fix/radio-not-found.html"><span>Before</span>Why can&#x27;t Wildcat Mesh find my radio?</a><a class="pn next" href="../fix/bluetooth-off.html"><span>Next</span>Why does Wildcat Mesh say Bluetooth is off or not allowed?</a></nav>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</article>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When something doesn&#x27;t work · Wildcat Mesh</title>
+<meta name="description" content="Quick answers for the commonest Wildcat Mesh problems, with links to a full page for each: radio not found, pairing, delivery, region, GPS and games.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="When something doesn&#x27;t work">
+<meta property="og:description" content="Quick answers for the commonest Wildcat Mesh problems, with links to a full page for each: radio not found, pairing, delivery, region, GPS and games.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/guide/when-things-go-wrong.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/guide/when-things-go-wrong.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://redthoroughbred.github.io/wildcat/guide/"}, {"@type": "ListItem", "position": 3, "name": "When something doesn't work", "item": "https://redthoroughbred.github.io/wildcat/guide/when-things-go-wrong.html"}]}, {"@type": "TechArticle", "headline": "When something doesn't work", "description": "Quick answers for the commonest Wildcat Mesh problems, with links to a full page for each: radio not found, pairing, delivery, region, GPS and games.", "isPartOf": {"@type": "CreativeWork", "name": "Wildcat Mesh user guide", "url": "https://redthoroughbred.github.io/wildcat/guide/"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/" aria-current="page">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="chapter-page">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../guide/">Guide</a><span class="sep">/</span><span aria-current="page">When something doesn&#x27;t work</span></nav>
+<div class="chap-grid">
+<nav class="chap-nav" aria-label="Chapters"><details><summary>Chapter 15 of 15</summary><ol><li><a href="../guide/start-here.html"><span class="no">01</span>Start here</a></li><li><a href="../guide/finding-your-way.html"><span class="no">02</span>The five tabs</a></li><li><a href="../guide/connect-a-radio.html"><span class="no">03</span>Connect a radio</a></li><li><a href="../guide/meshtastic.html"><span class="no">04</span>Meshtastic</a></li><li><a href="../guide/meshcore.html"><span class="no">05</span>MeshCore</a></li><li><a href="../guide/reticulum.html"><span class="no">06</span>Reticulum (beta)</a></li><li><a href="../guide/messages.html"><span class="no">07</span>Messages</a></li><li><a href="../guide/bridge.html"><span class="no">08</span>Bridge and My Mesh</a></li><li><a href="../guide/fox-hunt.html"><span class="no">09</span>Fox Hunt</a></li><li><a href="../guide/daily-fox-and-explore.html"><span class="no">10</span>Daily Fox and Explore</a></li><li><a href="../guide/geo-gifts.html"><span class="no">11</span>Geo Gifts</a></li><li><a href="../guide/safety.html"><span class="no">12</span>Safety</a></li><li><a href="../guide/base-station.html"><span class="no">13</span>Base station</a></li><li><a href="../guide/practice-and-manners.html"><span class="no">14</span>Practice and manners</a></li><li class=on><a href="../guide/when-things-go-wrong.html"><span class="no">15</span>Troubleshooting</a></li></ol></details></nav>
+<div class="chap-body">
+<p class="label"><span class="no">15</span>Troubleshooting</p>
+<h1>When something doesn&#x27;t work</h1>
+<p class="lede">Start with the radio pill at the top left: is the radio connected? Most problems are a missing connection, another app holding the node, or radio settings that don&#x27;t match the people around you.</p>
+<ul class="toc"><li><a href="#connecting">Connecting</a></li><li><a href="#messages">Messages</a></li><li><a href="#games-and-location">Games and location</a></li><li><a href="#look-at-the-log">Look at the log</a></li><li><a href="#check-the-firmware">Check the firmware</a></li><li><a href="#still-stuck">Still stuck</a></li></ul>
+<h2 id="connecting">Connecting</h2>
+<div class="tablewrap"><table class="t"><thead><tr><th>Problem</th><th>First thing to try</th><th>Full page</th></tr></thead><tbody><tr><td>The node isn&#x27;t in the list</td><td>Close any other app that uses it</td><td><a href="../fix/radio-not-found.html">Radio not found</a></td></tr><tr><td>Pairing fails or asks for a PIN</td><td>The node&#x27;s own PIN, often 123456</td><td><a href="../fix/pairing-fails.html">Pairing fails</a></td></tr><tr><td>Bluetooth off or not allowed</td><td>iPhone Settings</td><td><a href="../fix/bluetooth-off.html">Bluetooth is off</a></td></tr></tbody></table></div>
+<h2 id="messages">Messages</h2>
+<div class="tablewrap"><table class="t"><thead><tr><th>Problem</th><th>First thing to try</th><th>Full page</th></tr></thead><tbody><tr><td>Nobody hears me</td><td>Region, preset and slot, or the four MeshCore radio numbers</td><td><a href="../fix/messages-not-delivered.html">Messages not delivered</a></td></tr><tr><td>No region, or the wrong one</td><td>Set it for where you are</td><td><a href="../fix/wrong-region.html">Wrong region</a></td></tr><tr><td>No alerts</td><td>Allow notifications; keep the node connected</td><td><a href="../fix/no-notifications.html">No notifications</a></td></tr><tr><td>A setting didn&#x27;t save</td><td>Reconnect and save again</td><td><a href="../fix/settings-did-not-save.html">Settings did not save</a></td></tr><tr><td>The bridge relays nothing</td><td>Both radios connected, two private channels</td><td><a href="../fix/bridge-not-live.html">Bridge not live</a></td></tr></tbody></table></div>
+<h2 id="games-and-location">Games and location</h2>
+<div class="tablewrap"><table class="t"><thead><tr><th>Problem</th><th>First thing to try</th><th>Full page</th></tr></thead><tbody><tr><td>Join gets no answer</td><td>Scan the host&#x27;s QR code again, near the host</td><td><a href="../fix/game-invite-not-arriving.html">Invite not arriving</a></td></tr><tr><td>The fox is silent</td><td>Tap <strong>Ping now</strong></td><td><a href="../fix/cant-hear-the-fox.html">Can&#x27;t hear the fox</a></td></tr><tr><td>Waiting for GPS</td><td>Allow location, go outside</td><td><a href="../fix/no-gps.html">No GPS</a></td></tr><tr><td>The Den is offline</td><td>Only matters if you run a full Den</td><td><a href="../fix/den-offline.html">Den offline</a></td></tr></tbody></table></div>
+<h2 id="look-at-the-log">Look at the log</h2>
+<p><strong>≡</strong> › <strong>Radio log</strong> lists what each radio did, newest first. <strong>Copy all</strong> puts it on the clipboard. See <a href="../how-to/radio-log.html">the radio log</a>.</p>
+<h2 id="check-the-firmware">Check the firmware</h2>
+<p><strong>≡</strong> › <strong>Firmware</strong> › <strong>Check for updates</strong> tells you whether your node&#x27;s firmware is the latest stable release. See <a href="../how-to/check-firmware.html">check firmware</a>.</p>
+<h2 id="still-stuck">Still stuck</h2>
+<p>Email <a href="mailto:redthoroughbreds@gmail.com">redthoroughbreds@gmail.com</a> with your iPhone model, iOS version, which radio you use and its firmware version.</p>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/radio-log.html"><span class="kind">How-To</span>How do I see what my radios are doing?</a></li><li><a href="../how-to/check-firmware.html"><span class="kind">How-To</span>How do I check whether my node&#x27;s firmware is up to date?</a></li></ul></section>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../guide/practice-and-manners.html"><span>Before</span>Practice mode and airtime manners</a><span class="pn none"></span></nav>
+</div>
+</div>
+</article>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

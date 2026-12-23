@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The MeshCore tab and repeaters · Wildcat Mesh</title>
+<meta name="description" content="Everything on the MeshCore tab of Wildcat Mesh: node status, adverts, contacts, channels, radio settings, tracing a path and managing a repeater by radio.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="The MeshCore tab and repeaters">
+<meta property="og:description" content="Everything on the MeshCore tab of Wildcat Mesh: node status, adverts, contacts, channels, radio settings, tracing a path and managing a repeater by radio.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/guide/meshcore.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/guide/meshcore.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://redthoroughbred.github.io/wildcat/guide/"}, {"@type": "ListItem", "position": 3, "name": "The MeshCore tab and repeaters", "item": "https://redthoroughbred.github.io/wildcat/guide/meshcore.html"}]}, {"@type": "TechArticle", "headline": "The MeshCore tab and repeaters", "description": "Everything on the MeshCore tab of Wildcat Mesh: node status, adverts, contacts, channels, radio settings, tracing a path and managing a repeater by radio.", "isPartOf": {"@type": "CreativeWork", "name": "Wildcat Mesh user guide", "url": "https://redthoroughbred.github.io/wildcat/guide/"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/" aria-current="page">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="chapter-page">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../guide/">Guide</a><span class="sep">/</span><span aria-current="page">The MeshCore tab and repeaters</span></nav>
+<div class="chap-grid">
+<nav class="chap-nav" aria-label="Chapters"><details><summary>Chapter 5 of 15</summary><ol><li><a href="../guide/start-here.html"><span class="no">01</span>Start here</a></li><li><a href="../guide/finding-your-way.html"><span class="no">02</span>The five tabs</a></li><li><a href="../guide/connect-a-radio.html"><span class="no">03</span>Connect a radio</a></li><li><a href="../guide/meshtastic.html"><span class="no">04</span>Meshtastic</a></li><li class=on><a href="../guide/meshcore.html"><span class="no">05</span>MeshCore</a></li><li><a href="../guide/reticulum.html"><span class="no">06</span>Reticulum (beta)</a></li><li><a href="../guide/messages.html"><span class="no">07</span>Messages</a></li><li><a href="../guide/bridge.html"><span class="no">08</span>Bridge and My Mesh</a></li><li><a href="../guide/fox-hunt.html"><span class="no">09</span>Fox Hunt</a></li><li><a href="../guide/daily-fox-and-explore.html"><span class="no">10</span>Daily Fox and Explore</a></li><li><a href="../guide/geo-gifts.html"><span class="no">11</span>Geo Gifts</a></li><li><a href="../guide/safety.html"><span class="no">12</span>Safety</a></li><li><a href="../guide/base-station.html"><span class="no">13</span>Base station</a></li><li><a href="../guide/practice-and-manners.html"><span class="no">14</span>Practice and manners</a></li><li><a href="../guide/when-things-go-wrong.html"><span class="no">15</span>Troubleshooting</a></li></ol></details></nav>
+<div class="chap-body">
+<p class="label"><span class="no">05</span>MeshCore</p>
+<h1>The MeshCore tab and repeaters</h1>
+<p class="lede">The <strong>MeshCore</strong> tab is your companion node&#x27;s dashboard: who it hears, your contacts and channels, the node&#x27;s settings, and remote control of repeaters you have the password for.</p>
+<ul class="toc"><li><a href="#how-meshcore-differs">How MeshCore differs</a></li><li><a href="#this-radio">This radio</a></li><li><a href="#radio">Radio</a></li><li><a href="#a-new-node">A new node</a></li><li><a href="#heard-nearby-and-contacts">Heard nearby and contacts</a></li><li><a href="#chats-and-channels">Chats and channels</a></li><li><a href="#manage">Manage</a></li><li><a href="#repeaters">Repeaters</a></li><li><a href="#repeater-hunt">Repeater hunt</a></li><li><a href="#the-bluetooth-pin">The Bluetooth PIN</a></li></ul>
+<h2 id="how-meshcore-differs">How MeshCore differs</h2>
+<p>On MeshCore, phones&#x27; companion nodes don&#x27;t relay for each other. Fixed <strong>repeaters</strong> do the relaying. Your node learns about others from their <strong>adverts</strong>, short packets that say &quot;I am here, this is my name and key&quot;. Someone becomes a contact once your node has their advert.</p>
+<h2 id="this-radio">This radio</h2>
+<p>The card has the node&#x27;s name, the first part of its key, firmware and a plain sentence such as how many nodes it hears and how many are repeaters. Readouts: <strong>Battery</strong>, packets heard, <strong>Nodes</strong>, <strong>Best SNR</strong> and <strong>Last heard</strong>.</p>
+<p>Five keys:</p>
+<div class="tablewrap"><table class="t"><thead><tr><th>Key</th><th>Shows</th><th>Does</th></tr></thead><tbody><tr><td><strong>Link</strong></td><td>BLE</td><td>Disconnect question</td></tr><tr><td><strong>Setup</strong></td><td>Node, or a warning with <strong>!</strong></td><td>Opens <strong>Set up this node</strong></td></tr><tr><td><strong>Bridge</strong></td><td>The bridge&#x27;s state</td><td>Opens <strong>Bridge</strong></td></tr><tr><td><strong>GPS</strong></td><td>Shared, Private or Off</td><td>Opens node settings</td></tr><tr><td><strong>Advert</strong></td><td>Send</td><td>Sends your advert now</td></tr></tbody></table></div>
+<h2 id="radio">Radio</h2>
+<p>Chips for frequency, bandwidth (BW), spreading factor (SF), coding rate (CR) and power. All four radio numbers must match the radios you want to hear. Tap <strong>What&#x27;s this?</strong> for a short explanation. See <a href="../how-to/meshcore-radio-settings.html">MeshCore radio settings</a>.</p>
+<h2 id="a-new-node">A new node</h2>
+<p>A node straight from flashing has a default name, and its radio may not match your area. <strong>Set up this node</strong> walks through a name, the radio preset and whether to share a position. See <a href="../how-to/set-up-meshcore-node.html">set up a MeshCore node</a>.</p>
+<h2 id="heard-nearby-and-contacts">Heard nearby and contacts</h2>
+<p>The list shows up to five contacts, sorted by signal, recent or name, each tagged <strong>Repeater</strong>, <strong>Room server</strong>, <strong>Sensor</strong> or <strong>Node</strong>. If the list is empty, tap <strong>Send advert</strong> so nodes nearby add you, and wait for theirs.</p>
+<ul><li><a href="../how-to/add-a-meshcore-contact.html">Add a contact</a></li><li><a href="../how-to/trace-meshcore.html">Trace the path to a repeater</a></li><li><a href="../how-to/see-nodes-on-a-map.html">See nodes on a map</a></li></ul>
+<h2 id="chats-and-channels">Chats and channels</h2>
+<p>The first channel slot is the public one, labelled <strong>Everyone on MeshCore</strong>. Others are private channels, or hashtag channels that anyone can join by name. <a href="../how-to/add-meshcore-channel.html">Add a channel</a> by creating one, by joining with a link or key, or by hashtag.</p>
+<p>Channel messages aren&#x27;t confirmed by readers. The app shows how many repeaters repeated yours. Direct messages are confirmed by the other node. See <a href="../how-to/what-the-ticks-mean.html">what the ticks mean</a>.</p>
+<h2 id="manage">Manage</h2>
+<div class="tablewrap"><table class="t"><thead><tr><th>Row</th><th>What it is</th></tr></thead><tbody><tr><td><strong>My Mesh</strong></td><td>The radios you own</td></tr><tr><td><strong>Repeater hunt</strong></td><td>Find a real repeater by its signal</td></tr><tr><td><strong>Contacts</strong></td><td>Everyone your node knows</td></tr><tr><td><strong>Channels</strong></td><td>Create, join, share</td></tr><tr><td><strong>Node settings</strong></td><td>Name, radio, power, position, PIN</td></tr><tr><td><strong>Bridge</strong></td><td>Relay a channel to Meshtastic</td></tr></tbody></table></div>
+<h2 id="repeaters">Repeaters</h2>
+<p>A repeater has no screen and no phone Bluetooth. You manage it over the radio from your own node, with its admin password.</p>
+<ol class="steps"><li>Open the repeater from your contacts.</li><li>Log in with the password.</li><li>Read its status, or change its settings.</li></ol>
+<p>Answers can take up to half a minute over several hops. The full steps are in <a href="../how-to/manage-a-repeater.html">manage a repeater</a>.</p>
+<div class="warn">Only log in to repeaters that are yours or that you have been given the password for.</div>
+<h2 id="repeater-hunt">Repeater hunt</h2>
+<p>A solo game: pick a repeater and find it by signal alone. Pings are limited to one every 20 seconds, and the distance shows only once you are within 150 metres. Many repeaters sit on private property, so hunt your own or ones you are allowed to walk up to. See <a href="../how-to/hunt-a-repeater.html">hunt a repeater</a>.</p>
+<h2 id="the-bluetooth-pin">The Bluetooth PIN</h2>
+<p>You can change the node&#x27;s pairing PIN in <strong>Node settings</strong>. The phone pairs again afterwards. See <a href="../how-to/meshcore-bluetooth-pin.html">change the PIN</a>.</p>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/connect-meshcore.html"><span class="kind">How-To</span>How do I connect a MeshCore radio?</a></li><li><a href="../how-to/set-up-meshcore-node.html"><span class="kind">How-To</span>How do I set up a new MeshCore node?</a></li><li><a href="../how-to/add-a-meshcore-contact.html"><span class="kind">How-To</span>How do I get someone into my MeshCore contacts?</a></li><li><a href="../how-to/add-meshcore-channel.html"><span class="kind">How-To</span>How do I create or join a MeshCore channel?</a></li><li><a href="../how-to/manage-a-repeater.html"><span class="kind">How-To</span>How do I manage a MeshCore repeater from my phone?</a></li><li><a href="../how-to/hunt-a-repeater.html"><span class="kind">How-To</span>How do I hunt a MeshCore repeater by its signal?</a></li></ul></section>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../guide/meshtastic.html"><span>Before</span>The Meshtastic tab</a><a class="pn next" href="../guide/reticulum.html"><span>Next</span>RNode and Reticulum (beta)</a></nav>
+</div>
+</div>
+</article>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

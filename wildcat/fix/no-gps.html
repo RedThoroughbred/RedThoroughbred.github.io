@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why does Wildcat Mesh say location is off or keep waiting for GPS?</title>
+<meta name="description" content="Fox Hunt bearings, Daily Fox, Geo Gifts and coverage walks in Wildcat Mesh need your location. How to allow it in iOS and get a GPS fix.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="Why does Wildcat Mesh say location is off or keep waiting for GPS?">
+<meta property="og:description" content="Fox Hunt bearings, Daily Fox, Geo Gifts and coverage walks in Wildcat Mesh need your location. How to allow it in iOS and get a GPS fix.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/fix/no-gps.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/fix/no-gps.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Troubleshooting", "item": "https://redthoroughbred.github.io/wildcat/fix/"}, {"@type": "ListItem", "position": 3, "name": "Why does Wildcat Mesh say location is off or keep waiting for GPS?", "item": "https://redthoroughbred.github.io/wildcat/fix/no-gps.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Wildcat Mesh say location is off or keep waiting for GPS?", "acceptedAnswer": {"@type": "Answer", "text": "Allow location for Wildcat Mesh in the iPhone's Settings (While Using the App), then go outdoors and give the phone a moment. Games that need a position wait until the fix is good enough."}}, {"@type": "Question", "name": "This uses your location to work out where you are. iOS asks next.", "acceptedAnswer": {"@type": "Answer", "text": "The app hasn't asked yet. Tap Continue , then allow it."}}, {"@type": "Question", "name": "Location is off for Wildcat, so this part isn't available. Everything else works without it.", "acceptedAnswer": {"@type": "Answer", "text": "You chose not to allow it. Change it in Settings as above."}}, {"@type": "Question", "name": "Location is restricted on this phone (Screen Time or a device profile), so this part isn't available.", "acceptedAnswer": {"@type": "Answer", "text": "A parent or an organisation controls this setting. It can't be changed from the app."}}, {"@type": "Question", "name": "Waiting for GPS…", "acceptedAnswer": {"@type": "Answer", "text": "Daily Fox has permission but no fix yet. Go outdoors."}}, {"@type": "Question", "name": "Waiting for a good GPS fix…", "acceptedAnswer": {"@type": "Answer", "text": "A coverage walk is paused until the fix improves."}}, {"@type": "Question", "name": "Wildcat couldn't get this phone's location.", "acceptedAnswer": {"@type": "Answer", "text": "Shown when setting a MeshCore node's position from the phone. Allow location, or type the position by hand."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/">Guide</a><a href="../fix/" aria-current="page">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="task">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../fix/">Troubleshooting</a><span class="sep">/</span><span aria-current="page">Why does Wildcat Mesh say location is off or keep waiting for GPS?</span></nav>
+<header class="task-head">
+<p class="pills"><span class="topic-pill">Fix</span><span class="net-pill mt"><i></i>Meshtastic</span><span class="net-pill mc"><i></i>MeshCore</span></p>
+<h1>Why does Wildcat Mesh say location is off or keep waiting for GPS?</h1>
+<p class="answer">Allow location for Wildcat Mesh in the iPhone&#x27;s Settings (While Using the App), then go outdoors and give the phone a moment. Games that need a position wait until the fix is good enough.</p>
+
+</header>
+<div class="task-grid">
+<div class="task-body">
+<h2 id="allow-location">Allow location</h2>
+<ol class="steps"><li>Open the iPhone&#x27;s Settings.</li><li>Find Wildcat Mesh in the list of apps.</li><li>Tap Location and choose While Using the App.</li><li>Leave Precise Location on. Games that measure tens of metres need it.</li></ol>
+<h2 id="get-a-fix">Get a fix</h2>
+<ol class="steps"><li>Go outside, or stand by a window.</li><li>Keep the app open on the screen that needs it for half a minute.</li><li>If nothing changes, check that Location Services is on for the whole phone under Settings › Privacy &amp; Security.</li></ol>
+<h2 id="what-needs-location">What needs location</h2>
+<div class="tablewrap"><table class="t"><thead><tr><th>Part</th><th>Why</th></tr></thead><tbody><tr><td><strong>Daily Fox</strong></td><td>Picks a fox near you and knows when you are within 100 m.</td></tr><tr><td><strong>Geo Gifts</strong></td><td>Opens a gift when you stand on the spot.</td></tr><tr><td><strong>Solo hunt</strong></td><td>Works out a bearing from your walk. The hunt works without it.</td></tr><tr><td>Coverage walks</td><td>Pins each reading to where you stood.</td></tr><tr><td>Set a node&#x27;s position from the phone</td><td>Only when you ask. Your node then broadcasts it.</td></tr></tbody></table></div>
+<p>Chat, the bridge and joining a Fox Hunt don&#x27;t need your location.</p>
+<h2 id="what-the-app-s-messages-mean">What the app&#x27;s messages mean</h2>
+<div class="faq"><details><summary>This uses your location to work out where you are. iOS asks next.</summary><p>The app hasn&#x27;t asked yet. Tap <strong>Continue</strong>, then allow it.</p></details><details><summary>Location is off for Wildcat, so this part isn&#x27;t available. Everything else works without it.</summary><p>You chose not to allow it. Change it in Settings as above.</p></details><details><summary>Location is restricted on this phone (Screen Time or a device profile), so this part isn&#x27;t available.</summary><p>A parent or an organisation controls this setting. It can&#x27;t be changed from the app.</p></details><details><summary>Waiting for GPS…</summary><p>Daily Fox has permission but no fix yet. Go outdoors.</p></details><details><summary>Waiting for a good GPS fix…</summary><p>A coverage walk is paused until the fix improves.</p></details><details><summary>Wildcat couldn&#x27;t get this phone&#x27;s location.</summary><p>Shown when setting a MeshCore node&#x27;s position from the phone. Allow location, or type the position by hand.</p></details></div>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>This is about the phone&#x27;s GPS. Whether your <em>node</em> shares its own position is a separate setting: see <a href="../how-to/set-node-position.html">set a node&#x27;s position</a>.</li><li>Location is used on the phone. The app has no server to send it to.</li></ul>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/daily-fox.html"><span class="kind">How-To</span>How do I play the Daily Fox?</a></li><li><a href="../how-to/open-a-geo-gift.html"><span class="kind">How-To</span>How do I open a Geo Gift?</a></li><li><a href="../how-to/set-node-position.html"><span class="kind">How-To</span>How do I give a Meshtastic node a fixed position?</a></li><li><a href="../how-to/coverage-walk.html"><span class="kind">How-To</span>How do I map where my mesh reaches?</a></li></ul></section>
+</div>
+
+</div>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../fix/settings-did-not-save.html"><span>Before</span>Why didn&#x27;t my node&#x27;s settings save?</a><a class="pn next" href="../fix/bridge-not-live.html"><span>Next</span>Why isn&#x27;t the bridge relaying messages?</a></nav>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</article>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

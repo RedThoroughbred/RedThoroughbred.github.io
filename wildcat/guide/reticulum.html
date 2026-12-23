@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RNode and Reticulum (beta) · Wildcat Mesh</title>
+<meta name="description" content="Reticulum in Wildcat Mesh is in beta: connect an RNode, set its radio, start Reticulum, announce, and send encrypted messages. What works and the limits.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="RNode and Reticulum (beta)">
+<meta property="og:description" content="Reticulum in Wildcat Mesh is in beta: connect an RNode, set its radio, start Reticulum, announce, and send encrypted messages. What works and the limits.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/guide/reticulum.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/guide/reticulum.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://redthoroughbred.github.io/wildcat/guide/"}, {"@type": "ListItem", "position": 3, "name": "RNode and Reticulum (beta)", "item": "https://redthoroughbred.github.io/wildcat/guide/reticulum.html"}]}, {"@type": "TechArticle", "headline": "RNode and Reticulum (beta)", "description": "Reticulum in Wildcat Mesh is in beta: connect an RNode, set its radio, start Reticulum, announce, and send encrypted messages. What works and the limits.", "isPartOf": {"@type": "CreativeWork", "name": "Wildcat Mesh user guide", "url": "https://redthoroughbred.github.io/wildcat/guide/"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/" aria-current="page">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="chapter-page">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../guide/">Guide</a><span class="sep">/</span><span aria-current="page">RNode and Reticulum (beta)</span></nav>
+<div class="chap-grid">
+<nav class="chap-nav" aria-label="Chapters"><details><summary>Chapter 6 of 15</summary><ol><li><a href="../guide/start-here.html"><span class="no">01</span>Start here</a></li><li><a href="../guide/finding-your-way.html"><span class="no">02</span>The five tabs</a></li><li><a href="../guide/connect-a-radio.html"><span class="no">03</span>Connect a radio</a></li><li><a href="../guide/meshtastic.html"><span class="no">04</span>Meshtastic</a></li><li><a href="../guide/meshcore.html"><span class="no">05</span>MeshCore</a></li><li class=on><a href="../guide/reticulum.html"><span class="no">06</span>Reticulum (beta)</a></li><li><a href="../guide/messages.html"><span class="no">07</span>Messages</a></li><li><a href="../guide/bridge.html"><span class="no">08</span>Bridge and My Mesh</a></li><li><a href="../guide/fox-hunt.html"><span class="no">09</span>Fox Hunt</a></li><li><a href="../guide/daily-fox-and-explore.html"><span class="no">10</span>Daily Fox and Explore</a></li><li><a href="../guide/geo-gifts.html"><span class="no">11</span>Geo Gifts</a></li><li><a href="../guide/safety.html"><span class="no">12</span>Safety</a></li><li><a href="../guide/base-station.html"><span class="no">13</span>Base station</a></li><li><a href="../guide/practice-and-manners.html"><span class="no">14</span>Practice and manners</a></li><li><a href="../guide/when-things-go-wrong.html"><span class="no">15</span>Troubleshooting</a></li></ol></details></nav>
+<div class="chap-body">
+<p class="label"><span class="no">06</span>Reticulum (beta)</p>
+<h1>RNode and Reticulum (beta)</h1>
+<p class="lede">Reticulum is a third network, and in Wildcat Mesh it is marked <strong>beta</strong>. It sends encrypted direct messages through an RNode radio, or through an internet link to a node you choose, while the app is open.</p>
+<ul class="toc"><li><a href="#the-pieces">The pieces</a></li><li><a href="#1-connect-the-rnode">1. Connect the RNode</a></li><li><a href="#2-set-its-radio">2. Set its radio</a></li><li><a href="#3-start-reticulum">3. Start Reticulum</a></li><li><a href="#4-announce">4. Announce</a></li><li><a href="#5-message-someone">5. Message someone</a></li><li><a href="#the-internet-link">The internet link</a></li><li><a href="#limits-in-this-beta">Limits in this beta</a></li><li><a href="#stopping">Stopping</a></li></ul>
+<div class="tip">This part of the app is in beta. It does direct text messages, with the app open. Expect rough edges.</div>
+<h2 id="the-pieces">The pieces</h2>
+<ul><li>An <strong>RNode</strong> is a LoRa radio modem. It has no network of its own; it sends what it is given.</li><li><strong>Reticulum</strong> is the network that runs on top, on your phone.</li><li><strong>LXMF</strong> is the message format. Other LXMF apps on the same radio settings can exchange messages with you.</li></ul>
+<h2 id="1-connect-the-rnode">1. Connect the RNode</h2>
+<p>Open <strong>≡</strong> › <strong>RNode console</strong> and tap <strong>Find RNodes</strong>. See <a href="../how-to/connect-rnode.html">connect an RNode</a>.</p>
+<h2 id="2-set-its-radio">2. Set its radio</h2>
+<p>An RNode forgets its radio settings when it restarts. Set five things in the console: frequency, bandwidth, spreading factor, coding rate and transmit power. The other end must use exactly the same. Use a frequency and power you are allowed to use where you are. See <a href="../how-to/tune-an-rnode.html">tune an RNode</a>.</p>
+<h2 id="3-start-reticulum">3. Start Reticulum</h2>
+<p>On the <strong>Reticulum</strong> tab, type your name and tap <strong>Start Reticulum</strong>. It takes a few seconds. While it runs, Reticulum drives the RNode and the console only watches. See <a href="../how-to/start-reticulum.html">start Reticulum</a>.</p>
+<p>The RNode needs firmware 1.52 or newer. Older firmware still connects to the console, but Reticulum won&#x27;t start with it.</p>
+<h2 id="4-announce">4. Announce</h2>
+<p>Nothing is sent until you tap <strong>Announce</strong>. An announce tells everyone your links reach what your address and name are, so they can write to you and their replies can find a path. On the radio it is one short packet.</p>
+<h2 id="5-message-someone">5. Message someone</h2>
+<p>People appear under <strong>People heard</strong> when their announce reaches you. Tap one, or tap <strong>New</strong> and paste a 32-character address. Your messages show their state in capitals, from <strong>QUEUED</strong> to <strong>DELIVERED</strong>. See <a href="../how-to/send-a-reticulum-message.html">send a Reticulum message</a>.</p>
+<h2 id="the-internet-link">The internet link</h2>
+<p>Instead of, or as well as, an RNode, you can turn on <strong>Internet link</strong> and type the address and port of a Reticulum node: your own computer, or a public one you choose. The app comes with none. Whoever runs that node can see that your phone connects, though not what your messages say. It works while the app is open. See <a href="../how-to/reticulum-internet-link.html">the internet link</a>.</p>
+<h2 id="limits-in-this-beta">Limits in this beta</h2>
+<ul><li>Direct text messages only.</li><li>The app must be open. iOS closes the internet link in the background.</li><li>People who only accept messages with a stamp can&#x27;t be reached yet.</li><li>A new name takes effect after you close the app and open it again.</li></ul>
+<h2 id="stopping">Stopping</h2>
+<p>Tap <strong>Stop</strong>. The RNode&#x27;s radio turns off and the console gets it back. Your address and conversations are kept.</p>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/connect-rnode.html"><span class="kind">How-To</span>How do I connect an RNode?</a></li><li><a href="../how-to/tune-an-rnode.html"><span class="kind">How-To</span>How do I set the frequency and radio settings on an RNode?</a></li><li><a href="../how-to/start-reticulum.html"><span class="kind">How-To</span>How do I start Reticulum and get on the air? (beta)</a></li><li><a href="../how-to/reticulum-internet-link.html"><span class="kind">How-To</span>How do I use Reticulum over the internet, without an RNode?</a></li><li><a href="../how-to/send-a-reticulum-message.html"><span class="kind">How-To</span>How do I send a message on Reticulum? (beta)</a></li></ul></section>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../guide/meshcore.html"><span>Before</span>The MeshCore tab and repeaters</a><a class="pn next" href="../guide/messages.html"><span>Next</span>Messages and People</a></nav>
+</div>
+</div>
+</article>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do I trace the route to a Meshtastic node? · Wildcat Mesh</title>
+<meta name="description" content="Run a traceroute in Wildcat Mesh to see every hop between your Meshtastic node and another, with the signal at each, and why the button waits 30 seconds.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="How do I trace the route to a Meshtastic node?">
+<meta property="og:description" content="Run a traceroute in Wildcat Mesh to see every hop between your Meshtastic node and another, with the signal at each, and why the button waits 30 seconds.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/how-to/traceroute.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/how-to/traceroute.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "How-To", "item": "https://redthoroughbred.github.io/wildcat/how-to/"}, {"@type": "ListItem", "position": 3, "name": "How do I trace the route to a Meshtastic node?", "item": "https://redthoroughbred.github.io/wildcat/how-to/traceroute.html"}]}, {"@type": "HowTo", "name": "How do I trace the route to a Meshtastic node?", "description": "Open the node's page from Nodes and tap Trace , or Trace the route under Traceroute . The answer shows each hop out and back with its signal in dB.", "step": [{"@type": "HowToStep", "position": 1, "text": "On the Meshtastic tab, tap Nodes under Manage (or All nodes under Heard nearby )."}, {"@type": "HowToStep", "position": 2, "text": "Tap the node you want to reach. Search by name, ID or hardware if the list is long."}, {"@type": "HowToStep", "position": 3, "text": "Tap the Trace key at the top, or scroll to Traceroute and tap Trace the route ."}], "image": "https://redthoroughbred.github.io/wildcat/assets/guide/node-detail.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "No answer. It may be out of range, asleep, or the path is busy.", "acceptedAnswer": {"@type": "Answer", "text": "That is the app's message after a minute with no reply. Check the node's Heard time: if it was hours ago, it may be off. Try again later, or from higher ground."}}, {"@type": "Question", "name": "The Trace key is greyed out", "acceptedAnswer": {"@type": "Answer", "text": "You traced in the last 30 seconds, or you are in Practice mode, where tracing is off."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/" aria-current="page">How-To</a><a href="../guide/">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="task has-shot">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../how-to/">How-To</a><span class="sep">/</span><span aria-current="page">How do I trace the route to a Meshtastic node?</span></nav>
+<header class="task-head">
+<p class="pills"><span class="topic-pill">Nodes</span><span class="net-pill mt"><i></i>Meshtastic</span></p>
+<h1>How do I trace the route to a Meshtastic node?</h1>
+<p class="answer">Open the node&#x27;s page from <strong>Nodes</strong> and tap <strong>Trace</strong>, or <strong>Trace the route</strong> under <strong>Traceroute</strong>. The answer shows each hop out and back with its signal in dB.</p>
+<p class="needs"><b>You need</b>A connected Meshtastic node (not Practice mode).</p>
+</header>
+<div class="task-grid">
+<div class="task-body">
+<h2 id="steps">Steps</h2>
+<ol class="steps"><li>On the <strong>Meshtastic</strong> tab, tap <strong>Nodes</strong> under <strong>Manage</strong> (or <strong>All nodes</strong> under <strong>Heard nearby</strong>).</li><li>Tap the node you want to reach. Search by name, ID or hardware if the list is long.</li><li>Tap the <strong>Trace</strong> key at the top, or scroll to <strong>Traceroute</strong> and tap <strong>Trace the route</strong>.</li></ol>
+<div class="see"><strong>Waiting for the answer (up to a minute)…</strong>, then two lists. <strong>Out</strong> runs from you through each relay to the node, with the dB each one heard. <strong>Back</strong> is the way the answer returned, when the node reports it. A hop with an unknown signal shows a question mark.</div>
+<h2 id="reading-it">Reading it</h2>
+<ul><li>Above 0 dB is a comfortable link. Below about −10 dB is at the edge.</li><li>Out and back can differ. Radio links aren&#x27;t always equal in both directions.</li><li>The weakest hop is the one to fix: move that node, or add one between.</li></ul>
+<h2 id="good-to-know">Good to know</h2>
+<ul><li>One trace every 30 seconds, across all nodes. The buttons are greyed out until then. A trace costs airtime that everyone shares.</li><li>The app waits 60 seconds for an answer.</li></ul>
+<h2 id="if-it-doesn-t-work">If it doesn&#x27;t work</h2>
+<div class="faq"><details><summary>No answer. It may be out of range, asleep, or the path is busy.</summary><p>That is the app&#x27;s message after a minute with no reply. Check the node&#x27;s <strong>Heard</strong> time: if it was hours ago, it may be off. Try again later, or from higher ground.</p></details><details><summary>The Trace key is greyed out</summary><p>You traced in the last 30 seconds, or you are in Practice mode, where tracing is off.</p></details></div>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/trace-meshcore.html"><span class="kind">How-To</span>How do I trace the route to a MeshCore repeater?</a></li><li><a href="../how-to/see-nodes-on-a-map.html"><span class="kind">How-To</span>How do I see nodes on a map?</a></li><li><a href="../fix/messages-not-delivered.html"><span class="kind">Fix</span>Why aren&#x27;t my messages getting through?</a></li></ul></section>
+</div>
+<figure class="shot"><img class="phone" src="../assets/guide/node-detail.jpg" alt="A node&#x27;s page: its role explained, link readouts and a Trace the route button" width="540" height="1174"><figcaption>A node&#x27;s page</figcaption></figure>
+</div>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../how-to/set-node-position.html"><span>Before</span>How do I give a Meshtastic node a fixed position?</a><a class="pn next" href="../how-to/trace-meshcore.html"><span>Next</span>How do I trace the route to a MeshCore repeater?</a></nav>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</article>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>

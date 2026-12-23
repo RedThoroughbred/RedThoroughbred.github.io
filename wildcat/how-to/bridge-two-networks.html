@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do I bridge a channel between Meshtastic and MeshCore? · Wildcat Mesh</title>
+<meta name="description" content="Set up the Wildcat Mesh bridge so messages cross between one Meshtastic channel and one MeshCore channel through your iPhone, with the rules it enforces.">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
+<meta property="og:title" content="How do I bridge a channel between Meshtastic and MeshCore?">
+<meta property="og:description" content="Set up the Wildcat Mesh bridge so messages cross between one Meshtastic channel and one MeshCore channel through your iPhone, with the rules it enforces.">
+<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/how-to/bridge-two-networks.html">
+<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6816781840">
+<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/how-to/bridge-two-networks.html">
+<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=5"><link rel="stylesheet" href="../docs.css?v=5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "How-To", "item": "https://redthoroughbred.github.io/wildcat/how-to/"}, {"@type": "ListItem", "position": 3, "name": "How do I bridge a channel between Meshtastic and MeshCore?", "item": "https://redthoroughbred.github.io/wildcat/how-to/bridge-two-networks.html"}]}, {"@type": "HowTo", "name": "How do I bridge a channel between Meshtastic and MeshCore?", "description": "Connect one node of each kind, open ≡ › Bridge , choose a private channel on each side, and turn on Bridge on . Your phone relays between them for as long as Wildcat is open and both nodes are connected.", "step": [{"@type": "HowToStep", "position": 1, "text": "Make a private channel on each network, for example WGBRIDGE, and have friends on each side join theirs. See Meshtastic channels and MeshCore channels ."}, {"@type": "HowToStep", "position": 2, "text": "Connect your Meshtastic node and your MeshCore node."}, {"@type": "HowToStep", "position": 3, "text": "Tap ≡ at the top right, then Bridge ."}, {"@type": "HowToStep", "position": 4, "text": "Under Channels , pick the Meshtastic channel and the MeshCore channel."}, {"@type": "HowToStep", "position": 5, "text": "Turn on Bridge on ."}], "image": "https://redthoroughbred.github.io/wildcat/assets/guide/bridge.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "The status says Waiting", "acceptedAnswer": {"@type": "Answer", "text": "One of the two nodes isn't connected. The bridge picks up again when both are."}}, {"@type": "Question", "name": "The bridge turned itself off", "acceptedAnswer": {"@type": "Answer", "text": "It does that when a chosen channel is gone, renamed or has become public, and says which. Choose the channels again. More: bridge not live ."}}, {"@type": "Question", "name": "Bridge on is greyed out", "acceptedAnswer": {"@type": "Answer", "text": "Pick a channel on both sides first, and make sure neither is public."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/" aria-current="page">How-To</a><a href="../guide/">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
+<main id="main">
+<article class="task has-shot">
+<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../how-to/">How-To</a><span class="sep">/</span><span aria-current="page">How do I bridge a channel between Meshtastic and MeshCore?</span></nav>
+<header class="task-head">
+<p class="pills"><span class="topic-pill">Chat</span><span class="net-pill mt"><i></i>Meshtastic</span><span class="net-pill mc"><i></i>MeshCore</span></p>
+<h1>How do I bridge a channel between Meshtastic and MeshCore?</h1>
+<p class="answer">Connect one node of each kind, open <strong>≡</strong> › <strong>Bridge</strong>, choose a private channel on each side, and turn on <strong>Bridge on</strong>. Your phone relays between them for as long as Wildcat is open and both nodes are connected.</p>
+<p class="needs"><b>You need</b>A Meshtastic node and a MeshCore node, both connected, and a private channel on each.</p>
+</header>
+<div class="task-grid">
+<div class="task-body">
+<p>Meshtastic and MeshCore radios can&#x27;t hear each other. The bridge makes your phone the link: a message that arrives on one channel is sent again on the other.</p>
+<h2 id="steps">Steps</h2>
+<ol class="steps"><li>Make a private channel on each network, for example WGBRIDGE, and have friends on each side join theirs. See <a href="../how-to/add-meshtastic-channel.html">Meshtastic channels</a> and <a href="../how-to/add-meshcore-channel.html">MeshCore channels</a>.</li><li>Connect your Meshtastic node and your MeshCore node.</li><li>Tap <strong>≡</strong> at the top right, then <strong>Bridge</strong>.</li><li>Under <strong>Channels</strong>, pick the <strong>Meshtastic</strong> channel and the <strong>MeshCore</strong> channel.</li><li>Turn on <strong>Bridge on</strong>.</li></ol>
+<div class="see">The <strong>Bridge</strong> status key reads <strong>⇄ Live</strong>, and the switch says <strong>Relaying while both nodes are connected</strong>. As messages cross, they appear in the <strong>Relayed</strong> list with a badge for the direction.</div>
+<h2 id="what-people-on-the-other-side-see">What people on the other side see</h2>
+<p>Bridged messages carry a tag and the sender&#x27;s name: &quot;[MT] MAYA: hello&quot; on MeshCore, &quot;[MC] MAYA: hello&quot; on Meshtastic. They are cut to fit one packet: 133 bytes on MeshCore, 200 on Meshtastic, tag and name included.</p>
+<h2 id="the-rules">The rules</h2>
+<ul><li><b class="lead">Public channels are refused.</b> A public channel belongs to everyone nearby: bridging it would push your traffic onto their mesh. They show with &quot;(public)&quot; in the picker and the switch stays off.</li><li><b class="lead">A MeshCore hashtag channel is not caught by that check</b>, but anyone who knows its name can read it. Treat it as public and don&#x27;t bridge it.</li><li>One line every 3 seconds at most, so a busy channel can&#x27;t flood the other side.</li><li>Text from people you blocked isn&#x27;t relayed.</li><li>Geo Gifts and their &quot;opened&quot; receipts cross too.</li><li>Reticulum isn&#x27;t part of the bridge.</li></ul>
+<h2 id="if-it-doesn-t-work">If it doesn&#x27;t work</h2>
+<div class="faq"><details><summary>The status says Waiting</summary><p>One of the two nodes isn&#x27;t connected. The bridge picks up again when both are.</p></details><details><summary>The bridge turned itself off</summary><p>It does that when a chosen channel is gone, renamed or has become public, and says which. Choose the channels again. More: <a href="../fix/bridge-not-live.html">bridge not live</a>.</p></details><details><summary>Bridge on is greyed out</summary><p>Pick a channel on both sides first, and make sure neither is public.</p></details></div>
+<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/add-meshtastic-channel.html"><span class="kind">How-To</span>How do I join or add a Meshtastic channel?</a></li><li><a href="../how-to/add-meshcore-channel.html"><span class="kind">How-To</span>How do I create or join a MeshCore channel?</a></li><li><a href="../how-to/message-across-the-bridge.html"><span class="kind">How-To</span>How do I message one person on the other network?</a></li><li><a href="../fix/bridge-not-live.html"><span class="kind">Fix</span>Why isn&#x27;t the bridge relaying messages?</a></li></ul></section>
+</div>
+<figure class="shot"><img class="phone" src="../assets/guide/bridge.jpg" alt="The Bridge screen: Meshtastic, MeshCore and Bridge status, a channel picker for each side and the Bridge on switch" width="540" height="1174"><figcaption>The Bridge screen</figcaption></figure>
+</div>
+<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
+<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../how-to/add-a-meshcore-contact.html"><span>Before</span>How do I get someone into my MeshCore contacts?</a><a class="pn next" href="../how-to/message-across-the-bridge.html"><span>Next</span>How do I message one person on the other network?</a></nav>
+<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
+</article>
+</main>
+<footer>
+<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
+<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
+<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
+<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
+<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+<p>© 2026 Seth Egger</p>
+</footer>
+</div></body></html>
