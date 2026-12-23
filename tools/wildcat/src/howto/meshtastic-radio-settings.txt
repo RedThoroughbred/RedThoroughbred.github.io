@@ -1,0 +1,34 @@
+title: How do I change the preset, hop limit or power on a Meshtastic node?
+desc: Change a Meshtastic node's preset, hop limit, transmit power or transmit switch in Wildcat Mesh, and what to match with the nodes around you.
+answer: Open **Node settings** and use the **Radio** section: **Region**, **Preset**, **Hop limit**, **Transmit power** and **Transmit enabled**. Tap **Save radio settings**. The node restarts.
+one: **Node settings** › **Radio** › **Save radio settings**.
+needs: A connected Meshtastic node.
+nets: mt
+topic: Nodes
+order: 30
+keys: preset long fast hop limit transmit power dbm slot frequency tx
+related: set-region fix:messages-not-delivered node-name-and-role
+---
+## Steps
+1. On the **Meshtastic** tab, tap **Node settings** (or tap the **Radio** card).
+2. In **Radio**, change what you need:
+  **Preset**: the speed and range trade-off. **Long Fast (default)** is what most meshes use.
+  **Hop limit**: 1 to 7. How many times a message may be passed on.
+  **Transmit power**: 0 to 30 dBm. 0 means the board's maximum.
+  **Transmit enabled**: off makes the node listen only.
+3. Tap **Save radio settings**.
+
+!see **Radio Settings saved. The node restarts to apply it: reconnect in about 20 seconds.**
+
+## Good to know
+- Every node on a mesh needs the same region and preset. If you change the preset alone, you stop hearing your neighbours.
+- **Frequency slot** is shown here but can't be edited. It follows the primary channel's name and the preset.
+- A fox works better at low power: walking closer then really changes the signal. [Make a fox](/how-to/make-a-fox.html) sets that for you.
+- To restart the node without changing anything, scroll to the bottom and tap **Reboot node**.
+
+## If it doesn't work
+? Save radio settings is greyed out
+Nothing has changed yet.
+
+? Nobody hears me after the change
+Compare your **Radio** card with a neighbour's: same region, same preset, same slot. See [wrong region or preset](/fix/wrong-region.html).

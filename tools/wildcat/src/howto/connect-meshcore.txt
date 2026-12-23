@@ -1,0 +1,37 @@
+title: How do I connect a MeshCore radio?
+desc: Connect a MeshCore companion node to Wildcat Mesh on iPhone: Find MeshCore nodes, the PIN, why repeaters never appear in the list, and what to check when it fails.
+answer: Open the **MeshCore** tab, tap **Find MeshCore nodes**, and tap your node under **Found nearby**. The node must run MeshCore's Companion (Bluetooth) firmware. If iOS asks for a PIN, it is usually 123456 on a node with no screen.
+one: MeshCore tab, **Find MeshCore nodes**, tap yours under **Found nearby**.
+needs: A node running MeshCore's Companion (Bluetooth) firmware, switched on and near the phone.
+nets: mc
+topic: Connect
+order: 40
+keys: pair bluetooth pin 123456 companion find meshcore nodes repeater
+img: /assets/guide/meshcore-connect.jpg | The MeshCore tab with no radio connected and a Find MeshCore nodes button | Before: no radio connected
+related: set-up-meshcore-node send-first-message add-a-meshcore-contact fix:radio-not-found fix:pairing-fails
+---
+## Steps
+1. Switch the node on. Close any other MeshCore app, on your phone and on your computer.
+  A node talks to one app at a time.
+2. In Wildcat, open the **MeshCore** tab.
+3. Tap **Find MeshCore nodes**. The first time, iOS asks to use Bluetooth: allow it.
+4. Under **Found nearby**, tap your node. Rows read **Companion · Bluetooth · tap to connect**, strongest signal first.
+5. If iOS asks for a PIN, type the one on the node's screen. On nodes without a screen it's usually 123456.
+
+!see The node's name with **Connecting over Bluetooth…**, then **Syncing contacts and channels…**. Then **This radio** shows the name, **Connected · BLE**, a one-line summary such as "All good. Hearing 3 nodes", and the readouts **Battery**, **Nodes**, **Best SNR** and **Last heard**.
+
+## Next time
+Wildcat reconnects by itself when you open the app and a couple of seconds after a dropped link. Otherwise tap **Reconnect the last one**.
+
+## If it doesn't work
+? My repeater isn't in the list
+It never will be. Repeaters and room servers don't appear here: they have no phone Bluetooth. They show up in **Contacts** once your own node hears their advert. To manage one, see [manage a repeater](/how-to/manage-a-repeater.html).
+
+? It says Not a MeshCore companion node.
+The board is running something else: Meshtastic, or MeshCore's repeater firmware. Wildcat needs the Companion (Bluetooth) build.
+
+? It says Couldn't subscribe … If asked for a PIN, try 123456.
+The pairing didn't complete. See [pairing fails](/fix/pairing-fails.html).
+
+? The Setup key says Name!, Radio! or Setup!
+The node still has its default name, or radio settings that match no MeshCore preset. [Set it up](/how-to/set-up-meshcore-node.html).

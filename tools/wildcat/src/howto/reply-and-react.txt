@@ -1,0 +1,26 @@
+title: How do I reply to or react to a message?
+desc: Reply to a message or add an emoji reaction in Wildcat Mesh on Meshtastic, copy a message, or send one again. What the long-press menu holds on each network.
+answer: Long-press the message. On Meshtastic, tap **Reply** to quote it or **React** to pick an emoji. MeshCore and Reticulum chats have no reply or reactions; their menus have **Copy** and **Send again**.
+one: Long-press a message › **Reply** or **React** (Meshtastic only).
+nets: mt mc rn
+topic: Chat
+order: 35
+keys: reply react emoji tapback copy send again long press menu
+related: send-first-message what-the-ticks-mean block-and-report
+---
+## Steps
+1. In a Meshtastic chat, long-press a message.
+2. Tap **Reply**. A quote bar appears above the **Message** field. Type and send.
+  Changed your mind? Tap the bar's close button.
+3. Or tap **React** and pick one: 👍 ❤️ 😂 😮 🎉 🙏
+
+## The long-press menu on each network
+Meshtastic :: **Reply**, **React**, **Copy**, **Show raw packet**, **Send again** (on your own failed messages), then **Report…** and Block.
+MeshCore :: **Copy**, **Show raw packet**, **Send again** (on any of your own messages), then **Report…** and Block.
+Reticulum :: **Copy**, **Send again** (on your own failed messages), then **Report…** and Block.
+
+!warn On MeshCore, **Send again** also appears on messages that went through. Tapping it sends the same text a second time.
+
+## Good to know
+- A reaction is a small packet of its own. It costs airtime like a short message.
+- Reactions don't trigger notifications.

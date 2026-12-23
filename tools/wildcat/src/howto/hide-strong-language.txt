@@ -1,0 +1,21 @@
+title: How do I hide or show strong language?
+desc: Wildcat Mesh hides slurs and strong swearing in received messages by default. How the word filter works, how to see one message, and how to turn it off.
+answer: The filter is on by default. Open **≡** › **Safety** and use the **Hide strong language** switch. While it is on, filtered words show as dots until you tap the message.
+one: **≡** › **Safety** › **Hide strong language**.
+nets: mt mc rn
+topic: Chat
+order: 85
+keys: word filter profanity swearing slurs hide language safety
+related: block-and-report
+---
+## Steps
+1. Tap **≡** at the top right, then **Safety**.
+2. Under **Word filter**, turn **Hide strong language** off or on.
+
+!see With it on, a message with a listed word shows •••• and **Filtered · tap to show**. Tap to read that one message.
+
+## Good to know
+- It hides slurs and strong swearing in messages you receive. What you write is never changed.
+- Notifications and the Home Screen widget never show filtered words.
+- It matches whole words from a short built-in list. It is not a guarantee: creative spelling gets past it.
+- The filter works the same on Meshtastic, MeshCore and Reticulum.

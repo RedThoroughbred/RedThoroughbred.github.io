@@ -1,0 +1,39 @@
+title: How do I set the region on a Meshtastic node?
+desc: Set or change a Meshtastic node's region in Wildcat Mesh. A node with no region will not transmit; here is where the setting is and what happens after.
+answer: On a new node, open the **Meshtastic** tab and tap **Set up this node**, pick your **Region**, and tap **Set up node**. To change it later, open **Node settings**, change **Region** under **Radio**, and tap **Save radio settings**. The node restarts either way.
+one: **Set up this node** on a new node, or **Node settings** › **Radio** › **Region** later.
+needs: A connected Meshtastic node. Practice mode can't change settings.
+nets: mt
+topic: Connect
+order: 20
+keys: region 915 868 frequency band unset won't transmit legal country
+img: /assets/guide/node-settings.jpg | Node settings with the one-tap setups, the name and the radio's region | Node settings
+related: connect-meshtastic set-up-new-node meshtastic-radio-settings fix:wrong-region
+---
+The region is the frequency band and power your country allows. A node with no region stays silent: it listens, but it won't send. Use the region you are actually in.
+
+## On a new node
+1. Connect the node. The **Setup** key at the top reads **Region!** and the tab says **No region set: this node won't transmit until you pick one.**
+2. Under **Manage**, tap **Set up this node**.
+3. In the **Set up this node** section, tap **Region** and pick yours, for example **United States (915 MHz)** or **Europe 868 MHz**.
+  Wildcat preselects one from your iPhone's region when it recognises it. Check it before you go on.
+4. Tap **Set up node**.
+
+!see **Signing in to the node…**, then **Sending setup…**, then **Setup saved. The node restarts to apply it: reconnect in about 20 seconds.** Wildcat normally reconnects by itself.
+
+## Change it later
+1. Open the **Meshtastic** tab and tap **Node settings** under **Manage**.
+2. In the **Radio** section, tap **Region** and pick the new one.
+3. Tap **Save radio settings**.
+
+!warn Every node on a mesh needs the same region and preset. Change the region and you stop hearing nodes that are still on the old one.
+
+## If it doesn't work
+? Set up node is greyed out
+No region is selected yet. Pick one first.
+
+? It says The node didn't answer. Try again, or reconnect it.
+The node did not reply within a few seconds. Go back, check it still shows as connected, and try again. More: [Settings didn't save](/fix/settings-did-not-save.html).
+
+? I picked the wrong one
+Change it again with the steps under "Change it later". Nothing is locked.

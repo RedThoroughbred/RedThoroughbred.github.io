@@ -1,0 +1,41 @@
+title: How do I set up a brand-new Meshtastic node?
+desc: First-day setup of a new Meshtastic node in Wildcat Mesh: connect it, pick the region, name it, choose a role, and send a first message.
+answer: Connect it, tap **Set up this node** on the **Meshtastic** tab, then choose a **Region**, type a long name and a short name, leave **Role** on **Client**, and tap **Set up node**. It restarts once and is ready.
+one: Connect, **Set up this node**, region, name, **Set up node**.
+needs: A Meshtastic node already flashed with Meshtastic firmware. Wildcat does not install firmware.
+nets: mt
+topic: Connect
+order: 30
+keys: new node first time setup name short name role client
+img: /assets/07-meshtastic.jpg | The Meshtastic tab with a node connected: its readouts and the nodes heard nearby | After setup
+related: connect-meshtastic set-region add-meshtastic-channel send-first-message node-name-and-role
+---
+## Steps
+1. [Connect the node](/how-to/connect-meshtastic.html).
+2. On the **Meshtastic** tab, under **Manage**, tap **Set up this node**. The line under it reads **No region yet: it won't transmit**.
+3. Pick your **Region**.
+4. Type a long name, the one people see in lists, and a short name of up to 4 characters, shown on maps and small screens.
+  Fill in the long name. A short name alone isn't saved.
+5. Leave **Role** on **Client**. It is the normal choice for a node you carry.
+6. Tap **Set up node**.
+
+!see **Setup saved. The node restarts to apply it: reconnect in about 20 seconds.** After it reconnects, the **Setup** key reads **Node** and the radio line shows your region, for example 915 MHz.
+
+## The four roles offered here
+Client :: Normal node you carry and message from. It relays when that helps.
+Client (mute) :: Talks and listens but never relays. For a second node sitting right next to another.
+Router :: For a high, fixed spot. Always relays. Not for a handheld.
+Tracker :: Sends its position often and sleeps otherwise.
+
+More roles are in **Node settings** under **Role**. See [name and role](/how-to/node-name-and-role.html).
+
+## Then
+- [Send a first message](/how-to/send-first-message.html).
+- Playing Fox Hunt? Hosts and hunters share a channel called WGHUNT. [Join or add a channel](/how-to/add-meshtastic-channel.html).
+
+## If it doesn't work
+? I don't see Set up this node
+That row only appears while the node has no region. If it already has one, the row is called **Node settings**.
+
+? The node went away after I tapped Set up node
+That is the restart. Give it about 20 seconds. If it doesn't come back, tap **Reconnect the last one**.

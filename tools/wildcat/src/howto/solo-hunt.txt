@@ -1,0 +1,39 @@
+title: How do I hunt a node on my own?
+desc: Run a solo hunt in Wildcat Mesh: pick any node your Meshtastic radio hears and track it down by signal alone. No host, no referee, no code.
+answer: Open **Play** › **Solo hunt** and tap the node to hunt. The hunt starts at once. Walk towards the stronger signal, tap **Ping now** for fresh readings, and tap **Found it** when you reach it.
+one: **Play** › **Solo hunt** › tap a node › walk › **Found it**.
+needs: A connected Meshtastic node, and a node to find.
+nets: mt
+topic: Games
+order: 30
+keys: solo hunt alone single player no referee signal ping found it bearing
+img: /assets/guide/solo.jpg | The solo hunt screen with signal, trend and radar | A solo hunt
+related: make-a-fox daily-fox hunt-a-repeater
+---
+## Steps
+1. Have someone hide your fox. Or hide it yourself and walk away for a few minutes.
+2. Open **Play** and tap **Solo hunt**.
+3. Under **Which node is the fox?**, tap the node. Search the list if it is long.
+4. If iOS asks for your location, allow it. The app uses it to work out a bearing from your walk.
+5. Walk, and watch **Signal**. Bigger is closer.
+6. Tap **Ping now** for a fresh reading. One ping every 30 seconds.
+7. When you find the node, tap **Found it**.
+
+!see A **FOUND IT** card with the time, the distance you walked, your pings and your best reading. **Hunt again** takes you back to the list.
+
+## Good to know
+- Tapping a node starts the hunt straight away. There is no start button.
+- There is no code to type. **Found it** takes your word for it.
+- **Fixes** counts readings with your position. After four, spread over 15 metres or more, the radar shows a bearing from your own walk.
+- To stop without a find, tap **End**, then **End without a find**.
+- On MeshCore, use [Repeater hunt](/how-to/hunt-a-repeater.html) instead.
+
+## If it doesn't work
+? No nodes yet
+Your node hasn't heard anyone. Give it a minute, or power the fox up nearby.
+
+? Ping now is greyed out
+You pinged in the last 30 seconds, or you are in Practice mode. Pings need a real node over Bluetooth.
+
+? The number doesn't change
+A hidden fox may only speak once an hour by itself. Use **Ping now**.

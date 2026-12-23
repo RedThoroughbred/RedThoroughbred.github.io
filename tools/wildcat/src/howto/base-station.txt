@@ -1,0 +1,46 @@
+title: How do I make a node an always-on base station?
+desc: Use Make this node my Den in Wildcat Mesh to turn a plugged-in Meshtastic node into a home base station that relays, holds its position and stores messages.
+answer: Connect the node that will stay at home, open **Node settings** on the **Meshtastic** tab, tap **Make this node my Den**, then **Make it my Den**. No computer is needed.
+one: **Meshtastic** › **Node settings** › **Make this node my Den** › **Make it my Den**.
+needs: A Meshtastic node with its region set, that will stay powered. Location turned on.
+nets: mt
+topic: Nodes
+order: 70
+keys: den base station home node relay always on store forward fixed position den lite
+img: /assets/guide/node-settings.jpg | Node settings with the One tap section | Node settings
+related: node-name-and-role set-node-position make-a-fox coverage-walk
+---
+## Steps
+1. Stand where the node will live. Its fixed position is set to where your phone is now.
+2. Connect the node.
+3. On the **Meshtastic** tab, tap **Node settings**.
+4. Under **One tap**, tap **Make this node my Den**.
+5. Read the list of changes.
+6. Tap **Make it my Den**, and confirm.
+7. Wait about 20 seconds for the node to restart.
+
+!see **Den setup saved. The node restarts to apply it: reconnect in about 20 seconds.**
+
+## What changes on the node
+- A fixed position: where your phone is now.
+- Position and heartbeat once an hour.
+- Store and forward turned on, which keeps messages for nodes that were away. This works on ESP32 boards with PSRAM.
+- It relays for everyone. A quiet role is changed to Client.
+- The hunt channel is added, if the app knows one.
+- It restarts once.
+
+## Good to know
+- A fixed position is broadcast to the mesh. Don't do this if you don't want your home on the map; you can [set a rougher position](/how-to/set-node-position.html) afterwards.
+- Put the node high and by a window. Height matters more than power.
+- This is the simple kind of Den. The app's **Den (base station)** screen in the ≡ menu is for a full Den: a computer with a node, running the Wildcat Den software. That software isn't public yet, so there is nothing to enter there today.
+- Every game works without any Den.
+
+## If it doesn't work
+? Set this node's region first (Node settings → Set up).
+See [set the region](/how-to/set-region.html).
+
+? The node didn't answer. Try again, or reconnect it.
+Disconnect, connect again, wait for it to finish loading and repeat.
+
+? Messages aren't stored for nodes that were away
+Store and forward needs an ESP32 board with PSRAM. Other boards relay but don't store.
