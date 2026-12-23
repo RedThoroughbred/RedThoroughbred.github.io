@@ -6,7 +6,7 @@ Index of every page: https://redthoroughbred.github.io/wattbench/llms.txt
 
 # WattBench
 
-Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-18 · WattBench
+Source: https://redthoroughbred.github.io/wattbench/ · Updated 2026-12-22 · WattBench
 
 > Plain-text copy of a WattBench web page, made for pasting into an AI assistant. Pictures are linked by URL; the words are the same as the web page. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 
@@ -17,6 +17,8 @@ Live power meter for the FNIRSI FNB58, on your iPhone, iPad and Mac.
 Version 2.0 · iPhone, iPad and Mac with Apple silicon · iOS 17 or later · \$1.99, no subscription · Requires an FNB58 with Bluetooth ([FNB58 BT](https://www.fnirsi.com/products/fnb58))
 
 **DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.**
+
+Don't have the meter yet? The FNB58 is made by FNIRSI: [see it on FNIRSI's site](https://www.fnirsi.com/products/fnb58). WattBench is an independent project and is not affiliated with or endorsed by FNIRSI.
 
 ![Download on the App Store](https://redthoroughbred.github.io/wattbench/assets/badge-black.svg)
 
@@ -119,6 +121,10 @@ No account, no analytics, no network requests. Bluetooth is used only to talk to
 No meter yet? Tap **Connect**, then **Try Demo Data** to explore every screen with simulated readings. The full [user guide](https://redthoroughbred.github.io/wattbench/guide.html) walks through every screen and setting.
 
 ## FAQ
+
+Is there an FNB58 app for iPhone?
+
+Yes. WattBench is an independent app for the FNIRSI FNB58 USB power meter on iPhone, iPad and Mac. It connects to the meter over Bluetooth and shows live voltage, current and power, records sessions and exports CSV. It is on the [App Store](https://apps.apple.com/app/id6816404264?ct=site). **DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.**
 
 Which meters work?
 
