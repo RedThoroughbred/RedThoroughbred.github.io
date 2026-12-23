@@ -1,0 +1,152 @@
+/* Wildcat Mesh help pages: How-To, Troubleshooting, the guide's chapters, the glossary.
+   Sits on top of styles.css and uses its colours. The pages are made by tools/wildcat/build.py. */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.dot.rt{background:var(--rt);box-shadow:0 0 10px rgba(165,120,255,.55)}
+header.top nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+header.top nav::-webkit-scrollbar{display:none}
+header.top nav a{white-space:nowrap}
+
+/* Where you are */
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:500 12px/1.4 var(--mono);letter-spacing:.04em;color:var(--t3);margin:22px 0 18px}
+.crumbs a{color:var(--t3);text-decoration:none}.crumbs a:hover{color:var(--t1)}
+.crumbs .sep{color:var(--t4)}
+.crumbs [aria-current]{color:var(--t2)}
+
+/* Network and topic pills */
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.net-pill,.topic-pill{display:inline-flex;align-items:center;gap:6px;font:600 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line2);border-radius:4px;padding:5px 7px;color:var(--t2)}
+.net-pill i{width:7px;height:7px;border-radius:50%;background:var(--t3)}
+.net-pill.mt{color:var(--mt-ink);border-color:color-mix(in srgb,var(--mt) 40%,transparent)}.net-pill.mt i{background:var(--mt)}
+.net-pill.mc{color:var(--mc-ink);border-color:color-mix(in srgb,var(--mc) 40%,transparent)}.net-pill.mc i{background:var(--mc)}
+.net-pill.rt{color:var(--rt-ink);border-color:color-mix(in srgb,var(--rt) 40%,transparent)}.net-pill.rt i{background:var(--rt)}
+.topic-pill{background:var(--s2)}
+
+/* A task page: the answer, then the taps */
+.task-head{max-width:760px}
+.task-head h1{font-size:32px;text-wrap:balance;margin-bottom:14px}
+.answer{font-size:18px;line-height:1.5;color:var(--t1);border-left:3px solid var(--ok);background:linear-gradient(90deg,var(--ok-soft),transparent 70%);padding:12px 16px;border-radius:0 12px 12px 0;margin:0 0 14px}
+.answer strong{font-weight:650}
+.needs{font-size:14.5px;color:var(--t2);margin:0 0 6px}
+.needs b{font:600 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t3);margin-right:10px}
+.task-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:22px}
+.task-body{min-width:0;max-width:720px}
+.task-body h2,.chap-body h2,.gloss-body h2{font-size:21px;margin:34px 0 10px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.task-body h2::before,.chap-body h2::before{content:"";width:14px;height:2px;background:var(--mt);flex:none}
+.task-body h2:first-child{margin-top:0}
+.task-body h3,.chap-body h3{font-size:16.5px;margin:22px 0 6px}
+.task-body ul,.chap-body ul,.gloss-body ul{padding-left:20px;margin:0 0 14px}
+.task-body li,.chap-body li{margin:6px 0}
+ol.steps>li .sub{display:block;color:var(--t2);font-size:14.5px;margin-top:5px}
+.see{border-radius:12px;padding:12px 16px 12px 16px;margin:12px 0 16px;font-size:15px;color:var(--t2);border:1px solid color-mix(in srgb,var(--mc) 32%,transparent);background:var(--mc-soft)}
+.see::before{content:"What you'll see";display:block;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mc-ink);margin-bottom:4px}
+.see strong{color:var(--t1)}
+.shot{margin:0;justify-self:center;max-width:270px}
+.shot img{width:100%;height:auto}
+.shot figcaption,.shots-row figcaption{font:500 12px/1.4 var(--mono);color:var(--t3);margin-top:10px;text-align:center}
+.asof{font:500 12px/1.5 var(--mono);color:var(--t3);margin:30px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.related h2{margin-top:34px}
+ul.rel{list-style:none;padding:0!important;margin:0;border:1px solid var(--line);border-radius:14px;background:var(--s1);overflow:hidden}
+ul.rel li{margin:0;border-top:1px solid var(--line)}ul.rel li:first-child{border-top:0}
+ul.rel a{display:flex;gap:12px;align-items:baseline;padding:11px 16px;text-decoration:none}
+ul.rel a:hover{background:var(--s2)}
+ul.rel .kind{font:600 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t3);width:54px;flex:none}
+
+/* Before / Next */
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+.pn{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;background:var(--s1);font-weight:600;font-size:15px;line-height:1.3;min-width:0}
+.pn span{display:block;font:600 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--t3);margin-bottom:7px}
+.pn.next{text-align:right}
+.pn:hover{border-color:var(--line2);background:var(--s2)}
+.pn.none{border:0;background:none}
+
+/* The App Store strip at the foot of every help page */
+.getband{display:flex;flex-wrap:wrap;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;background:var(--s1);padding:14px 16px;margin:34px 0 6px}
+.getband>img{border-radius:10px;border:1px solid var(--line);flex:none}
+.getband p{flex:1 1 240px;margin:0;font-size:14.5px;color:var(--t2)}
+.getband p b{color:var(--t1)}
+.getband .badge img{display:block;height:40px;width:auto}
+
+/* The index: a dense list, not cards */
+.index-head h1{font-size:40px}
+.index-head{padding-bottom:6px}
+.finder{margin:20px 0 4px;border:1px solid var(--line);border-radius:14px;background:var(--s1);padding:12px}
+.finder input{width:100%;font:16px/1.3 inherit;color:var(--t1);background:var(--bg);border:1px solid var(--line2);border-radius:9px;padding:11px 13px;-webkit-appearance:none;appearance:none}
+.finder input:focus{outline:2px solid var(--mc);outline-offset:1px}
+.chiprow{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 var(--mono);letter-spacing:.04em;color:var(--t2);background:var(--bg);border:1px solid var(--line2);border-radius:999px;padding:8px 11px;cursor:pointer}
+.chip i{width:7px;height:7px;border-radius:50%}
+.chip.mt i{background:var(--mt)}.chip.mc i{background:var(--mc)}.chip.rt i{background:var(--rt)}
+.chip[aria-pressed=true]{color:var(--btn-fg);background:var(--btn);border-color:transparent}
+.chip:focus-visible{outline:2px solid var(--mc);outline-offset:2px}
+.count{font:500 12px var(--mono);color:var(--t3);margin:10px 2px 0}
+.index-group{padding:26px 0 0;border-top:0}
+.index-group h2{font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--t2);display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.index-group h2 .no{border:1px solid var(--line2);border-radius:3px;padding:3px 5px;color:var(--t3);letter-spacing:.04em}
+.index-group h2::after{content:"";flex:1;height:1px;background:var(--line)}
+ol.index-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--s1);overflow:hidden}
+ol.index-list li{border-top:1px solid var(--line)}
+ol.index-list li:first-child,ol.index-list li[hidden]+li:not([hidden]){border-top:0}
+ol.index-list li:not([hidden])~li:not([hidden]){border-top:1px solid var(--line)}
+ol.index-list a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 10px;padding:12px 14px;text-decoration:none;align-items:start}
+ol.index-list a:hover{background:var(--s2)}
+ol.index-list .no{font:500 11px/1.9 var(--mono);color:var(--t4)}
+ol.index-list b{display:block;font-size:16px;font-weight:600;line-height:1.3}
+ol.index-list .one{display:block;color:var(--t2);font-size:14px;line-height:1.45;margin-top:3px}
+ol.index-list .one strong{color:var(--t2);font-weight:600}
+ol.index-list .tags{grid-column:2;display:flex;align-items:center;gap:10px;margin-top:4px}
+ol.index-list .dots{display:inline-flex;gap:4px}
+ol.index-list .dots i{width:8px;height:8px;border-radius:50%;background:var(--t4)}
+ol.index-list .dots i.mt{background:var(--mt)}ol.index-list .dots i.mc{background:var(--mc)}ol.index-list .dots i.rt{background:var(--rt)}
+ol.index-list .tp{font:600 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t3)}
+.none{color:var(--t2);padding:20px 0}
+
+/* A guide chapter */
+.chap-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.chap-body{min-width:0;max-width:740px}
+.chap-body h1{font-size:34px;text-wrap:balance}
+.chap-nav details{border:1px solid var(--line);border-radius:12px;background:var(--s1)}
+.chap-nav summary{cursor:pointer;list-style:none;font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--t2);padding:13px 14px;display:flex;justify-content:space-between}
+.chap-nav summary::-webkit-details-marker{display:none}
+.chap-nav summary::after{content:"+";color:var(--t3)}
+.chap-nav details[open] summary::after{content:"\2212"}
+.chap-nav ol{list-style:none;margin:0;padding:0 6px 8px}
+.chap-nav li a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:8px;text-decoration:none;color:var(--t2);font-size:14.5px;line-height:1.3}
+.chap-nav li a:hover{background:var(--s2);color:var(--t1)}
+.chap-nav li.on a{color:var(--t1);background:var(--s2);box-shadow:inset 2px 0 0 var(--mt)}
+.chap-nav .no{font:500 11px var(--mono);color:var(--t4)}
+.chap-body .toc{margin-bottom:22px}
+ol.index-list.chapters a{grid-template-columns:34px minmax(0,1fr)}
+
+/* Glossary */
+.gloss-body{max-width:760px}
+.gloss-body h2{scroll-margin-top:80px;margin-top:38px;padding-top:18px;border-top:1px solid var(--line)}
+.gloss-body h2+p{font-size:17px;color:var(--t1)}
+.gloss-body p{color:var(--t2)}
+.gloss-body .src{font:500 12px/1.6 var(--mono);color:var(--t3)}
+.gloss-body .src a{color:var(--t2)}
+
+@media (min-width:860px){
+  .task-head h1{font-size:40px}
+  .task.has-shot .task-grid{grid-template-columns:minmax(0,1fr) 270px;gap:48px;align-items:start}
+  .task.has-shot .shot{position:sticky;top:84px}
+  ol.index-list a{grid-template-columns:34px minmax(0,1fr) auto;align-items:center}
+  ol.index-list .tags{grid-column:3;margin-top:0;justify-content:flex-end;min-width:150px}
+  .chap-grid{grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start}
+  .chap-nav{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}
+  .chap-nav details{border:0;background:none}
+  .chap-nav summary{padding:0 8px 10px;pointer-events:none}
+  .chap-nav summary::after{content:""}
+  .chap-nav ol{padding:0}
+}
+@media (max-width:859px){
+  .task.has-shot .shot{order:-1;max-width:220px}
+}
+@media (max-width:420px){
+  .task-head h1{font-size:28px}
+  .index-head h1,.chap-body h1{font-size:30px}
+  .answer{font-size:16.5px}
+  .pn{font-size:14px;padding:11px 12px}
+}
+
+/* a bold lead-in that is not a button name */
+b.lead { font-weight: 650; color: var(--text, inherit); }

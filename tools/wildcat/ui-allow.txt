@@ -1,0 +1,5 @@
+# Names the app shows that ui_strings.py cannot pull out of the source as one string.
+# One per line. Say where it comes from.
+# Views/AppMenu.swift:247 builds "Needs a <network> node" from the network names
+Needs a MeshCore node
+Needs a Meshtastic node

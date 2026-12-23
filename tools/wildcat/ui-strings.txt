@@ -1,0 +1,4960 @@
+  "…": "…"
+  Bandwidth        : … KHz
+  Coding rate      : …
+  Frequency        : … MHz
+  Spreading factor : …
+  TX power         : … dBm
+ "…"
+ #hike 
+ (
+ (default)
+ (deprecated)
+ (no WGHUNT channel)
+ (public)
+ (replaced by where you are)
+ (unchanged)
+ (…%), or it will drop off the mesh.
+ (…)
+ + 
+ - 
+ / 
+ : 
+ : String(format: 
+ : channel.name) this node's only channel?
+ : filter.title) chats yet.
+ : invite.hider). … piece\(invite.pieces.count == 1 ? 
+ : line.direction == .received ? 
+ : me.name) (the firmware's default)
+ : name)
+ ? 
+ BRG %03.0f
+ MHz
+ No GPS fix: the spot isn't saved.
+ The other end must use exactly the same. Change them in the RNode console; use a frequency and power you're allowed to use where you are.
+ Wildcat has been tested up to ….
+ […]
+ after \(Int(($0 / 60).rounded())) minutes.
+ ago
+ and 
+ away.
+ by flood
+ dB
+ dBm
+ error: …
+ in … minutes.
+ in … ms
+ is MeshCore, 
+ is Meshtastic, 
+ is Reticulum.
+ kHz
+ kHz.
+ s
+ saved.
+ signal
+ through …
+ to 
+ userInfo={\(pairs.joined(separator: 
+ via …
+ } ?? 
+ })
+ }.joined(separator: 
+ ±\(Int($0.rounded()))°
+ ·
+ · 
+ · FOUND <code>
+ · TX %.1f%%
+ · brg … ±\(Int($0.spread.rounded()))°
+ · dest …
+ · heading …
+ · heard 
+ · hears …
+ · last …
+ · transmit is off
+ · try …
+ · …
+ · … heard
+ · …/… found
+ › 
+!1a2b3c4d
+!716c668c
+!7a110005
+!9e766b18
+!a3f9c21e
+!a3f9c21e · c41977e2 · heard 5 min ago
+!nodeid
+!xxxxxxxx
+!…
+"The node didn't answer": reconnect and try again. Meshtastic region and role changes restart the node.
+"…"
+# 
+# LongFast
+# Public
+#Hashtag
+#LongFast
+#Primary
+#Test
+#hike
+#hiking
+#public
+#public 5h
+#test
+#…
+#… · +… pts · … min
+%.0f
+%.0f dBm is about %.0f mW.
+%.1f
+%.1f %%
+%.1f MB
+%.1f km
+%.1f s
+%.1fdB
+%.2f
+%.2f V
+%.3f
+%.3f MHz
+%.3f MHz · BW %@ · SF%d · CR%d
+%.3f · %@ · SF%d · %d
+%.4f, %.4f
+%.5f, %.5f
+%.…f
+%02d
+%02x
+%03.0f
+%03d°
+%04d
+%04d-%02d-%02d
+%08x
+%20
+%@
+%d.%02d
+%d:%02d
+%d:%02d:%02d
+%g
+&region_scope=
+&secret=
+(Band capabilities unknown)
+(no teaser)
+(secondary)
+(…)
+) 
+) (\(info?[
+) (… bytes)
+) \(lastNodeName ?? 
+) ago
+) and context. The rest is the packet's data, encrypted to its destination (or signed, for an announce). The RNode removed its own 1-byte LoRa header before passing this on.
+) can't see where.
+) for \(inflight?.label ?? 
+) found "…"
+) hidden · you hunt
+) hidden: MeshCore nodes share this Bluetooth service.
+) ms
+) nearby (MeshCore nodes use the same service), none named RNode.
+) on \(s.hunt.channel_name ?? 
+) players · you hide first
+) rx=…
+) since …
+) to find
+) waiting for you
+) wantsReconnect=…
+) wantsReconnect=… reconnects=…/…
+) } ?? 
+) · channel \(s.hunt.channel_name ?? 
+) · heard … via …
+) · heard ……
+) · memory \(model.memoryRunningMB.map { String(format: 
+) · rnode \(radio?.line ?? 
+) · rnode … · peer "…" · memory \(Self.mb(ProcessMemory.footprintMB()))
+) · rns \(model.reticulumMs.map { 
+) · round … of …
+) · …
+) · … online
+) · … readings
+) …
+) … "…" signature \(m.trust.map { $0 == .verified ? 
+) … on …
+) … rx … tx …
+) … state=…
+) …dB
+) ⇄ \(meshcore.session.me?.name ?? 
+) ⇄ \(s.me?.name ?? 
+)" hops \(peer.hops.map(String.init) ?? 
+))
+)) dBm
+)) for Reticulum
+)) kHz), frequency 150–2500 MHz.
+)) node
+)) so the fox stays on the same frequency as everyone else.
+)) so this node stays on everyone's frequency. The node restarts.
+)).
+)). End it first: one hunt at a time on your node.
+)); pending …
+))]
+))] 
+))] NUS=…
+))]; 
+))}
+),
+), fw \(session.device.firmwareVersion ?? 
+), moving on
+), queued=…, reconnects=…)
+), read-only. Connect your Meshtastic node to send.
+), there and back.
+), too short for a Reticulum header (…+)
+), wantsReconnect off
+),\(p.rssi.map(String.init) ?? 
+)-…
+).
+). Connect your Meshtastic node to send.
+). Its chats stay on this phone.
+). Pick the one your local mesh uses, or keep this node's settings.
+). …
+): …
+); asking to forget it
+); the weakest is ….
+); wantsReconnect off, cancelling
+)?
+)\(sub.map { 
+)\(thread.unread > 0 ? 
+**#Hashtag**: type a name like #hiking. The key comes from the name, so everyone who types the same #name meets there. Capitals matter: #Test and #test are different channels. Anyone who guesses the name can read it.
+**All nodes**: filter **All**, **Direct** or **Favorites**, or search. Signal bars mean heard directly; relayed nodes show their hops.
+**Channel**: **Create a private channel** for your group, or **Skip for now**.
+**Check for updates** needs the internet for that one tap. Try again later; the last answer stays. To update, **How to update** links to the official flashers.
+**Console**: commands, the same as over USB. Quick buttons cover common ones (ver, get radio, neighbors…).
+**Contacts**: filter **All**, **People** or **Repeaters**. A node becomes a contact when your node hears its advert (with **Add contacts automatically** on). Removed contacts come back with their next advert.
+**Create**: a private channel with a fresh random key.
+**Daily Fox**: each day one real Meshtastic node is your fox. It's picked from nodes heard over the air in the last 3 days, that share a position, at least 300 m from you and inside **Search within** (2, 5, 10 or 25 km).
+**Disconnect** only stops Wildcat listening. The node keeps running, and its chats stay on your phone: you can read them while disconnected, on both networks.
+**Fox Hunt, any number of hunters**
+**Getting warmer.** Head north-east…
+**Heard on air** lists every Reticulum packet the RNode hears, newest first: when, how loud, and what its header says. **Announce** (a destination telling the network it exists), **Data** (encrypted to its destination), **Path request**, **Link request** and **Proof**, with the destination's address (<53802fdd…>), how many **hops** it has come and whether a transport node passed it on. **Announcers** groups the announces by destination. Tap a packet for its bytes, with the header picked out.
+**Hide strong language** is on by default: slurs and strong swearing in messages you receive show as •••• until you tap. Notifications never show them.
+**Host**
+**How your mesh works** explains how each network carries messages.
+**Hunt, for 2 or 3 friends**
+**Internet link (optional).** Reticulum also travels over the internet. Turn on **Internet link** on the Reticulum tab and type the address and port of a Reticulum node you choose: your own, a friend's, or a public one from the list the Reticulum project keeps (the link is on the card). With it you can reach people far outside radio range, and you can use Reticulum without an RNode.
+**Join**
+**Join**: the channel's name plus its link or 32-digit key (**Paste** or **Scan QR**).
+**Long-press** any message for **Copy**, **Show raw packet**, **Send again**, **Report…** and **Block**. To see a packet's bytes, turn on **Keep raw packets** (≡ **Menu**) first.
+**Map**: tap a node for bearing, distance, hops and signal, then **Message** or **Trace**.
+**Mesh map**: tap a pin for **Message** or **Trace**.
+**MeshCore tab → Channels → Add a channel**, then pick **Create**, **Join** or **#Hashtag**.
+**MeshCore tab → Find MeshCore nodes**, then tap yours under **Found nearby**. Wildcat loads its contacts and channels.
+**MeshCore tab → Node settings → Set up this node**, or tap the **Setup** key.
+**MeshCore**
+**Meshtastic tab → Find my node**, then tap yours in the list.
+**Meshtastic**
+**My Mesh** (on Play, and under **Manage** on both network tabs) lists your Meshtastic / MeshCore radios: what each one does, its battery, and when it was last heard.
+**My Mesh**, **Contacts**, **Map**, **Map (both networks)**, **Channels**, **Node settings** and **Bridge**.
+**My Mesh**, **Map (both networks)**, **Node settings** (**Set up this node** on a new node) and **Bridge**.
+**Name**: what others see in their contacts and on maps, up to 31 bytes.
+**Node settings** (under **Manage** on each tab):
+**On your own**
+**One tap** (**Make this node the fox**, **Make this node my Den**), **Name**, **Radio** (region, preset, transmit, frequency slot), **Role**, **Position**, **Channels** and **Firmware**. Region and role changes restart the node.
+**Pairing the first time** (most RNodes have no screen to show a PIN)
+**People** lists everyone your radios know on both networks, with the same person merged across them.
+**Play → Daily Fox → Start the hunt**. Before you start, **Other fox** picks a different one.
+**Play → Explore → Coverage walk / drive**.
+**Play → Fox Hunt → Host from this phone**. Your node needs WGHUNT (making a fox creates one).
+**Play → Geo Gifts → Leave a gift**.
+**Play → Hunt**. Tick up to three **Pieces to hide**, then pick **Rounds**, a **Time limit** and **How a find counts**. The QR button opens the invite: friends scan it to join (it adds WGHUNT to their node).
+**Play → Repeater hunt**: pick a repeater and find it by its signal. Every packet it sends (adverts, relayed traffic, answers to **Ping now**) moves the scope. If it shares its position, the distance shows within 150 m. Tap **Found** when you see it.
+**Play → Solo hunt** hunts any node your radio hears, by its signal, with no referee.
+**Position**: **Share where I am** sets it once to where your phone is now; or **Don't share my position**.
+**Privacy.** Reticulum encrypts each message for its recipient, on your phone. Your identity key stays in this phone's Keychain: it is not in backups and does not move to a new phone. An announce puts your address and the name you typed on air, in the clear, for anyone in range. With the internet link on, it also goes to the node you chose and on from there. Wildcat has no server and collects nothing.
+**Radio**: pick the preset your local mesh uses, from MeshCore's own list. Wildcat suggests one for your country (**USA** is 910.525 MHz, BW 62.5, SF 7, CR 5). **Keep this node's settings** leaves the radio alone.
+**Release notes** opens the official release page. **How to update** shows the ways for your board.
+**Remove from My Mesh** changes nothing on the radio.
+**Reset route** on a contact forgets the path and finds a new one.
+**Reticulum (beta)** is a third network in Wildcat, next to Meshtastic and MeshCore. It sends end-to-end encrypted text messages over LoRa through your **RNode**, to people using Sideband, MeshChat, Columba or any other **LXMF** app. Wildcat runs the official Reticulum software (RNS and LXMF by Mark Qvist, unmodified) inside the app.
+**Reveal it** shows where it was. A new fox appears tomorrow.
+**Review**, choose whether to **Send a first advert**, then **Apply**. Show friends the new channel's QR code.
+**Round over**: whoever found the pieces picks them up and taps **Swap · you hide round 2** (typing each label code as they hide it). The other phone taps **Hunt round 2**. Fastest total time wins.
+**Setup**, **This node** (Bluetooth PIN), **Name**, **Radio** (preset, frequency, BW, SF, CR, power), **Position** (share in adverts, **Clear position**), **Adverts** (whole mesh or nodes in range only, **Add contacts automatically**), **Telemetry**, **Delivery** (**Extra delivery confirmations**), **Channels**, **Firmware** and **Danger zone** (**Reboot node**).
+**Signal** shows what the modem hears while its radio is on: RSSI now, the noise floor, airtime and channel load, and the last packet's RSSI and SNR. The console only listens; it never transmits. Reticulum (beta) does, once you start it. **Power** shows the battery and temperature when the board reports them (many report nothing on USB power).
+**Star** keeps it at the top. **My Mesh** marks it as yours. **Block** hides it. **Remove from node database** makes your node forget it until it's heard again.
+**Start**
+**Status**: battery, uptime, noise and packets relayed and heard, with **Refresh** and **Log out**.
+**Stop** turns the RNode's radio off and gives it back to the console. Your address, the people heard and your conversations are kept. Start again any time, without closing the app.
+**The console.** The device card shows what **rnodeconf --info** shows: product and band (for example RAK4631 779–928 MHz), firmware, serial, modem chip, max TX power and the EEPROM signature state (Wildcat checks the checksum and that a signature is there; rnodeconf validates it with its keys). **Radio settings** are frequency, bandwidth, spreading factor, coding rate and TX power: each is written to the RNode at once and shown as the RNode reports it back. They last until the RNode reboots. **Reticulum (beta)** starts with the settings you made here.
+**Trace the route** shows every hop out and back with the signal at each. Once per 30 s: it costs airtime.
+**Trace** (repeaters and room servers) sends a small packet along the route and back. Each radio notes how well it heard it: above 0 dB is comfortable, below −10 dB is at the edge.
+**Up to date**, **Update available** (yours → the latest stable), **Newer than the latest stable** (a pre-release build), or newer than Wildcat has tested (it should still work).
++10
++20 dB
++25 RF attested
++50 RF witnessed
++… relayed
++… · \(f.clock ?? 
+, 
+, $0) } ?? 
+, $0) }.joined())
+, +… more
+, a repeater.
+, about …
+, all of them direct.
+, all of them repeaters.
+, at.timeIntervalSince1970))
+, clock().timeIntervalSince($0)) } ?? 
+, direct.
+, i + 1)) of …
+, no repeaters, so messages only reach radios in range.
+, none of them direct.
+, p.context)))
+, play.walked / 1000))
+, privacy: .public)
+, r & 0xff))
+, relayed here by …
+, since …
+, so this node won't transmit.
+, then 
+, … of them direct.
+, … of them repeater\(repeaters == 1 ? 
+- - best … …
+--
+----
+---- older lines trimmed ---- 
+--:--
+--°
+-0
+-88
+-88 6.5
+-88dBm 6.5dB
+-ChatSamples
+-DesignGallery
+-FoxDemo
+-LaunchTiming
+-PillSample
+-Practice
+-RNodeAutoTest
+-RNodeAutoTestListen
+-RNodeDiag
+-ReticulumAutoTest
+-ReticulumAutoTestRNode
+-ReticulumName
+-ReticulumNoTCP
+-ReticulumOpportunistic
+-ReticulumPeer
+-ReticulumRestart
+-ReticulumSample
+-ReticulumSpike
+-ReticulumTCP
+-StoreLook
+-inf
+-v
+. 
+. Details in the Log tab.
+. End-to-end encrypted by Reticulum.
+. Pick another piece below.
+. Setup picks your mesh's preset, a name, your position and a first channel.
+.-+_ ()
+.0
+.json
+/16
+/RNS/__init__.py
+/app
+/app_packages
+/lib/python3.13/os.py
+/python
+/wildcat_reticulum/__init__.py
+0.4
+00
+0000
+00:00:00:03
+01  THIS RADIO · 7 ……… Switch
+01  pubkey  c41977e2…  fw
+0123456789abcdef
+02 RADIO
+03 HEARD NEARBY
+04 CHATS
+047°
+05 MANAGE
+0:00
+0f1e2d3c4b5a69788796a5b4c3d2e1f0
+0x
+0x…[…]
+1 hop
+1 hour
+1 km circle
+1 min
+1 to 2 km
+1.17.1
+1.17.1 (14 Aug 2026)
+1.5.7 · Reticulum License
+1.8 s
+1.86
+10
+10 dBm: walking closer really changes the signal.
+10 km
+10 min
+100 / 70 / 50 for 1st to 3rd, then 30.
+100–200 m
+10:12:51
+10:12:51 · nRF52840 · made 2026-10-07
+10–20 min
+12
+12 announces · 4 data · 3 other, since 17:02
+12 hours
+12%
+125
+12:41
+12d 3h
+12s
+14:02
+15 min
+15–30 min
+17:02:31
+18:02
+19:41:25
+19:44
+1:02:03
+1c2a3e:4:6.5 2a3e51:18:−3.2
+1f0
+1–2 km
+1–3 pieces
+2 HOPS
+2 announces · direct · −98 dBm
+2 d ago
+2 days ago
+2 h ago
+2 hops
+2 hops · weak signal · 42 s ago
+2 km
+2 min
+2 new
+2 of us
+2 path requests, 1 masked
+2 pieces hidden · you hunt
+2 to 5 km
+2.1
+2.4
+2.4 - 2.5 GHz
+2.4 GHz (worldwide)
+2.7.15
+2.7.15.567b8ea
+2.7.26
+2.7.26.54e0d8d
+2.7.x
+2.9
+20
+20-step meter
+2026-06-24
+2026-09-27
+22 dBm
+23
+24 Jun 2026
+25 km
+2C55E69E-4993-11ED-B878-0242AC120002
+2h
+3 h ago
+3 hops
+3 hops on Meshtastic, relayed here by Wildcat Bag
+3 km circle
+3 min ago
+3 or more
+3 radios connected · 11 heard
+3.13
+3.91 V · 82%
+3.98
+30 min
+300 m circle
+30s
+312 m
+32 letters and digits, like <53802fdd…>. Tap it to copy and give it to people. It belongs to the identity on this phone.
+38
+3d 04
+3h
+3m
+4 d ago
+4 s ago
+4.2%
+4.5 dB
+4/… on the RNode
+410 - 525 MHz
+42
+42 s
+42 s ago
+420 - 520 MHz
+4242
+430 - 510 MHz
+430 - 510 Mhz
+4417
+45.1234, −100.5678
+4821
+4FDD
+4d
+4h 10m
+4s
+5 hops
+5 hops · strong signal
+5 km
+5 min
+5 min ago
+5.47
+500 m to 1 km
+53802FDD…
+53802fdd0123456789abcdef0123a41c
+53802fdd…a41c
+5:02:31 PM
+5m
+5–60 min
+6 of 8 for a good fix
+62.5
+640 ms
+6BA1B218-15A8-461F-9FA8-5DCAE273EAFD
+6E400001-B5A3-F393-E0A9-E50E24DCCA9E
+6E400002-B5A3-F393-E0A9-E50E24DCCA9E
+6E400003-B5A3-F393-E0A9-E50E24DCCA9E
+6b18
+7 / 62.5
+7.8
+779 - 928 MHz
+779 - 928 Mhz
+779.0 MHz - 928.0 MHz
+779–928 MHz
+77aa55cc33ee11ff0099bb7755dd3311
+7a3f91c2
+7a›c4›19
+82%
+82% · ~3 days
+820 - 1020 MHz
+820 - 960 MHz
+850
+850 - 950 MHz
+8BA2BCC2-EE02-4A55-A531-C525C5E454D5
+8b3387e9c5cdea6ac9e5edbaa115cd72
+9 dB
+9.5
+9.5 dB
+910.525
+910.525 MHz
+910.525 MHz · 62.5 kHz · SF7 · CR5 · 22 dBm
+910.525 MHz · BW 62.5 · SF7 · CR5
+910.525 · 62.5 · SF7 · 5
+914.875
+914.875 MHz
+914.875 MHz · 125 kHz · SF8 · CR 4/5 · 7 dBm
+915 MHz
+9c1e77b2aa45d0c3f6e1b2a3c4d5e6f7
+9e41c0d2
+9m
+: 
+: \#(rc)}
+: send an advert so nodes nearby add you.
+: …
+:%02x
+://
+<53802fddcecac99e39bf6144e3e1de1d>
+<53802fdd…>
+<\(ReticulumPacket.hex(hash.prefix(4)))…>
+<name>.bad-<time>
+<name>.bad-<unix time>
+<name>|<key hash>
+<name>|?<slot>
+<…>
+==== RNode BLE log: session \(stamp.string(from: Date())) ==== app: \(app.isEmpty ? "?" : app) os: \(os.operatingSystemVersionString) (\(Self.platform)) device: \(Self.hardwareModel) log: \(Self.reason), file \(url?.path ?? "-") bluetooth authorization: \(Self.name(CBManager.authorization))
+> 22
+> 910.525,62.5,7,5
+????
+?add=true
+@MAYA hello
+@name message
+@name: start a message on the bridged channel with @name ("@MAYA hello") to send it privately to that one person on the other network. Their direct reply comes back to the sender.
+A **channel** is a name plus an encryption key. Only nodes with the same key can read it. Each network has a public channel everyone nearby can read, plus private channels you share.
+A **repeater** is a MeshCore radio up high that passes messages along. It doesn't chat, but you can trace through it or manage it with its password. Room servers work the same way.
+A Den is optional
+A Den is optional: every game works with just phones and nodes. It **needs a Meshtastic node**; MeshCore doesn't use one.
+A MeshCore node
+A MeshCore node transmits straight away, but only radios on the same preset hear it. A **Setup** key on the MeshCore tab offers setup when the node still has its default name or a radio that matches no MeshCore preset.
+A MeshCore node. Connect to it or log in to learn what it does.
+A Meshtastic node
+A Meshtastic node. Connect to it to read how it's set up.
+A Pi or computer with a Meshtastic node plugged in, running the Wildcat Den software. It adds history, coverage maps, Territory and refereed hunts.
+A coverage walk (or drive) maps where your node is heard. It **needs a Meshtastic node** and a paired Den.
+A delivery proof: the receiver confirming a packet arrived.
+A direct message that isn't confirmed is sent again by itself, up to 3 tries; the last try floods the whole mesh in case the route changed. If every try fails, it shows why, with **Retry**. A confirmation that arrives late still counts. Room server posts show who wrote them.
+A direct message waits for the other node to confirm it. Long-press a message to **Reply** or **React**.
+A few more steps this way and you can claim it.
+A find is standing right by a piece by radio, or its label code. Code only, or signal only, are the other choices.
+A find needs the code, or getting very close by radio (good for kids), or either.
+A fresh random key only your nodes will know. Share it from the channel's page so others can join.
+A friend with no node can still hunt: their warmer/colder comes from GPS and is marked "guide".
+A friend with no node gets warmer or colder from the phone's GPS instead, marked "guide": in bands, never closer than about 25 m, from a spot the invite moves a little. They scan the QR once every piece is hidden, tap **Start my clock** at the go, and claim with the label code.
+A gift
+A gift from \(name ?? 
+A gift you receive waits locked in **For me**, with the hint on a map. Walk there with Wildcat open: it opens by itself, and the sender gets an opened receipt over the mesh. **I left** lists your gifts and which were opened. Got a link? **Open a gift link from the clipboard**.
+A hashtag channel's key comes from its name, so everyone who types the same #name (same capitals) meets there. It's not private: anyone who guesses the name can read it.
+A home node for someone's own radios. It relays their traffic first, then everyone else's.
+A loop of stops in your park, each with a clue, made by you or a friend. Coming in an update.
+A message from someone whose announce your phone hasn't heard, so its signature couldn't be checked. A message with a wrong signature is dropped.
+A neutral hint: blue is MeshCore, amber is Meshtastic.
+A new Meshtastic / MeshCore node needs the right radio settings for where you are, and a name people will recognise. Both tabs offer **Set up this node**.
+A new Meshtastic node won't transmit until it has a **Region**, the legal frequency band for your country. Until then, **Manage** shows **Set up this node** and the **Setup** key reads **Region!**.
+A new channel gets a random 256-bit key: only people you share it with can read it.
+A new fox appears tomorrow.
+A new key locks out everyone who had the old one until you share the channel again.
+A new preset retunes the node: it stops hearing anyone still on the old settings.
+A new random 128-bit key
+A node a person carries. You can message it, and it relays for others when that helps.
+A node on a hill or roof that passes messages along so they travel farther. It is always on and relays for everyone.
+A node someone carries that talks and listens but never relays for others.
+A node talks to **one app at a time**. Close the official Meshtastic or MeshCore app first (swipe it away; for MeshCore, quit it on your Mac too).
+A node that only relays. It doesn't chat and usually hides from node lists.
+A node that reports readings (temperature, battery) and sleeps in between.
+A node that sends its position often and sleeps in between. You can see it on the map.
+A node your node heard but didn't save can be added to the node from its page. Sending it a direct message adds it for you.
+A number shown above only counts once its Set button is pressed and the RNode answers.
+A person you can message
+A pre-release (alpha or beta) build.
+A private channel
+A public channel belongs to everyone nearby: bridging it would push your traffic onto their mesh. Make a private channel on each side (e.g. WGBRIDGE) and bridge those.
+A radio joins when this phone connects to it, or when you log in to a repeater as admin. You can also tap **My Mesh** on a node's or contact's page.
+A radio on a hill or roof that passes messages along so they travel farther. It doesn't chat, but you can trace through it or manage it with its password.
+A radio someone carries and chats from, like yours. It never passes other people's messages along; repeaters do that.
+A radio that reports readings, like temperature or a battery level. It doesn't chat or repeat.
+A random code: write it on the fox, or type your own.
+A real node near you is today's fox. Find it by its signal alone. Its location stays hidden until you're within 100 m.
+A real node near you is today's fox. It's picked from where you are.
+A real node near you is today's fox. Keep your streak going.
+A repeater on a high, always-on spot (a roof, a hill, a solar pole) hears far more than a radio in your pocket, so one good repeater can link people who could never hear each other.
+A repeater that also keeps a message board. Log in to read what was posted while you were away, and post to everyone who joins it.
+A repeater: passes messages along
+A room server: a board you can post to
+A sensor: reports readings
+A small packet goes out along the route to … and comes back. Every repeater on the way notes how well it heard it, so you can see which link is the weak one.
+A switch
+A third network, in beta: encrypted messages through an RNode, and the RNode's console.
+A transmission failed.
+A … built for …
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~
+ABCDEFGHJKLMNPQRSTUVWXYZ23456789
+ACK
+ADVERT
+ANZ 915
+APP
+AT
+ATAK tracker.
+ATmega1284P
+ATmega2560
+AU
+AVR
+About
+About Wildcat Mesh
+About this beta
+About … kbps on air with these settings.
+Accept
+Accept-Language
+Access code
+Achievement: …
+Achievements
+Achievements …/…
+Across Town
+Add
+Add Channel
+Add a channel
+Add a packet
+Add contacts automatically
+Add one later in Channels
+Add to another node
+Add to node
+Adding … to your node…
+Adds the … channel to your node (slot …), next to your others. Then joins every piece.
+Adds the … channel to your node (slot …), next to your others. Then joins.
+Adds these channels
+Adds this channel next to the node's existing ones (hunters, the Den).
+Adds … to their nodes, next to their other channels. Scan it in Wildcat (Node settings → Import).
+Admin
+Admin login
+Admin password
+Admin session expired
+Advert
+Advert sent to nodes in range.
+Advert sent to the whole mesh.
+Advert to nodes in range
+Advert to the whole mesh
+Adverts
+Adverts can carry a position, so your node shows up on other people's maps (in MeshCore and in Wildcat). If you share, Wildcat sets it once to where this phone is now; it doesn't follow you around afterwards. You can change or clear it any time in Node settings.
+Adverts carry the name only
+Adverts no longer carry the position.
+Adverts now carry the position.
+Again
+Airtime
+Airtime manners
+Airtime · 1h
+All
+All MeshCore presets
+All channels
+All chapters
+All four radio settings (frequency, bandwidth, SF, CR) must match the other RNode **exactly**, or neither hears the other. Use a frequency you're allowed to use where you are.
+All good. 
+All good. **Hearing 5 nodes**, 3 of them direct.
+All good. Hearing 7 nodes, 2 of them repeaters.
+All good. Hearing 7 nodes.
+All set.
+All …
+All … contacts
+All … nodes
+Also crosses the bridge to MeshCore #…
+Also crosses the bridge to Meshtastic #…
+Also hidden
+Also use its radio settings (region and preset)
+Always pick the file for your exact board. Wildcat doesn't download or install firmware: these are Meshtastic's own tools.
+An **RNode** is a LoRa modem for the **Reticulum** network (Mark Qvist's encrypted mesh). It isn't a Meshtastic or MeshCore node: it has no chat of its own and no nodes it hears; a computer or phone running Reticulum drives it. Wildcat's **RNode console** reads it and tunes it over Bluetooth, and **Reticulum (beta)** uses it to send and receive messages (next chapter).
+An RNode
+An RNode is a LoRa modem for the Reticulum network. Wildcat reads and tunes it over Bluetooth. Stop Reticulum (rnsd, Sideband) on your computer first: an RNode talks to one host at a time.
+An RNode is a LoRa modem you pair over Bluetooth: it puts Reticulum on the air, with no internet needed. Connect one in the RNode console, or use an internet link below.
+An RNode only talks to a paired phone, and most boards have no screen to show the PIN.
+An RNode talks to **one host at a time**. Quit Reticulum (rnsd, Sideband, MeshChat) on your computer before connecting from the phone, and start it again after you disconnect.
+An RNode whose EEPROM was never provisioned
+An advert tells nodes your name and key so they can add you. Whole mesh: repeaters pass it on. In range: only radios that hear yours directly (zero hop), lighter on the mesh. Auto-add: every node whose advert yours hears becomes a contact.
+An always-on base station for Meshtastic
+Android Sim
+Announce
+Announce <53802fdd…> single · direct · 188 B · −101 dBm · SNR 6.5 · dest 53802fdd…1de1d
+Announce on the Reticulum screen so their reply can find you.
+Announce tells everyone your links reach your address and name, so they can write to you and their replies find a path. On the radio it is one short packet.
+Announcers
+Announces
+Anyone
+Anyone hearing OAK.RPT.02 tonight? It dropped off my path around 7.
+Anyone near the windmill?
+Anyone on the hill?
+Anyone up for a fox hunt later?
+Anyone who knows the name can read it: treat it as public.
+Apply
+Applying
+Applying…
+Are you coming to the park meetup Saturday?
+Are you still on the ridge?
+Area
+As a link or QR (no radio)
+As set on the RNode.
+As “…” through \(ways.joined(separator: 
+Ask the host
+Asking for status…
+Asks the fox for a fresh reading (a traceroute). Once per 30 s: it costs airtime.
+Australia
+Australia (Mid)
+Australia (Narrow)
+Australia / New Zealand 433
+Australia / New Zealand 915
+Australia: QLD
+Australia: SA, WA
+Authorization
+Auto-add off
+Auto-add on
+Avg SNR
+BADCODE
+BE
+BEST
+BG
+BLE
+BLE 
+BR
+BRG
+BRG 045
+BRIDGE OFF
+BRIDGE ON
+BW
+BW 62.5
+Back
+Back to the hunt
+Back with your friends, tap **Start round 1**. Your node answers everyone's moves until every piece is found, the time runs out, or you **End round**.
+Bad request
+Bag
+Bag Node
+Bag: [MC] MAYA: hi
+Bandwidth
+Bandwidth (kHz)
+Bandwidth must be one LoRa supports (\(MeshCoreNodeLimits.bandwidths.map(OwnedNode.trim).joined(separator: 
+Bandwidth must be one LoRa supports: 
+Base camp here, all good
+Base station
+Batt
+Battery
+Battery and uptime once an hour, no location. To hear the fox, ping it: it answers every ping.
+Battery low (…%). It will drop off the mesh soon unless it charges.
+Battery low. 
+Battery, channel use, signal and uptime, with keys for **Link**, **Bridge**, **GPS** and **Setup** (it reads **Region!** until the node has a region).
+Battery, traffic and signal, with keys for **Link**, **Bridge**, **GPS** and **Advert** (announce your node so others can add you). A **Setup** key appears when the node still needs setting up. **Switch** disconnects to pick another node.
+Be a good mesh neighbour
+Beacon every … min
+Beacons on your primary channel reach everyone on it. A private channel the Den also has is kinder.
+Bearer …
+Bearing
+Bearing … degrees
+Best
+Best SNR
+Best reading \(FoxReadout.format(Double(best), unit: .rssi)) dBm from … readings
+Best score … of 100
+Betafpv 2400 Tx
+Betafpv 900 Nano Tx
+Between 1 and 2 km away.
+Block
+Block NAME
+Block \(blocking?.name ?? 
+Block …
+Block …?
+Block, report, word filter
+Blocked
+Blocked people's messages are hidden, send no notifications and never cross the bridge. Blocking a Meshtastic node also makes your connected node ignore it.
+Blocked people, word filter, reporting
+Blocked: hidden, and kept off the bridge
+Blocking a Meshtastic node also makes your node ignore it. MeshCore channel messages carry only a name, so a MeshCore block can be by name alone.
+Blue
+Bluetooth
+Bluetooth is off
+Bluetooth is off for Wildcat, so it can't reach your node. Practice mode works without it.
+Bluetooth is off on this iPhone, so Wildcat can't reach your node. Practice mode works without it.
+Bluetooth isn't allowed
+Bluetooth not allowed
+Bluetooth off
+Bluetooth or location off
+Bluetooth, PINs, reconnecting
+Board
+Both network tabs share one layout. This is the Meshtastic one; the MeshCore chapter covers the other.
+Both networks
+Both networks, ticks, retries, size limits
+Both radios
+Brand-new node? Tap **Set up this node** on its tab.
+Brazil
+Bridge
+Bridge 
+Bridge is up, say hi to the Meshtastic side 👋
+Bridge on
+Bridge shows Off
+Bridge shows Waiting
+Bridge to MeshCore #… is off
+Bridge to Meshtastic #… is off
+Bridge, firmware, Den, guide, safety, about and the radio log
+Bridged from …
+Bridged messages show where they came from: "Bridged from Meshtastic" or "Bridged from MeshCore", with the sender's name. In other apps they start with [MT] or [MC] and the name.
+Bringing the spare antenna
+Broadcast every
+Broadcasts its location to help find it.
+Busy channel
+Busy channel. 
+Busy: it spends …% of its time transmitting. Up …, ….
+CA
+CFBundleShortVersionString
+CFBundleVersion
+CH
+CLAIM ZONE ▸
+CLIENT
+CODE
+COLDER
+COMING IN AN UPDATE
+CR
+CR…
+CY
+CZ
+Camp ↔ WGBRIDGE
+Can I message one person?
+Can send
+Can't connect
+Can't find the label? In this game the signal alone counts too. The hider chose "signal or code".
+Can't hear the fox
+Can't reach the Den. Is Tailscale on, and is the Pi running?
+Can't send to 
+Canada
+Canaryone
+Cancel
+Cancel reply
+Cancel the game
+Cancel the game for everyone?
+Carry your node, walk or drive. Every … minutes your node sends a beacon with no location in it. The Den reports whether it heard it, and this phone pins the answer to where you were. Keep Wildcat open: logging pauses when the phone locks.
+Cartographer
+Caught
+Cdebyte Eora S3
+Ch util
+Ch …
+Channel
+Channel Types
+Channel and direct chats on both networks, plus **People**.
+Channel deleted.
+Channel load
+Channel name
+Channel removal
+Channel saved
+Channel use
+Channel …
+Channels
+Channels and keys
+Channels, keys and the frequency rule
+Channels: 
+Chapter \(String(format: 
+Chapters
+Charge it soon
+Charge the node and close the official Meshtastic or MeshCore app.
+Charged
+Charging
+Chat
+Chats
+Chats are grouped by the radio they travel through. 
+Chats are grouped by the radio they travel through: **amber** is Meshtastic, **blue** is MeshCore. Filter with **All**, **MeshCore**, **Meshtastic** or **Direct**, use **Search chats**, and tap + for a **New message**.
+Chatter 2
+Check for updates
+Check for updates downloads a public version list from the Wildcat website, only when you tap it. Nothing about you or your node is sent. Wildcat never installs firmware.
+Check status as a guest
+Checked …
+Checking…
+Checksum OK. rnodeconf --info validates the signature against its keys.
+Checksum OK. rnodeconf can sign it.
+Checksum mismatch
+China
+Choose the **Meshtastic** channel and the **MeshCore** channel, then turn on **Bridge on**.
+Choose…
+Claim
+Claim by signal only
+Claim the find
+Claim …
+Clear
+Clear position
+Clear search
+Clear the heard list?
+Clear this node's position?
+Client
+Client (hidden)
+Client (hidden): only speaks when it has to and stays out of other people's node lists.
+Client (mute)
+Client (mute): sends and receives, but never repeats anyone else's messages. Handy for a second radio next to another.
+Client Base
+Client base: a home base for your own radios. It repeats their messages first.
+Client: your everyday radio. It sends and receives messages, and repeats other people's when that helps the mesh.
+Clock
+Close
+Close the Meshtastic app first: a node talks to one phone app at a time. The first connection may ask for the node's PIN.
+Close the official Meshtastic or MeshCore app (for MeshCore, on your Mac too). Toggle Bluetooth, or restart the node. **Radio log** (≡ Menu) shows connection steps and bridge decisions for both radios.
+Close.
+Code
+Code / Signal / Either
+Code on its label
+Code on the box's label
+Code on the fox
+Code or signal
+Code written on the fox
+Coding rate
+Coding rate must be 4/5 to 4/8.
+Coding rate: 4/…
+Colder
+Colder.
+Collector
+Come back tomorrow for a new fox.
+Command
+Companion
+Companion · Bluetooth · tap to connect
+Companion: your personal radio. It talks to this phone over Bluetooth and never repeats other people's messages.
+Compass Rose
+Connect
+Connect **your everyday node** once (the one with WGHUNT). Wildcat remembers the hunt channel and your mesh's frequency.
+Connect a MeshCore companion node first, then set it up here.
+Connect a MeshCore node first.
+Connect a node running MeshCore's Companion (Bluetooth) firmware. Close the MeshCore app first (on your phone and your Mac): a node talks to one app at a time.
+Connect an RNode first.
+Connect an RNode or turn on the internet link to start.
+Connect an RNode, or turn on the internet link.
+Connect it, then **Meshtastic tab → Set up this node**.
+Connect on …
+Connect the spare node → **Meshtastic tab → Node settings → Make this node the fox** → **Make it the fox**.
+Connect your MeshCore node to see its chats.
+Connect your Meshtastic node and your MeshCore node.
+Connect your Meshtastic node to see its chats.
+Connect your RNode in the **RNode console** and set its radio: frequency, bandwidth, spreading factor, coding rate and TX power. They must match the people you want to reach, exactly.
+Connect your node first.
+Connect your node first: it referees the hunt.
+Connect your node in the Meshtastic or MeshCore tab and it shows up here. You can also mark a node you hear as yours from its page.
+Connect your node on the Meshtastic or MeshCore tab to send and receive. No radio yet? Try Practice on the Play tab.
+Connect your node to show the invite: it carries your WGHUNT channel.
+Connect your node. Every node it hears directly is added here.
+Connect your own Meshtastic node over Bluetooth to chat, hunt and see who it hears. No node yet? Try the practice mesh below.
+Connected
+Connected to this phone
+Connected when the tab shows your node's name. Next time, tap **Reconnect**.
+Connected · BLE
+Connected · Bluetooth
+Connected. 
+Connected. It works while Wildcat is open; iOS closes it in the background.
+Connecting
+Connecting over Bluetooth…
+Connecting ……
+Connecting…
+Connection failed
+Console
+Contact
+Contact removed.
+Contacts
+Contacts I allow
+Contacts, chats, maps, trace
+Content-Type
+Context
+Continue
+Conversations
+Copied
+Copied from your companion when you logged in: a repeater has to use the same settings to be heard.
+Copies it
+Copies your Reticulum address
+Copy
+Copy JSON
+Copy address
+Copy all
+Copy bytes
+Copy fox link
+Copy key
+Copy link
+Copy public key
+Copy report
+Copy row
+Copy that
+Copy that. Coffee's on at base camp ☕
+Copy …
+Copy! Fox hunt later?
+Copy, 20 min out
+Copy, out on the trail till 3
+Copy, over
+Costa Rica
+Could not connect.
+Couldn't get the firmware list. Try again later.
+Couldn't reach the radio.
+Couldn't read your node's WGHUNT key. Reconnect the node and try again.
+Couldn't subscribe: …
+Couldn't subscribe: …. If asked for a PIN, try 123456.
+Count me in for the fox hunt
+Coverage
+Coverage walk
+Coverage walk / drive
+Coverage walks
+Create
+Create a private channel
+Create a private channel with a random 128-bit key, join one by its link, key or QR code, or join a #hashtag channel.
+Create channel
+Create hunt
+Create the network: radio preset, name, position, a private channel and a first advert, step by step.
+Create … (random key)
+Create, join, rename, share and delete channels. Shares use the MeshCore app's link and QR format.
+Create, join, share
+Create, share and join, both networks
+Create: **Node settings → Channels → New private channel**.
+Crowded channel
+Crowded channel: your node will hold back. 
+Crowpanel
+Crowpanel P4
+Ctx flag
+Custom
+Custom settings · only radios set the same can hear it
+Czech Republic (Narrow)
+DAILY FOX
+DB
+DBM
+DE
+DEBUG build
+DEN
+DEX Trail Node
+DK
+DM
+DM reply from …: relaying to MeshCore
+DM reply from …: relaying to Meshtastic
+DONE memory now \(Self.mb(ProcessMemory.footprintMB()))
+Daily Fox
+Daily Fox and Explore
+Daily Fox, Nodedex, Territory
+Daily fox
+Danger zone
+Data
+Days in a row with a found fox.
+Dead
+Dead Zone Hunter
+Default
+Default key · public: everyone on Meshtastic
+Default name and a radio that matches no MeshCore preset
+Delete
+Delete channel
+Delete conversation
+Delete … from this node?
+Deliver
+Delivered
+Delivered: the person confirmed it (direct messages, both networks).
+Delivery
+Den
+Den (base station)
+Den Lite
+Den address
+Den heard
+Den messages
+Den nodes
+Den offline
+Den settings
+Den setup
+Deprecated
+Design gallery
+Design system
+Dest type
+Destination
+Details
+Developer
+Developer only
+Device info:
+Device mode        : Normal (host-controlled)
+Device mode        : TNC
+Device signature   : …
+Direct
+Direct message
+Direct text messages over an RNode or an internet link, with the app open. Tap What works? for the limits.
+Direct · strong signal · 1 min ago
+Direct-message encryption failed
+Discharging
+Disconnect
+Disconnect \(link.state.isReady ? name : 
+Disconnect \(s.me?.name ?? 
+Disconnect and find another
+Disconnect from your node?
+Disconnect …?
+Dismiss hint
+Dist
+Distance
+Diy V1
+Don't share my position
+Done
+Dots: the Den heard you (strong, ok or weak). Triangles: your node heard the Den. Black rings: dead spots. **Stop walk** to finish.
+Down
+Downloads a public version list from the Wildcat website
+Dr Dev
+ED9DA18B-2D0B-4A1B-9B4B-6FF5D6E2BA0F
+ED9DA18C-A800-4F66-A670-AA7547E34453
+EE
+EEPROM is invalid, no further information available
+EEPROM not provisioned
+ENC
+END
+ENDED
+ES
+ESP32
+ESP32 S3 Pico
+ESP32 boards
+EU 433
+EU 433MHz (Long Range)
+EU 433MHz (Narrow)
+EU 868
+EU/UK
+EU/UK (Deprecated)
+EU/UK (Narrow)
+Each message is one radio packet, 200 bytes at most. Short and sweet travels furthest.
+Each message is one radio packet, … bytes at most. Repeaters carry it along the mesh.
+Each message is one radio packet: at most 200 bytes on Meshtastic and 133 bytes on MeshCore. A counter appears near the limit. Short messages travel furthest.
+Each network needs its own node. Tap one to open it. The RNode is a Reticulum modem: its messages are on the Reticulum tab.
+Each number is how well that radio heard the packet from the one before it. Above 0 dB is comfortable; below −10 dB is at the edge.
+Each phone adds up the times it saw: the hider's phone times its round, a hunter's phone times its own finds from the GO, within a few seconds.
+Each piece once.
+Each radio keeps its own chat history on this phone, Meshtastic and MeshCore alike. Connect a different node and Messages shows that node's chats; the earlier node's stay saved and readable.
+Each reading is pinned to where you stood, so a walk uses your location. Answer iOS's question, then start again.
+Earlier radio
+Easy (about 100 m)
+Ebyte ESP32 S3
+Either
+Elapsed
+Elapsed …
+Encrypted data for …\(p.destinationType == .link ? 
+Encrypted messages over your RNode or the internet
+Encrypted messages over your RNode, with Sideband and other LXMF apps
+Encrypted messages through an RNode or an internet link, with Sideband, MeshChat and other LXMF apps.
+End
+End hunt
+End practice
+End practice and find a node
+End practice?
+End round …
+End round … for everyone?
+End the game
+End the game?
+End the hunt for everyone?
+End the practice mesh?
+End the practice node?
+End the round
+End this hunt?
+End without a find
+Ends on its own … minutes after you start it.
+Enter Den address
+Enter the **Admin password** and tap **Log in**. It travels encrypted and only works when your node can reach the repeater. **Remember on this phone (Keychain)** saves it.
+Enter the code written on the fox.
+Error correction added to each packet: 4/5 adds a little, 4/8 adds a lot and halves the speed. 4/5 is usual; go higher on noisy channels. It must match the other RNode exactly.
+Espressif Systems ESP32
+Europe 433 MHz
+Europe 868 MHz
+Every
+Every MeshCore node that talks to yours must use the same frequency, bandwidth, spreading factor and coding rate. Pick the preset your local mesh uses: these are MeshCore's own community presets.
+Every Reticulum packet the RNode hears on its frequency and settings. Wildcat reads the header: the kind, the destination it's for and how many hops it has come. The rest is encrypted to that destination; announces are signed, and checking them is the Reticulum stack's job.
+Every channel slot on this node is full.
+Every channel slot on this node is full. Delete one first.
+Every channel slot on this node is full. Delete one to add another.
+Every fox box has a 4-digit code written on it. Type it to prove you found it.
+Every game works with just phones and nodes. A Den adds an always-on base station: a Pi or computer with a node plugged in, running the Wildcat Den software. It keeps history, maps coverage and can referee hunts. Enter its address (over Tailscale or your home network) to pair it; its history, maps and hunts then show up here.
+Every node heard directly
+Every node on a mesh needs the same region and preset. Lower power makes a better fox: walkers get a real gradient.
+Every node with a position
+Every node you want to talk to must use the same frequency, bandwidth, spreading factor and coding rate. Presets are MeshCore's community presets; most US meshes use USA.
+Every node your radio hears directly. Rarity is the longest distance you heard it from: 1 km uncommon, 5 km rare, 15 km legendary (distance needs the node's position from a Den).
+Every packet, with what its header says
+Every radio has its own chat history, on both networks: the list shows the connected node's chats, and with nothing connected, the last node's as **Saved chats**, read-only, with that node named. Switching nodes switches chats; earlier nodes' chats stay readable under **Other radios**. A Meshtastic channel is known by its name and key, so it keeps its chat when it moves slot.
+Every radio you own
+Every radio you own, on both networks. Each one joins when this phone connects to it, or when you log in to a repeater as admin.
+Every setting here is written to the RNode straight away and read back from its answer. They last until the RNode reboots; rnodeconf can save a set to its EEPROM for standalone (TNC) use.
+Everyone found the fox.
+Everyone on MeshCore
+Everyone on MeshCore nearby can read this one.
+Everyone on Meshtastic and MeshCore
+Everyone shares the same slow radio channel. Every packet you send is airtime others can't use.
+Everyone the Den knows
+Everyone this round
+Everything about Wildcat, offline. Tap a chapter.
+Everything heard
+Everything in this chapter **needs a Meshtastic node** for now: it's built from the Meshtastic nodes your radio (or your Den) hears. With only a MeshCore node, try **Repeater hunt** on Play.
+Example+Contact
+Explore
+Explore 200 tiles.
+Explore 25 tiles.
+Extra acks off
+Extra acks off.
+Extra acks on
+Extra acks on.
+Extra delivery confirmations
+F75C76D2-129E-4DAD-A1DD-7866124401E7
+FAIL message failed
+FAIL start: …
+FAR
+FAR … CLAIM ZONE ▸
+FI
+FIRST
+FORMAT
+FOUND
+FOUND IT
+FOX
+FOX-0000
+FOX-4827
+FOX7
+FOX?
+FOXK7
+FOXK712
+FR
+Facts
+Farthest
+Favorites
+Favourite
+Filtered · tap to show
+Final standings
+Find 5 dead spots.
+Find MeshCore nodes
+Find RNodes
+Find a Daily Fox.
+Find a MeshCore repeater by its signal
+Find a hidden node by its signal
+Find a hidden radio by its signal.
+Find a radio by its signal alone. **Fox Hunt** with friends needs a Meshtastic node. On your own, hunt on either network: **Solo hunt** on Meshtastic, **Repeater hunt** on MeshCore.
+Find a radio by its signal alone. **Hunt** is for 2 or 3 friends: one hides up to three pieces, then you swap. **Fox Hunt** is one fox and any number of hunters. Both need a Meshtastic node to host. On your own, hunt on either network: **Solo hunt** on Meshtastic, **Repeater hunt** on MeshCore.
+Find a real MeshCore repeater by its signal alone.
+Find a real repeater by its signal alone
+Find it by its signal, including traffic it relays. Its location stays hidden until you stand within 100 m: that's the find.
+Find my node
+Find the Daily Fox 3 days running.
+Find the Daily Fox 7 days running.
+Find the box, tap **Found it**, type the code and tap **Claim the find**.
+Find the console in **≡ Menu → RNode console**, on the **Reticulum** tab, in either tab's **Manage**, or in the radios pill's sheet (third row).
+Find your fox
+Finding a path
+Finding you…
+Firmware
+Firmware check failed
+Firmware version   : \(firmwareVersion ?? 
+FirmwareManifestURL
+First Contact
+First advert
+First reading
+First reading.
+Firsts and milestones
+Firsts and milestones.
+Fixed
+Fixed position (use this phone's location)
+Fixed position: where your phone is now
+Fixed, high infrastructure only. Not for handhelds.
+Fixes
+Floods across the mesh so nodes nearby learn about yours and can add it.
+Fog
+For ATAK users.
+For a dedicated fox node: this channel becomes its only (primary) channel, so its beacons go out here and not on the public channel. The link pins your mesh's frequency slot (\(mySlot.map(String.init) ?? 
+For a late hunter, or one with no node (the GPS guide)
+For a node that stays plugged in at home or up high. No computer needed: it relays for everyone, holds its position and keeps an eye on the mesh.
+For a spare node you'll hide. It stops talking on your normal channels and only sends a small heartbeat on the hunt channel once an hour, without its location. Hunters ping it to hear it.
+For debugging, both networks. Saved messages get bigger.
+For me (…)
+For the whole app · Meshtastic, MeshCore and RNode
+For their claim lines, and the guide's spots
+Forget the path and find a new one
+Forget this node on your radio?
+Found
+Found it
+Found it · +… points · …
+Found it 🎉
+Found it?
+Found nearby
+Found …
+Found, 
+Fox
+Fox Finder
+Fox Hunt
+Fox Hunt in progress: back to it
+Fox Hunt invite
+Fox Week
+Fox bearing \(Int($0.rounded())) degrees, …
+Fox channel
+Fox hunt
+Fox instrument
+Fox node
+Fox setup
+Foxes
+Foxes are other people's nodes, often on private property. Finding it within 100 m means you can do it from the street.
+Frequency
+Frequency (MHz)
+Frequency must be between 137 and 3000 MHz.
+Frequency not known yet: the fox stays on this node's current frequency. Connect your everyday node once so Wildcat can learn it.
+Frequency range    : \(frequencyRangeLine ?? 
+Frequency rule: a Meshtastic node's frequency comes from its primary channel's name. Rename the primary and the node moves to a different frequency, and stops hearing everyone, unless its **Frequency slot** is pinned. Node settings shows the slot; Wildcat's fox links pin it for you.
+Frequency slot
+Frequency, bandwidth (BW), spreading factor (SF), coding rate (CR) and power, with the MeshCore preset they match. Every radio you want to hear must match all four.
+Frequency, bandwidth, SF and CR must match the radios around you: run **Set up this node** and pick your local preset. Send an advert so others can add you.
+Friends
+Friends scan this in Wildcat or the MeshCore app to join. Anyone with the code can read the channel.
+From
+From \(r.fromName ?? 
+From a Reticulum network with an access code (a network name or passphrase). Without them nothing past the first byte can be read.
+From the RNode
+FromRadio
+Frontier
+Full Den
+GB
+GEM
+GEO GIFTS
+GO
+GPS
+GPS / OFF
+GPS off and no fixed position: hunters can't just read it off the map.
+GR
+GRP_DATA
+GRP_TXT
+GRP_TXT · 27 B · 61 ms
+GRP_TXT · 42 B · 61 ms
+GRP_TXT · … B · 61 ms
+GUIDE · GPS
+Game over
+Game says it needs a radio
+Games
+Games: Fox Hunt, Geo Gifts, Solo hunt, Repeater hunt, Daily Fox, My Mesh, and **Practice** while no radio is connected.
+Geiger-counter taps that speed up as you get closer
+Gem Box
+Generic ESP32
+Genieblocks
+Geo Gifts
+Geo Gifts and their opened receipts cross too. Blocked people never cross, either way. Long messages are cut to fit the other network.
+Getting colder.
+Getting very close by radio is a find. Good for kids.
+Getting warmer.
+Gift
+Gift left
+Give up
+Give up today's fox?
+Give your node a name.
+Go find it.
+Got it on the iPhone
+Got you via Riverside, 2 hops
+Got you, 2 hops via Lakeside
+Green double tick
+Guest
+Guide
+HOT
+HR
+HU
+HUNT
+HUNT CODE
+HUNT OVER
+HUNTER
+HUNTING
+Ha, nice one
+Ha, nice one 😄
+Handheld
+Hardware error 0x%02x.
+Hardware revision  : …
+Hash
+Hashtag
+Head north-east (047°), about 1.2 km.
+Head … (…)
+Head ….
+Header
+Heading down at 4.
+Heading to the park
+Heading to the windmill, see you there
+Healthy: up …, …\(battery.map { 
+Hear 10 nodes directly.
+Hear 50 nodes directly.
+Hear a node directly from 15 km.
+Heard
+Heard 
+Heard Den
+Heard by 2 repeaters
+Heard by \(radio.session.myNode.flatMap { radio.session.nodes[$0]?.shortName } ?? 
+Heard by the Den
+Heard it direct
+Heard it direct from the ridge at 18:50. Maybe snow on the panel?
+Heard nearby
+Heard on air
+Heard only
+Heard only through relays so far: that says it's on, not how far. Move around.
+Heard over RF
+Heard you on the trail relay
+Heard you through Hilltop, 2 hops
+Heard … by the Den\(node.isRF ? 
+Hearing … node\(heard == 1 ? 
+Heartbeat
+Heartbeat every 5 s (background test)
+Heartbeat every hour (battery and uptime, no location); it answers hunters' pings
+Held back by the radio's airtime limit
+Help
+Help, requirements and common questions
+Heltec Capsule Sensor V3
+Heltec Hru 3601
+Heltec Ht62
+Heltec LoRa32 v2
+Heltec LoRa32 v3
+Heltec LoRa32 v4
+Heltec Mesh Node T096
+Heltec Mesh Node T1
+Heltec Mesh Node T114
+Heltec Mesh Pocket
+Heltec Mesh Solar
+Heltec Mesh Tower V2
+Heltec Sensor Hub
+Heltec T114
+Heltec V1
+Heltec V2 0
+Heltec V2 1
+Heltec V3
+Heltec V3, T-Beam and others: use the web flasher on a computer.
+Heltec V4
+Heltec V4 R8
+Heltec Vision Master E213
+Heltec Vision Master E290
+Heltec Vision Master T190
+Heltec Wireless Bridge
+Heltec Wireless Paper
+Heltec Wireless Paper V1 0
+Heltec Wireless Stick Lite V3
+Heltec Wireless Tracker
+Heltec Wireless Tracker V1 0
+Heltec Wireless Tracker V2
+Heltec, T-Beam
+Hexagons you've covered on coverage walks. **Fog** hides the rest; **Frontier** is your farthest reach from the Den in 16 directions. Needs a Den.
+Hi from the LongFast crowd 👋 anyone on MeshCore?
+Hi from two hops out 👋
+Hidden here
+Hidden, but your node didn't hear it: a claim needs the usual … dBm. Check it's switched on.
+Hidden. Heard at SNR … dB beside it, so a claim needs SNR … or better.
+Hidden. Heard at … dBm right beside it, so a claim needs about … or stronger: within a few steps.
+Hidden. Heard at −41 dBm right beside it, so a claim needs about −55 or stronger: within a few steps.
+Hidden. Your node heard it only at … dBm right beside it: is it switched on? A claim needs … or stronger.
+Hide
+Hide 1 piece
+Hide QR code
+Hide every piece to start
+Hide it again
+Hide raw packet
+Hide strong language
+Hide the pieces
+Hide their messages everywhere
+Hide … pieces
+Hides its messages and keeps it off the bridge
+Hides them on both networks: no messages, no notifications, and the bridge won't relay them. Unblock any time in … → Safety.
+Highlighted: the flags and hops, then the address\(h.packet?.headerType == .type2 ? 
+Hilltop Repeater
+Hilltop solar reads 4.1 V, looking good
+Hint
+Hint area
+Holding steady.
+Hombrew RNode
+Home base for your own nodes; relays their traffic first.
+Homebrew
+Hop limit: …
+Hops
+Host a hunt
+Host from this phone
+Host left
+Host on the Den
+Hosted by \(radio.session.label(for: NodeNum(invite.host))). The fox is ….
+How a find counts
+How everything works, offline
+How hard
+How it works
+How long each symbol is stretched, 5 to 12. Each step up roughly halves the speed and buys about 2.5 dB of range. SF7–SF8 for nearby and fast; SF10–SF12 for far and slow. It must match the other RNode exactly.
+How loud it transmits when Reticulum sends, up to … dBm on this board. The console itself never transmits. Use the least that works: it saves battery and leaves the channel to others.
+How to make a fox
+How to update
+How wide the signal is. Wider is faster but hears less far and picks up more noise. 125 kHz is the common choice; 62.5 kHz or less for long, slow links. It must match the other RNode exactly.
+How your mesh works
+How?
+Howdy from the repeater!
+Hungary
+Hungary +2
+Hunt
+Hunt again
+Hunt any Meshtastic node by its signal, no referee
+Hunt any node by its signal alone. No referee needed: have someone hide your fox, or hide it yourself and walk away for a few minutes first.
+Hunt any node your Meshtastic radio hears, by its signal. No referee.
+Hunt any node your radio hears, by its signal
+Hunt channel
+Hunt channel added, if Wildcat knows it
+Hunt channel becomes its only channel, on your mesh's frequency
+Hunt channel only
+Hunt code
+Hunt in progress: back to it
+Hunt in progress: …
+Hunt invite
+Hunt moves travel here
+Hunt round …
+Hunt too, on this phone
+Hunt with the GPS guide
+Hunt · round 1
+Hunt · round …
+Hunt · set up
+Hunt …
+Hunters
+Hunters join from Play → Fox Hunt, or with WG JOIN \(s.hunt.code ?? 
+Hunters must type the 4-digit code written on the fox.
+Hunters scan the QR code, or you **Share invite link**. To play too: **Hunt too, on this phone**.
+Hunters scan this
+Hunters without a node: scan again once every piece is hidden, so the guide knows where to point.
+Hunting
+Hunting, not hiding?
+Hunting: the piece in focus is big (tap another to switch). Walk until it says **Close**, find the box, tap **Found it** and type the code, or **Claim by signal only** if the hider allowed it.
+Huzzah32
+I left (…)
+I left you something. Open it in Wildcat when you're there.
+I'll hide round …
+IE
+IFAC
+IN
+IN THE ZONE
+INFO
+IS
+IT
+Idle
+If iOS asks for a PIN, it's the six digits rnodeconf -p printed (or on the RNode's screen). The RNode drops the link once after pairing; Wildcat reconnects.
+If iOS asks for a PIN, it's usually 123456 on nodes without a screen.
+If iOS asks for a PIN, use the one on the node's screen. Nodes without a screen usually use 123456.
+Import a Wildcat channel link or QR
+Import channels
+In **Safety**, tap **Unblock** next to the person.
+In My Mesh (tap to remove)
+In practice mode any password works and nothing is sent.
+In range: the packet goes to it and straight back.
+In the claim zone
+In this game only the code counts. The hider chose "code".
+In this game the signal alone counts: get into the zone. A code isn't needed.
+Included software
+Includes the Reticulum Network Stack and LXMF by Mark Qvist (Reticulum License). Wildcat Mesh is not affiliated with or endorsed by the Reticulum project.
+India
+Info
+Infrastructure on a high, fixed spot. Always relays. Not for handhelds.
+Inside
+Installed
+Interface access codes keep a Reticulum network private on a shared channel. Wildcat would need the same network name and passphrase as the senders to read these.
+Internet
+Internet link
+Invalid
+Invite
+Invite hunters
+Invite with QR
+Is Tailscale connected on your phone? Is the Den running?
+Is WGHUNT on your Meshtastic node? Does the fox answer a ping? Is it on the same frequency slot?
+Is there newer firmware? Both networks
+It can't hear Meshtastic or MeshCore: the RNode listens on Reticulum's own LoRa sync word. “Access code” packets come from a network with a name and passphrase set. Signal is the RNode's reading for each packet; in a quick burst a packet may carry the next one's numbers.
+It comes back the next time the node hears its advert (if auto-add is on).
+It disconnects; reconnect in about 20 seconds.
+It hears the fox.
+It is a beta. Read **What works?** on its screen before you rely on it: messages may not arrive while the phone is locked or Wildcat is closed.
+It names the network it needs. Fox Hunt with friends, Daily Fox, Explore and the Den need a Meshtastic node; Repeater hunt needs a MeshCore node.
+It needs the **Companion** (Bluetooth) firmware. Repeater and room-server firmware has no phone Bluetooth.
+It never leaves the Den; hunters prove the find by typing it.
+It opens by itself when you're standing on the spot (…).
+It restarts once. Hunters scan the QR code shown afterwards (**Share the hunt channel**).
+It sends the beacons the Den listens for.
+It sends the gift on a MeshCore channel.
+It sends the gift over the mesh. The link works without a radio.
+It was turned off, or Wildcat turned it off because a chosen channel was removed, renamed or became public. **Bridge** says why: choose the channels again.
+It was …
+It's 
+It's on the lid. Don't tell DEX 😄
+It's on, but a node isn't connected yet. Connect both and keep Wildcat open.
+It's roughly \(Geo.compass(Geo.bearing(here, run.foxPosition))) of you, …
+Its advert didn't say what kind of node it is.
+Its adverts stop carrying a position, so it drops off other people's maps after their next update.
+Its chats stay on this phone. Reconnect from this tab.
+Its messages disappear from Wildcat, you get no notifications from it, and the bridge won't relay it. Your node ignores it too.
+Its only channel, pinned to your mesh's frequency so everyone hears it.
+Its other channels are removed. Use a spare node, not the one you carry.
+JOIN
+JP
+Japan
+Join
+Join FOX7?
+Join MAYA's hunt?
+Join a hunt
+Join again
+Join channel
+Join the hunt
+Join: **Import a Wildcat channel link or QR** → **Scan QR code** or **Paste** → **Apply**.
+Joined, no readings yet
+Joined: 
+Joining ……
+Joins their hunt and adds its channel
+Joins … · key \(MeshCoreFormat.hex(MeshCoreChannelCode.hashtagKey(h)).prefix(8))…
+Juniper
+Just me
+KITE
+KITE Handheld
+KR
+Kazakhstan 433
+Kazakhstan 863
+Keep Wildcat open while you expect messages. With the phone locked or the app closed, messages may not arrive.
+Keep Wildcat open with both nodes connected. **Relayed** lists what crossed.
+Keep Wildcat open with the screen on: logging pauses when the phone locks.
+Keep chats short; don't flood the public channel.
+Keep going the way you're walking.
+Keep going this way.
+Keep going: distance shows once you're within 150 m.
+Keep it
+Keep moving.
+Keep raw packets
+Keep the app open while you referee a round: your node answers for every piece. If the app closes, open it again: **Hunt in progress** on Play takes you back.
+Keep this node's settings
+Keeping raw packets now. Messages that arrive from here on show their bytes.
+Kestrel
+Key … value
+Keychain
+Keychain (new)
+Keys
+Kind
+Korea
+LAKE
+LEAVE
+LI
+LINK / BLE
+LISTENING
+LIVE
+LOBBY
+LOCKED
+LOOT
+LT
+LU
+LV
+Label code
+Label codes are 4 digits.
+Lakeside Node
+Lakeside here, loud and clear
+Last
+Last 30 s
+Last announce …
+Last connected
+Last heard
+Last hour
+Last hunt
+Last: …
+Latest
+Latest packet: … \(first.kind ?? 
+Latest stable
+Latest status
+Leave
+Leave a gift
+Leave a message that only opens at a place.
+Leave a message that only opens when someone stands on the spot. No server: the message is locked with the place itself, so even the app can't read it anywhere else. Works on Meshtastic / MeshCore, or with no radio at all.
+Leave a message that only opens when they stand in the right place.
+Leave hunt
+Leave it
+Leave the **Role** on Client unless you know you want something else.
+Leave the game
+Leave the hunt
+Leave the other entries alone, then connect again here.
+Leave this hunt?
+Leave your first gift
+Leaving a Geo Gift by the windmill 🎁
+Left the hunt
+Legendary
+LilyGO LoRa32 v1.0
+LilyGO LoRa32 v2.0
+LilyGO LoRa32 v2.1
+LilyGO T-Beam
+LilyGO T-Beam Supreme
+LilyGO T-Deck
+LilyGO T-Echo
+Lilygo T-Beam S3 Core
+Lines from both radios appear here: Meshtastic and MeshCore connection steps, hunt moves and Den commands, and what the bridge relays or skips.
+Link
+Link 32
+Link or key (32 hex digits)
+Link request
+Links
+Links and QR codes are Wildcat's own: friends scan them in Wildcat (Node settings → Import).
+Listening
+Listening for the fox. Repeaters beacon every few minutes; a ping asks for a reading now.
+Listening.
+Listening. Packets show here as the RNode hears them: Reticulum nodes on the same frequency, bandwidth, spreading factor and coding rate.
+Listening…
+Live
+Live packets: none yet
+LoRa32 v2.0
+LoRa32 v2.1
+Loading its settings and channels…
+Loading ……
+Loading…
+Lobby
+Lobby open · tap to start
+Location
+Location hidden
+Location hidden: GPS off, no fixed position
+Location is off for Wildcat, so \(without ?? 
+Location is off for Wildcat, so this part isn't available.
+Location is off for Wildcat, so walks can't pin readings to where you stood.
+Location is restricted on this phone (Screen Time or a device profile), so \(without ?? 
+Location is restricted on this phone (Screen Time or a device profile), so this part isn't available.
+Locked
+Locked gift
+Log 10 km of coverage.
+Log in
+Log out
+Log where your mesh reaches
+Logged in · 
+Long Fast
+Long Fast (default)
+Long Moderate
+Long Shot
+Long Slow
+Long Turbo
+Long name
+Long name (e.g. Maya's Scout)
+Long-press a message and choose **Block** (with their name), or block from **People**, a node's page or a MeshCore contact. Their messages disappear, you get no notifications from them, and the bridge won't relay them.
+Long-press a message and choose Report… to email it to the Wildcat team. Messages travel radio to radio with no server, so reports go by email from your phone.
+Long-press a message to block or report its sender. You can also block from People or a node's page.
+Long-press a message → **Report…** (or **Report and block**). Wildcat opens an email to the Wildcat team with the message filled in. Nothing is sent unless you send it. No mail app? **Copy report**.
+Long-press a received message to **Block** its sender or **Report…** it. A blocked address disappears from every list and its messages are dropped before they are stored. The word filter (≡ Menu → Safety) covers Reticulum messages and names too.
+LongFast
+LongFast MAYA
+LongMod
+LongSlow
+LongTurbo
+Look around you for the box, then tap Found it and enter its code.
+Look around you, then tap Found it.
+Looking for MeshCore nodes…
+Looking for Meshtastic nodes…
+Looking for RNodes…
+Loose (about 300 m)
+Loot Box
+Lora Relay V1
+Lora Type
+Lost & Found
+Lost & found: keeps broadcasting where it is, so you can find it.
+Loud and clear at the lake 👍
+Loud and clear 👍
+Loud and clear. 2 hops through the ridge node.
+Low power
+M5Stack
+M5Stack C6L
+M5Stack Cardputer Adv
+M5Stack Core2
+M5Stack Corebasic
+M5Stack Cores3
+M5Stack Reserved
+MAYA
+MAYA Field Unit
+MAYA Handheld
+MAYA hi
+MAYA …
+MAYA: hello
+MAYA: hi
+MC
+MESHCORE
+MESHTASTIC
+MHz
+MQTT
+MT
+MX
+MY MESH
+Mac test peer
+Made it there and back, but one link is weak (…). Messages on this route may need a retry.
+Made it there and back. Every link is \(grade.word == 
+Made it to the overlook. Copy?
+Make \(channel.name.isEmpty ? 
+Make a fox
+Make a new hunt channel
+Make a new random key
+Make a private channel on each network (for example WGBRIDGE) and share it with friends on that side. The two keys don't need to match: each network keeps its own.
+Make it a fox
+Make it my Den
+Make it the fox
+Make it the fox channel
+Make this node my Den
+Make this node the fox
+Make this node your Den
+Make this the only channel (fox)
+Malaysia 433
+Malaysia 919
+Manage
+Manage a MeshCore repeater over the air
+Manufactured       : …
+Map
+Map (both networks)
+Map where your mesh reaches
+Mark
+Marked as yours
+Max TX power       : … dBm
+Max power
+Me25Ls01 4Y10Td
+Medium Fast
+Medium Slow
+MediumFast
+MediumSlow
+Meet at the trailhead?
+Meet at the windmill at noon?
+Menu
+Mesh Tab
+Mesh map
+MeshCore
+MeshCore 
+MeshCore Bag
+MeshCore FAQ
+MeshCore adds a node when it hears its advert. Send yours so others add you.
+MeshCore channel
+MeshCore channel moved to slot …
+MeshCore channel: nothing was heard passing it on. Try again, or from higher ground.
+MeshCore channel: that many repeaters were heard passing it on.
+MeshCore channels
+MeshCore fox hunt
+MeshCore has no preset for \(regionName ?? 
+MeshCore map
+MeshCore marks this preset deprecated. Use it only if your local mesh is still on it.
+MeshCore message failed
+MeshCore node
+MeshCore node not found
+MeshCore only sends the first 15 characters of a password, so a longer one can't log in from a phone.
+MeshCore packets are smaller: keep the message and teaser short. Scavenger hunt: put the clue to the next spot inside each gift.
+MeshCore splits the jobs: companions (the radios you carry) never repeat. Only repeaters and room servers forward messages.
+MeshCore splits the jobs: companions (the radios you carry) never repeat; only **repeaters** and room servers forward messages. The first message to someone floods out; after that it takes the learned path.
+MeshCore tab
+MeshCore web flasher
+MeshCore · 
+MeshCore · Hilltop · 5 heard
+MeshCore · \(meshcore?.session.label(.channel($0)) ?? 
+MeshCore: everyone on a channel
+Meshlink
+Meshnology W10
+Meshstick 1262
+Meshtastic
+Meshtastic / MeshCore
+Meshtastic and MeshCore nodes together
+Meshtastic and MeshCore publish new firmware every few weeks. Wildcat tells you when your Meshtastic / MeshCore node is behind. It never downloads or installs firmware itself.
+Meshtastic and MeshCore radios can't hear each other. The bridge makes **your phone** relay one private Meshtastic channel ⇄ one private MeshCore channel, both ways.
+Meshtastic channel moved to slot …
+Meshtastic channels share as Wildcat's own links and QR codes (wildcat://channel), which friends scan in Wildcat. MeshCore channels share in the MeshCore app's own format, so they scan in Wildcat or the MeshCore app.
+Meshtastic node
+Meshtastic or MeshCore
+Meshtastic role: the normal choice for a node you carry.
+Meshtastic tab
+Meshtastic web flasher
+Meshtastic · 
+Meshtastic · Bluetooth · tap to connect
+Meshtastic, MeshCore and the bridge: connections, hunt and Den lines
+Meshtastic: flashing firmware
+Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.
+Meshtas…
+Message
+Message through the Den
+Message: …
+Messages
+Messages appear here.
+Messages that only open at a place
+Messages the Den hears on the mesh this week show up here.
+Messages travel radio to radio with no server, so moderation lives on your phone: ≡ **Menu → Safety**. It works the same on Meshtastic / MeshCore.
+Meters
+Mine
+Mini Epaper S3
+Mission Control × Field Instrument
+Mode
+Modem chip         : \(modemChip ?? 
+More
+More for …
+More ways to play
+Morning mesh! Anyone up by the lake?
+Morning! LongFast is quiet today
+Moves this channel to primary, removes the others, and pins the frequency slot (\(mySlot.map(String.init) ?? 
+Ms24Sf1
+Muzi Base
+Muzi R1 Neo
+My Mesh
+My bridged message isn't on my node
+My walks
+N0CALL
+NAME: 
+NAME: text
+NE
+NEED CODE
+NL
+NO
+NO FINDS 
+NO HUNT
+NOBODY
+NOBODY HUNTED
+NONAME
+NONE
+NOT CONNECTED
+NOT CONNECTED · 
+NOT RUNNING
+NOT STARTED
+NOT YET
+NOT saved
+NOVA Hiker
+NRF52
+NUS peripherals iOS already has connected: … [\(inUse.map(RNodeBLELog.describe).joined(separator: 
+NW
+NZ
+Nag
+Name
+Name (up to 11 characters)
+Name the channel.
+Name!
+Name, ID or hardware
+Name, radio, power, position, PIN
+Name, radio, role, channels
+Names starting with # are hashtag channels, which anyone can read. Join those from Channels.
+Names starting with # are hashtag channels: use the #Hashtag tab.
+Nano G1
+Nano G1 Explorer
+Nano G2 Ultra
+Needs a Meshtastic node
+Needs a Meshtastic node (connect it on the Meshtastic tab). It sends the beacons the Den listens for.
+Needs a Meshtastic node: a MeshCore fox can't be made yet (on MeshCore, hunt a repeater instead). Any small Meshtastic node on a battery makes a great fox. Use a spare node, not the one you carry.
+Needs a Meshtastic node: connect it on the Meshtastic tab, then come back to this invite.
+Needs a Meshtastic node: hunt moves travel on its WGHUNT channel. One node is hidden: the **fox**, with a 4-digit code written on it. **Hunters** walk with their own nodes and phones. The host's phone referees over the radio.
+Needs a Meshtastic node: today's fox is picked from the nodes it hears.
+Needs a Meshtastic or MeshCore node
+Needs a \(networks.map(\.name).joined(separator: 
+Nepal
+Netherlands
+Netherlands (Limburg)
+Network
+Network: …, …
+Networks
+Networks and meta
+New
+New 6-digit Bluetooth PIN
+New Geo Gift dropped near the bison paddock 🎁
+New Zealand (Gisborne)
+New Zealand (Narrow)
+New Zealand 865
+New channel
+New hunt
+New in your Nodedex: …
+New message
+New nodes and node settings, both networks
+New nodes become contacts automatically.
+New nodes wait for you to add them.
+New private channel
+Newer than Wildcat has been tested with (…). It should work; if something doesn't, tell us.
+Newer than the latest stable (…)
+Next
+Next time, just tap Reconnect: a paired phone needs no PIN. Boards with a screen show the PIN there; a pairing button does what rnodeconf -p does.
+Next time, tap **Reconnect**: a paired phone needs no PIN. Boards with a screen show the PIN on it; a pairing button does what rnodeconf -p does.
+Next: …
+Nice! What's the code?
+No
+No GPS on the node? On Meshtastic, turn on **Fixed position (use this phone's location)** while standing where it will live. On MeshCore, tap **Set position to where I am**.
+No MeshCore node
+No MeshCore radio connected
+No Meshtastic radio connected
+No RF
+No RNode connected
+No RNode yet
+No UART service: that's not an RNode.
+No WGHUNT channel on this node. Import the hunt link or QR from your host in Node settings. Until then, moves go out on the primary channel.
+No WGHUNT channel on your node: moves go out on the primary channel.
+No \(filter == .direct ? 
+No announces yet
+No answer
+No answer from the hunt. Check the code and that you're in range of the host, then try again.
+No answer from their end. They may be out of range or switched off.
+No answer yet for …. The hider may still be hiding it: try Join again in a minute.
+No answer. Is this an RNode with Bluetooth enabled (rnodeconf -b)? Reticulum (rnsd) may be holding it.
+No answer. It may be out of range, asleep, or the path is busy.
+No bearing yet
+No channels yet.
+No chats saved from it yet.
+No computer: **Node settings → Make this node my Den** → **Make it my Den**, for a Meshtastic node that stays plugged in at home or up high. It relays for everyone, holds its position (where your phone is now), sends a heartbeat and, on ESP32 boards with PSRAM, stores messages for nodes that were away.
+No confirmation after 3 tries
+No confirmation after … tries
+No contacts yet
+No conversations yet.
+No conversations yet. Tap someone under People heard, or New to write to an address.
+No data collected. Everything stays on your iPhone.
+No finds
+No gift link on the clipboard
+No gifts yet
+No hunt channel known: that's fine, the Den works without one.
+No hunt channel yet? **Make a new hunt channel** on the fox screen, then share its QR code with hunters.
+No hunt is running.
+No hunt with that code is running.
+No hunters yet: they scan your QR code (top right).
+No internet connection. Try again when you have one.
+No key · sent in the clear
+No known route yet: it's tried directly. Send an advert or message it first if this fails.
+No mail app
+No matches
+No messages yet
+No messages yet.
+No node
+No node connected
+No node connected: you can still hunt with the GPS guide (marked "guide"), and claim with the code on each piece's label.
+No node, so you hunt with the GPS guide. Scan the hider's QR code once every piece is hidden, then start your clock when they say go.
+No nodes have shared a position yet. They appear here when their position packets arrive.
+No nodes here
+No nodes share a position yet. Nodes appear once their adverts include where they are.
+No nodes yet
+No password? **Check status as a guest**.
+No path: they haven't announced where this phone can hear them. Ask them to announce, then try again.
+No propagation nodes yet: a message only gets through while the other end is reachable.
+No radio connected · games still work in practice
+No radio connected · …
+No radio needed
+No radio to send on
+No radio yet? **Play → Practice** starts pretend Meshtastic and MeshCore radios on your phone, with made-up nodes, chats, a fox and a Den, and opens Fox Hunt. Nothing is transmitted. The practice fox's code is 4821. **End practice** on either network tab ends both; a real radio stays connected.
+No radio-heard node with a position within …. Try a bigger range.
+No radios yet
+No region
+No region set
+No region set: this node won't transmit until you pick one.
+No region yet: it won't transmit
+No repeater heard it
+No repeaters heard yet
+No report yet
+No response
+No route to that node
+No route yet
+No stamps yet: people who only accept stamped messages can't be written to from this iPhone.
+No status yet.
+No traffic yet
+No walks yet
+No … release in the list
+Nobody
+Nobody acknowledged it
+Nobody blocked
+Nobody found the fox.
+Nobody has joined yet.
+Nobody has joined yet. Hunters scan your QR code.
+Nobody heard last time.
+Nobody heard yet
+Nobody hears me (MeshCore)
+Nobody hears me (Meshtastic)
+Nobody hunted.
+Nobody to message
+Nobody yet. Hunters scan the QR code, or send WG JOIN … on ….
+Nobody yet. People show up here when their announce reaches your RNode: ask them to announce, or wait for their next one.
+Node
+Node address
+Node details
+Node name
+Node not found. Scan again.
+Node ready
+Node settings
+Nodedex
+Nodedex (…)
+Nodedex Master
+Nodedex, achievements, Territory, coverage walks
+Nodes
+Nodes 1h
+Nodes appear here as their packets arrive.
+Nodes show up here when your radio hears their advert. Send yours so they add you too.
+Nodes the Den has heard over the air, most recent first. Power the fox up near the Den once so it shows here.
+Nodes whose adverts your node heard, sorted by **Signal**, **Recent** or **Name**.
+Nodes without GPS need a fixed position to beacon at all. Stand where the node will be, then save.
+Noise
+Noise floor
+Noise is the background hiss the repeater hears. Lower (more negative) is better; around −110 dBm is quiet.
+Nomadstar Meteor Pro
+None
+None now
+None of these yet
+Nordic Semiconductor nRF52840
+Nordic's app, App Store
+Nordic's nRF Device Firmware Update app with your board's -ota.zip file from the release (the official Meshtastic app can also update it).
+Nordic's nRF Device Firmware Update app with your board's companion_radio_ble .zip file from the release. Needs companion firmware 1.15 or newer; MeshCore's FAQ explains how to start it.
+Normal node you carry and message from. Relays when useful.
+Normal: the node that transmits it doesn't show it. Check from another radio on that channel.
+Not a MeshCore companion node.
+Not a Meshtastic node.
+Not a Reticulum packet: …. Noise, a damaged frame, or another LoRa system on the same settings.
+Not allowed
+Not authorized
+Not connected
+Not connected yet. Check the address and that this phone is online; Reticulum keeps trying.
+Not connected · last …
+Not connected? The tab still shows your last node, its channels and who it heard.
+Not delivered
+Not found
+Not heard on air yet. A message can only reach them once their announce has reached this phone.
+Not heard yet…
+Not in the zone yet.
+Not known yet
+Not logged in · 
+Not now
+Not on node
+Not on the air yet. 
+Not opened yet
+Not paired
+Not provisioned
+Not relaying. If Wildcat turned it off, a note says why: a chosen channel was removed, renamed or became public.
+Not reported
+Not running. Your conversations are kept.
+Not sent, with the reason. Tap **Retry**, or long-press and choose **Send again**.
+Not sent: your Meshtastic node didn't take it. Try again.
+Not set
+Not set since the RNode booted
+Not shared
+Not started
+Not used yet
+Nothing caught yet
+Nothing changes on the radio. It comes back the next time this phone connects to it.
+Nothing heard since ….
+Nothing heard yet
+Nothing heard yet.
+Nothing is relayed
+Nothing logged yet
+Nothing matches \u{201C}…\u{201D}.
+Nothing matches this filter yet.
+Nothing matches ….
+Nothing on this node matches “…”.
+Nothing to change: this node is already set up that way.
+Nothing to update. Connect a real … node to check its firmware.
+Notices
+Now
+Now you hide. … has to beat ….
+Now … hides round …. You have to beat ….
+Now: 
+Now: \(me.name.isEmpty ? 
+Now: …
+OAK.RPT.02
+OAK.RPT.02 −3.2dB
+OK
+OK (practice: nothing was sent)
+ON AIR
+OVER
+Off
+Official links
+Offline
+On
+On **Play** and in the **≡ Menu**: Nodedex, achievements, Territory, coverage walks and today's Daily Fox.
+On Meshtastic, every radio repeats what it hears, a few hops at most, so each radio you add stretches the mesh for everyone.
+On My iPhone > Wildcat Mesh
+On air
+On it!
+On its way. Over LoRa a message can take many seconds.
+On my way
+On my way, bringing the spare antenna
+On the Scent
+On the computer the RNode is plugged into, run rnodeconf -p <port>. The RNode opens pairing for 35 seconds and prints “Bluetooth pairing PIN is: 123456”.
+On: the modem listens with these settings and reports the noise floor, channel load and any packet it hears. Off: it sleeps. Reticulum turns it on itself when it connects.
+Once the hunt starts, the referee answers with warmer or colder and, after enough readings, a bearing. **Ping now** asks for a fresh reading.
+One fox, any number of hunters: join by code or QR, or host one from this phone.
+One hides up to three pieces, the other hunts them by signal. Then swap and beat their time.
+One hides, everyone else races to find the pieces first.
+One of you carries a node and is the fox, on the move. The others track that node by its signal until they tag you. Coming in an update.
+One of you is the fox, on the move. Track them by their node until you tag them.
+One round of … minutes: beat the clock.
+One round: beat the clock.
+One tab per network, laid out the same way: **This radio**, **Radio**, **Heard nearby**, **Channels** or **Chats**, and **Manage**.
+One tap
+One tap turns a spare node into the fox
+One tick
+One word after the #, no spaces.
+Online
+Online · radio …
+Only **direct** radio counts. Relayed or internet readings never do. Five wrong codes lock you out.
+Only hunt repeaters you're allowed to walk up to: many sit on private property. Hide your own (like Wildcat Solar) somewhere public and let friends hunt it.
+Only one host at a time: quit rnsd or Sideband on the computer, or the RNode may not answer.
+Only radios with its key can read it.
+Only speaks when needed; hides from node lists.
+Only the 4-digit code on the piece's label counts.
+Open
+Open **Node settings → Firmware** on either network tab, or ≡ **Menu → Firmware** for both nodes at once.
+Open Settings → Bluetooth and, under My Devices, find …. Tap the ⓘ beside it, then Forget This Device. 
+Open Wildcat and connect a node.
+Open a gift link from the clipboard
+Open chat
+Open flasher.meshcore.io, pick your board, Companion (Bluetooth) and the version, and follow its steps.
+Open flasher.meshtastic.org, pick your board and the version, and follow its steps.
+Open it from **Contacts**, the **Map** or **Heard nearby**, and tap **Admin**.
+Open source licences
+Open the **Reticulum** tab. It shows the settings it will transmit on. Type **Your name on Reticulum**, then tap **Start Reticulum**. The first start makes your address; it stays the same from then on.
+Open the RNode console
+Open the lobby
+Open your node's tab: **Meshtastic → Find my node**, or **MeshCore → Find MeshCore nodes**.
+Open ≡ **Menu → Bridge**, or **Bridge** under **Manage** on either network tab.
+Opened by \(gift.openedBy ?? 
+Opened by \(s.openedBy ?? 
+Opens
+Opens Wildcat's page in the Settings app
+Opens an email to the Wildcat team with this message filled in. You can also block them.
+Opens the RNode console
+Opens the official … release page in Safari
+Opens the … tab
+Opens within
+Operator password
+Opportunistic (single packet, no link)
+Optional, for Meshtastic: history, coverage maps, refereed hunts
+Other
+Other fox
+Other radios (…)
+Other radios, …
+Other ways to play
+Others join by adding the hashtag channel … (in Wildcat or the MeshCore app), or by scanning the code.
+Others scan this in Wildcat or the MeshCore app to join. Anyone with the code can read the channel.
+Others see this node on their maps
+Out
+Out of the Yard
+Over
+Over Bluetooth, from this phone
+Over Bluetooth: close Wildcat first (swipe it away). A node talks to one app at a time.
+Over RF
+Over the mesh to everyone on a channel
+Over the mesh to one person
+PASS delivered in …
+PASS echo received in …
+PASS restart: delivered after stop and start in one run
+PATH
+PIECE 2
+PIECE n
+PIECE …
+PIN
+PIN: the same as Meshtastic. Next time, tap **Reconnect the last one**.
+PING
+PING 12 S
+PING NOW
+PKT
+PL
+PLAYER
+PN
+POINT AT A QR CODE
+PONG
+POS
+POSITION
+POST
+PRAC
+PROWL
+PT
+Pack Node
+Packet
+Packets
+Packets · heard
+Packets, announcers, filters
+Pair, read and tune a Reticulum LoRa modem
+Pairing
+Pairing an RNode
+Pairing didn't finish. Put the RNode in pairing mode (rnodeconf -p, or its pairing button), then connect again within 35 seconds and type the 6-digit PIN it shows on the serial console.
+Pairing if needed, asking if it's an RNode…
+Panels
+Park Bridge
+Park Room Server
+Paste
+Paste the other person's Reticulum (LXMF) address: 32 letters and digits, as Sideband or MeshChat shows it.
+Path
+Path request
+Peer removed pairing information
+People
+People appear under **People heard** when their announce reaches your RNode. Tap one to write, or tap **New** and paste an address someone gave you.
+People heard
+People show up here when their announce reaches your RNode while Reticulum is running.
+Per network
+Perfect, see you by the windmill
+Philippines 433
+Philippines 868
+Philippines 915
+Phone
+Phone GPS is usually within 5–15 m. Use the 100 m option under trees or between buildings.
+Pick **Opens within** (about 30, 100 or 300 m) and a **Hint area**: the exact spot, or a 300 m, 1 km or 3 km circle.
+Pick **Who's playing?** (just me, 2 of us, 3 or more) and the games that fit show first: Hunt, Geo Gifts, Daily Fox. Below: Fox Hunt, Solo hunt, Repeater hunt, My Mesh, and **Practice** while no radio is connected.
+Pick a **Channel** the Den also has (a private one is kinder) and how often: **Every** 5, 10 or 15 min (5 is the fastest: the mesh's airtime is shared). Tap **Start walk**.
+Pick a fox
+Pick a repeater and find it by its signal alone. Every packet it transmits (its adverts, the traffic it relays, and answers to your pings) moves the scope.
+Pick at least one piece to hide.
+Pick the **Companion** (Bluetooth) firmware for your board. USB, repeater and room-server builds don't talk to phones.
+Pick the **Fox node**. The **Code written on the fox** starts as a random one: write it on the fox, or type your own. Choose **How a find counts** and a **Time limit**, then **Open the lobby**.
+Pick the fox
+Pick your **Region** (United States is 915 MHz), a long name and a short name (4 characters).
+Pick your board and the Companion (Bluetooth) firmware: USB, repeater and room-server builds don't talk to phones. Wildcat doesn't download or install firmware.
+Picked up where you were when the app closed.
+Picked up where your hunt was when the app closed.
+Picked up where your round was when the app closed.
+Picomputer S3
+Pieces
+Pieces to hide
+Ping
+Ping (wait)
+Ping asks the fox to answer (a traceroute): a fresh reading, but it costs airtime, so one per 30 s. A hint costs 150 points.
+Ping now
+Ping … s
+Pings
+Pings need a real node over Bluetooth.
+Place points
+Play
+Players
+Plug the RNode into a computer and run **rnodeconf -p <port>**. It opens pairing for **35 seconds** and prints “Bluetooth pairing PIN is: 123456”.
+Plug the node into a computer and double-tap its reset button: a drive appears. Copy your board's .uf2 file from the official release onto it. The node restarts by itself.
+Plug the node into a computer and double-tap its reset button: a drive appears. Copy your board's companion_radio_ble .uf2 file from the official release onto it. The node restarts by itself.
+Plugged in
+Port
+Portduino
+Portugal 433
+Portugal 868
+Position
+Position and heartbeat once an hour (the Meshtastic defaults)
+Position cleared.
+Position set.
+Power
+Powered
+Ppr
+Practice
+Practice Companion
+Practice Fox RPT
+Practice Handheld
+Practice Node
+Practice fox is out near the lake 🦊
+Practice is on: the pretend radios below aren't saved.
+Practice mesh on this phone
+Practice mesh on this phone. 
+Practice node on this phone
+Practice node · latest stable …
+Practice node: pretend firmware
+Practice on this phone
+Practice · Node
+Practice · on this phone
+Practice · pretend node
+Practice · … pretend radios · … heard
+Practice: a pretend radio. Nothing goes on the air.
+Practice: any password works and nothing is sent.
+Practice: nothing goes on air.
+Practice: the code on the pretend fox is ….
+Practise on your own: find a node near you by its signal.
+Preset
+Pretend Meshtastic and MeshCore radios and a fox on this phone. Every game works in practice.
+Pretend Meshtastic and MeshCore radios, a fox and a Den on this phone. No radio needed.
+Primary
+Primary (default name)
+Privacy policy
+Privacy policy, support, version
+Private
+Private Hw
+Private channel
+Private key · only radios with it can read it
+Problem
+Product
+Product            : …
+Proof
+Propagation
+Prowl
+Public
+Public Channel
+Public channels can't be bridged. A public channel belongs to everyone nearby; bridging it would push your traffic onto their mesh. That includes MeshCore's Public channel and any Meshtastic channel with the default key.
+Public is open to everyone on MeshCore nearby. A private channel has its own random key: only nodes you share it with can read it. You'll get a QR code to show friends; they scan it in Wildcat or the MeshCore app.
+Public key
+Public: everyone on MeshCore
+Put the Den and your phone on the same Wi-Fi, or the same Tailscale network.
+Put the fox somewhere public and safe, never on private property.
+Put this node on the map?
+Python exited (…)
+Python … ready
+QR code
+Queued
+Queued, Finding a path, Sending
+Quiet
+Quiet channel
+Quiet so far
+R-88
+RAK, XIAO, T-Echo
+RAK, XIAO, T114
+RAK11200
+RAK11310
+RAK2560
+RAK3172
+RAK3312
+RAK3401
+RAK4631
+RAK4631 779 - 928 MHz (10:12:51)
+RAK4631, XIAO nRF52840, T114, T-Echo: copy your board's .uf2 file from the release onto the node over USB-C (double-tap reset), use the web flasher on a computer, or Nordic's **nRF Device Firmware Update** app over Bluetooth.
+RAK6421
+RAW
+RAW PACKET · GRP_TXT · 42 B
+REPEATER
+REPEATER 0x02
+REQ
+RESP
+RETICULUM
+REVEALED
+RF ATTESTED
+RF WITNESSED
+RF-A
+RF-B
+RN
+RNS
+RNS 1.5.7 · LXMF 1.2.0 · Python 3.13.16 · openssl
+RNS … · LXMF … · Python … · …
+RNode
+RNode 
+RNode (Reticulum)
+RNode 1F2A
+RNode 4FDD
+RNode XXXX
+RNode \(connected ? name : 
+RNode console
+RNode is a modem for Reticulum
+RNode not found. Scan again.
+RNode over Bluetooth
+RNode radio
+RNode · Bluetooth · tap to connect
+RNodes advertise as “RNode XXXX”. Is Bluetooth on in its firmware (rnodeconf -b)?
+RO
+ROUTER
+RSSI
+RSSI \(MeshCoreFormat.minus(
+RSSI now
+RSSI … dBm
+RX
+RX(write)=… 
+Radio
+Radio \($0 ? 
+Radio \(s.parameters.radioOn == true ? 
+Radio coming up…
+Radio log
+Radio matches no MeshCore preset
+Radio off
+Radio on
+Radio settings
+Radio · …
+Radio!
+Radio: …
+Radiomaster 900 Bandit
+Radiomaster 900 Bandit Nano
+Radios
+Radios: …. …. ….
+Range
+Rarity
+Rarity is the longest distance you heard it from directly: 1 km uncommon, 5 km rare, 15 km legendary. Distance needs the node's position from the Den.
+Raw
+Raw data
+Raw packet
+Reach Reticulum over Wi-Fi or mobile data through a node you choose, with or without an RNode. Off unless you turn it on.
+Reach the Den from 1 km.
+Reach the Den from 10 km.
+Reach the Den from 3 km.
+Reach the Den from 8 directions.
+React
+Read
+Read all settings again
+Read and tune a Reticulum LoRa modem over Bluetooth
+Read request
+Reading firmware and board…
+Reading radio settings…
+Reading the node's settings…
+Readings
+Readings appear here as your node hears the fox.
+Readouts
+Reboot
+Reboot node
+Reboot restarts the node (reconnect in about 20 seconds). Disconnect only stops Wildcat listening; the node keeps running.
+Reboot the node?
+Received
+Recent
+Recently heard
+Reconnect \(link.lastNodeName ?? 
+Reconnect the last one
+Red mark
+Referee
+Refresh
+Refused by the recipient
+Region
+Region set? **Transmit enabled**? Same preset and frequency slot as your mesh (**Node settings → Radio**)?
+Region!
+Region, preset, frequency slot, hops and power. **What's this?** opens Channels and keys.
+Relay
+Relay a channel between Meshtastic and MeshCore
+Relay a channel between the two networks
+Relay's fine, battery 4.1 V
+Relay's up on the trail, battery 4.1 V
+Relayed
+Relayed by a bridge from …
+Relayed to …: …
+Relaying now.
+Relaying while both nodes are connected
+Relays after everyone else, to fill gaps.
+Relays for everyone (role Client if it was a quiet role)
+Relays messages for everyone
+Relays only, invisible in node lists.
+Release notes
+Remember on this phone (Keychain)
+RemiMark
+Removal
+Remove
+Remove channel
+Remove contact
+Remove from My Mesh
+Remove from node database
+Remove password
+Remove this channel from your node?
+Remove … from My Mesh?
+Remove … from this node?
+Rename channel
+Repeater
+Repeater admin
+Repeater hunt
+Repeater · forwards everyone's messages
+Repeater …
+Repeater: forwards other people's messages across the mesh. It doesn't send messages of its own.
+Repeater: only relays other people's messages, and hides from node lists.
+Repeaters
+Repeaters and room servers don't appear here: they have no phone Bluetooth. They show up in Contacts once your node hears their advert.
+Repeaters and room servers never show under **Found nearby**: they have no phone Bluetooth. They appear in **Contacts** once your node hears their advert.
+Repeats
+Replaces all your channels with
+Replies appear here. Commands are the same as over USB (see the MeshCore CLI reference).
+Reply
+Report
+Report and block
+Report …?
+Report…
+Reset route
+Restarts once to apply
+Result
+Reticulum
+Reticulum (beta)
+Reticulum (beta) is driving this RNode. The console only watches: settings and the radio switch wait until Reticulum stops.
+Reticulum attached: the console stops sending commands
+Reticulum detached
+Reticulum in Wildcat Mesh is the official Reticulum Network Stack and LXMF by Mark Qvist, included unchanged, running in a Python runtime inside the app. Wildcat Mesh is not affiliated with or endorsed by the Reticulum project.
+Reticulum in Wildcat, so far
+Reticulum is already set up as “…” in this session. A new name takes effect after you close Wildcat and open it again.
+Reticulum is an encrypted network that runs over LoRa and other links. This console reads and tunes the modem and shows the packets it hears. Messaging is on the Reticulum (beta) screen, which takes the RNode over while it runs.
+Reticulum is driving the RNode. Stop it to change the radio or use the console.
+Reticulum isn't in this build.
+Reticulum isn't running. Start it on the Reticulum screen to send.
+Reticulum nodes announce their destinations now and then (Sideband on start-up and when it connects a radio, or with Announce Now). Each one shows here once.
+Reticulum stopped before this went out.
+Reticulum · 
+Reticulum · beta
+Reticulum · not running
+Reticulum's Python stopped (…). Close Wildcat and open it again to use Reticulum.
+Reticulum, LXMF, Python and what they use
+Reticulum, beta, \(on ? 
+Retry
+Reveal it
+Review
+Right on it.
+Riverside RPT
+Roger that
+Role
+Roof Node
+RoofNode
+Room admin
+Room server
+Room server: a shared message board on the mesh. It keeps recent posts so people can catch up when they check in.
+Round over
+Round trip
+Round … is live. Go!
+Round … is next.
+Round … of …, hidden by \(invite.hider.isEmpty ? 
+Round … over
+Round … · only you see this
+Rounds
+Routastic
+Route
+Router
+Router (late)
+Router (late): a relay that waits for others to go first, then repeats only what they missed.
+Router: an always-on relay on a high spot. It repeats everything it hears to stretch the mesh. Not for carrying around.
+Row title
+Rp2040 Feather Rfm95
+Rp2040 Lora
+Rpi Pico
+Rpi Pico2
+Run games, bridges and coverage beacons on a **private** channel.
+Run rnodeconf --autoinstall to provision it.
+Run setup again
+Running
+Runs until everyone finds the fox or you end it.
+Russia
+S6.5
+SAGE Base Camp
+SAM (Sideband)
+SE
+SF
+SF / BW
+SF7
+SF…
+SF… on the RNode
+SI
+SIG
+SIGNAL
+SIGNAL · YOUR NODE
+SIM
+SK
+SNR
+SNR 
+SNR 12.2 · −97 dBm · path 7a›c4
+SNR 12.2 · −97 dBm · path 7a›c4›19
+SNR 12.2 · −97 dBm · path 7a›c4›19›e2›5b
+SNR 6.5
+SNR dB
+SNR …
+SNR … dB
+SOLO
+STAY
+STEADY
+SW
+SX1262
+SX1262 + SX1280
+SX1268
+SX1276
+SX1278
+SX1280
+Safety
+Said on …
+Sample heard list
+Sample packet detail
+Save
+Save 
+Save and set position to where I am
+Save name
+Save password
+Save position settings
+Save radio settings
+Save role
+Save transmit power
+Saved chats
+Saved chats · \(label ?? 
+Saved chats, read-only. Connect your MeshCore node to send.
+Saved on node
+Saved walks
+Saved. Type to replace.
+Saving the spot…
+Say hello
+Say hi on **Messages**, then pick a game on **Play**.
+Scan
+Scan QR
+Scan QR code
+Scan a host's QR
+Scan in Wildcat or the Meshtastic app to get these channels.
+Scan the hider's QR
+Scan the hider's QR code to join their hunt
+Scan the host's QR code with the iPhone Camera, or **Play → Fox Hunt → Scan a host's QR**. Wildcat adds the hunt channel to your node if needed and joins. (Or type the **Hunt code** and **Your name** and tap **Join**.)
+Scanning…
+Scunthorpe
+Search chats
+Search within
+Secondary
+Section label
+See you at 8
+See you at the trailhead
+See you at the windmill 🌷
+Seeed Solar Node
+Seeed Wio Tracker L1
+Seeed Wio Tracker L1 Eink
+Seeed Wio Tracker L2
+Seeed Wio WM1110
+Seeed XIAO ESP32S3 Wio-SX1262
+Seeed XIAO S3
+Seeed XIAO nRF52 kit
+Seen
+Send
+Send a first advert
+Send advert
+Send advert to nodes in range only
+Send advert to the whole mesh
+Send again
+Send as a link
+Send command
+Send the report to … from any mail app. Copy it to paste.
+Sender: @STAY hi
+Sender: message
+Sender: … (… …)
+Sending
+Sending messages through the Den needs the operator_token from the Den's wildcat.toml. It is kept in this phone's Keychain.
+Sending only to 
+Sending to 
+Sending too fast
+Sending ……
+Sending.
+Sends each "got it" for a direct message twice, so fewer messages look failed on a busy mesh. Costs a little airtime.
+Sends its position often, sleeps otherwise.
+Sends its position often; sleeps otherwise.
+Sends telemetry often; sleeps otherwise.
+SenseCAP T1000-E
+Sensecap Indicator
+Senselora Rp2040
+Senselora S3
+Sensor
+Sensor: reports readings (like temperature or battery) to anyone allowed to ask. It doesn't chat.
+Sensor: sends readings often and sleeps the rest of the time.
+Sensors
+Sent
+Sent 
+Sent from …
+Sent over the mesh. Also share the link in case they're out of range.
+Sent. On Meshtastic, a neighbour repeated it: it's out on the mesh.
+Serial
+Serial number      : …
+Services
+Set 
+Set PIN
+Set all five
+Set all five now
+Set bandwidth
+Set coding rate
+Set frequency
+Set position to where I am
+Set spreading factor
+Set the frequency, bandwidth, spreading factor and TX power first; the RNode won't turn its radio on without them.
+Set the frequency, bandwidth, spreading factor, coding rate and TX power in the RNode console. Reticulum uses what is set there, and both ends must match.
+Set the radio first: frequency, bandwidth, spreading factor, coding rate and TX power.
+Set the radio in the RNode console
+Set this node's region first (Node settings → Set up).
+Set transmit power
+Set up
+Set up a spare node as the hidden fox, or as an always-on base station. No computer needed.
+Set up node
+Set up this node
+Setting up a node
+Settings
+Settings didn't save
+Setup
+Setup!
+Share
+Share all channels as QR
+Share invite link
+Share link
+Share position in adverts
+Share the hunt channel
+Share the link or QR code. It opens only at the spot.
+Share where I am
+Share …
+Share: tap the channel for its QR code, **Copy link** or **Share link**. **Share all channels as QR** shares the whole set.
+Shared
+Shared components
+Shared in adverts, set to where you are
+Shared positions put this node on other people's maps. Clear removes the stored position and stops sharing it.
+Shared positions put your node on other people's maps.
+Short Fast
+Short Slow
+Short Turbo
+Short name (4 max)
+Short name (4)
+ShortFast
+ShortSlow
+ShortTurbo
+Show
+Show QR code
+Show raw packet
+Show the exact spot
+Shows all three radios
+Shows every hop between your node and this one, with the signal at each.
+Shows it big
+Shows the filtered words
+Sides
+Signal
+Signal bars show nodes your radio hears directly. Relayed nodes show how many hops away they are.
+Signal is how well your radio last heard each node. Through repeaters it's the last hop's signal, not theirs.
+Signal or code
+Signal … …
+Signal …\(valueText.map { 
+Signal's great by the lake today
+Signal. Listening. …
+Signature
+Signature invalid.
+Signed
+Signing in to the node…
+Sim
+Since 17:02 · 42 packets
+Singapore
+Size
+Skip for now
+Slot
+Slovakia
+Slurs and strong swearing in messages you receive show as •••• until you tap. Notifications never show them.
+Smart position (only when moving)
+So far
+Solar is up
+Solar is up on OAK.
+Solar is up. I'll check OAK tomorrow.
+Solar repeater
+Solo hunt
+Some people only accept messages that carry a stamp, a small proof of work. Wildcat on iPhone can't make stamps yet, so you can't write to them. They can still write to you.
+Someone asked the network for a way to reach a destination.
+Someone else hides round …
+Someone is opening an encrypted link to ….
+Someone on MeshCore found "…"
+Sort
+Sort: signal
+Sort: …
+Sound
+Sounds good! See you by the windmill
+Source code
+Spot
+Spreading factor
+Spreading factor must be 5 to 12.
+Spreading factor: …
+Stand somewhere meaningful, write a message, and send it. It only opens when they stand there too.
+Standing right by a piece counts, or the code on its label.
+Standing right by a piece counts. Good for kids.
+Star
+Start
+Start Reticulum
+Start a private channel?
+Start here
+Start my clock: they said go
+Start one from the coverage map.
+Start round ……
+Start the hunt
+Start the hunt (… joined)
+Start walk
+Start your clock first (the hider said go).
+Starting
+Starting Python…
+Starting Reticulum…
+Starting connects to that node. Nothing is announced until you tap Announce. No radio is used.
+Starting takes the RNode over from the console, turns its radio on and announces nothing by itself: you choose when to announce.
+Starting takes the RNode over from the console, turns its radio on and connects the internet link. Nothing is announced until you tap Announce. This phone never passes other people's traffic between the two.
+Starting…
+Starts pretend radios on both networks and opens Fox Hunt
+Starts pretend radios on the networks with no radio connected
+Station G1
+Station G2
+Station G3
+Status
+Status, nodes, map, traceroute
+Stay inside the play area, off private property, and somewhere you'll find again. The app remembers each spot for pick-up.
+Steady
+Steady traffic
+Step … of … · …
+Steps
+Still has the firmware's default name
+Still unset: …. Set them here: Reticulum uses what this RNode is set to.
+Stop
+Stop Reticulum?
+Stop sharing position
+Stop walk
+Stopped
+Stopped. Your address and conversations are kept.
+Store & forward on: keeps messages for nodes that were away (ESP32 boards with PSRAM)
+Streak
+Streak: … day\(streak == 1 ? 
+Strong
+Suggested
+Summary
+Support
+Surveyor
+Swap roles. Fastest total time wins.
+Swap · you hide round …
+Switch
+Switch radio?
+Switzerland
+Syncing contacts and channels…
+T Deck Pro
+T Echo Card
+T Echo Lite
+T Echo Plus
+T Eth Elite
+T Impulse Plus
+T Lora Pager
+T Watch S3
+T Watch Ultra
+T+
+T+0M
+T+12M
+T+14M
+T+\(Int(((t - st) / 60).rounded(.down)))M
+T+\(Int(Date().timeIntervalSince(started) / 60))M
+T-Beam
+T-Beam 1 Watt
+T-Beam Bpf
+T-Beam V0P7
+T-Deck
+T-Echo
+T-LoRa C6
+T-LoRa T3 S3
+T-LoRa V1
+T-LoRa V1 1P3
+T-LoRa V2
+T-LoRa V2 1 1P6
+T-LoRa V2 1 1P8
+T5 S3 Epaper Pro
+TAK
+TAK Tracker
+TAK: set up for people using ATAK.
+TELEM
+TEXT
+TIME UP
+TIME'S UP
+TN
+TRACE
+TRAILS
+TRL
+TW
+TX
+TX power
+TX power must be 0 to 37 dBm.
+TX(notify)=…
+TXT
+TXT_MSG
+Tab
+Taiwan
+Talks and listens but never relays. Good for a second node near another.
+Talks but never relays: for a second node right next to another.
+Tap **Announce**. That tells everyone in range your address and name. Nobody can reply to you until an announce of yours has reached them.
+Tap **Check for updates**.
+Tap **Hide**. For each piece: write the **Label code** on it, walk, set it down, and tap **Hidden here** standing right next to it. Wildcat keeps the spot for pick-up and sets that piece's claim line from what your node hears beside it: a claim needs about that minus 14 dB, a few steps away.
+Tap **Set up node**. It restarts to apply the region: reconnect after about 20 seconds.
+Tap **Start the hunt**. It ends when the time limit runs out, when everyone has found the fox, or when you tap **End hunt**. If the app closes mid-hunt, open it again: **Hunt in progress** on Play takes you back to the board.
+Tap a channel to **Open chat**, share it (QR code, **Copy link**, **Share link** or **Copy key**), **Rename channel** (private ones; the key stays the same) or **Delete channel**.
+Tap a node for battery, voltage, channel use, path, position and raw fields (**Copy all**).
+Tap a node for bearing and distance
+Tap a radio for **What it does**, its **Latest status** and its radio settings.
+Tap the map to drop the gift, or use where you're standing.
+Tap the map to drop the spot, or **Use where I'm standing**.
+Tap the map to move it.
+Tap to send
+Td Lorac
+Tdisplay S3 Pro
+Teaser they see before (e.g. "where we met")
+Telemetry
+Temperature
+Ten Kilometres
+Territory
+Testing from Sideband on the Mac
+Text messages between two people. No group chats, attachments or voice.
+Thailand
+Thanks for adding me! Out on the ridge 🥾
+That address doesn't look right. Use a name like node.example.org or numbers like 192.168.1.20.
+That game code doesn't work. Try again.
+That hunt is over.
+That isn't a MeshCore channel link or a 32-digit hex key.
+That isn't a Meshtastic channel link.
+That isn't a Reticulum address yet: it needs exactly 32 of 0–9 and a–f.
+That piece isn't in this round.
+That wasn't a firmware list Wildcat can read. Try again later, or update Wildcat.
+That's not an RNode (it didn't answer detect).
+That's not …'s code.
+That's not …'s code. Check the label.
+That's the firmware's default name. Pick one people will recognise.
+The Den
+The Den (optional)
+The Den address isn't a valid URL.
+The Den answered ….
+The Den didn't accept the message.
+The Den hasn't heard anyone this way yet.
+The Den hears you on a walk.
+The Den isn't reachable. Check Tailscale.
+The Den needs the operator password for that. Add it in Den settings.
+The EEPROM is locked.
+The EEPROM's own checksum is wrong. Reflash with rnodeconf.
+The MeshCore channel … is public, so the bridge is off.
+The MeshCore channel … isn't on this node. Choose the channels again.
+The Meshtastic channel … is public, so the bridge is off.
+The Meshtastic channel … isn't on this node. Choose the channels again.
+The Observatory on your Den, reached over Tailscale. Keep the Tailscale app connected on this phone.
+The PIN is what your phone asks for when it pairs with the node.
+The RNode drops the link once right after pairing. Wildcat reconnects by itself, then reads it.
+The RNode drops the link once right after pairing; Wildcat reconnects by itself and reads it.
+The RNode has none set since it booted: these are from the last start.
+The RNode hasn't been given its … yet, so it won't turn its radio on. 
+The RNode hasn't reported its firmware version yet. Wait a moment, or reconnect it.
+The RNode is low on memory.
+The RNode keeps its settings until it reboots. A paired phone reconnects without a PIN.
+The RNode keeps its settings until it reboots. Reconnect from here; a paired phone needs no PIN.
+The RNode passes on anything it receives cleanly on its frequency and settings and sync word, after removing the first byte as its own header.
+The RNode's radio turns off and the RNode console gets it back. Messages still on their way are marked not delivered. Start again any time.
+The RNode's send queue is full.
+The Reticulum stack takes a few seconds to start.
+The Wildcat website answered …. Try again later.
+The Wildcat website didn't answer. Try again later.
+The bridge
+The bytes weren't kept. Turn on Keep raw packets to see them for new messages.
+The camera is off for Wildcat, so it can't scan codes. You can paste the link or key instead.
+The camera is restricted on this phone (Screen Time or a device profile). You can paste the link or key instead.
+The camera isn't available right now. Close other apps using it, then try again.
+The channel, in MHz. 
+The check happens only when you tap it. It downloads a public version list from the Wildcat website and sends nothing about you or your node.
+The code, or a very strong signal.
+The device didn't offer the UART RX/TX characteristics.
+The first connection may ask for the node's PIN (shown on its screen, or 123456).
+The first connection needs a 6-digit PIN from the RNode. Tap How? for the steps.
+The first message to someone on MeshCore floods out through every repeater. Once it arrives, the route is learned and later messages take just that path.
+The fox beacons about once a minute. Ping for a fresh reading.
+The fox's own radio relayed your claim: you were right there.
+The frequency is the channel. Bandwidth (BW), spreading factor (SF) and coding rate (CR) trade speed for range. All four must match the other RNode exactly, or neither hears the other. dBm is how loud it transmits. Set them here: Reticulum (beta) uses what this RNode is set to, and remembers it for next time.
+The frequency is the channel. Bandwidth (BW), spreading factor (SF) and coding rate (CR) trade speed for range. Every radio you want to hear must match all four. dBm is how loud yours transmits.
+The games server isn't answering on port ….
+The games server isn't reachable.
+The games server said no.
+The gift
+The guide changes every few steps.
+The guide doesn't think you're close. You can still claim it if you've found it.
+The guide needs a GPS fix, and the spot from the hider's invite.
+The guide says it's within about 25 m. Look around for the box.
+The hider's referee takes you off every piece. The game ends on this phone.
+The host didn't understand that reading.
+The host said no: … …
+The hunt ended when time ran out.
+The hunt hasn't started yet.
+The hunt is live.
+The hunt is on: this QR joins it.
+The key stays the same, so everyone in it keeps reading it. Names starting with # are for hashtag channels.
+The latest nodes, with **All nodes** and the **Mesh map**.
+The latest stable … release is ….
+The licence text is missing from this build.
+The list and its counts start again from now.
+The modem itself: what it is, its radio, signal and what it hears
+The modem stopped answering the RNode.
+The node didn't answer. Try again, or reconnect it.
+The node didn't offer 
+The node didn't offer MeshCore's RX/TX characteristics.
+The node didn't report its version. 
+The node disconnected before ….
+The node must run MeshCore's **Companion** (Bluetooth) firmware.
+The node reports "…". 
+The node restarts to apply the changes.
+The node that transmits a bridged message won't show it on its own screen. Another radio on that channel receives it: check from a second radio, or look at **Relayed**.
+The other channels are removed from this node. Use this on a dedicated fox, not your everyday node.
+The other end proved it got the message.
+The password travels encrypted to the repeater. It only works when your node can reach it.
+The pieces are small Meshtastic nodes on batteries, each with a 4-digit code on its label. The hider's phone referees through the hider's node; hunters walk with their own nodes, or with just a phone.
+The pill at the top left shows both radios: a light for each network that blinks when a packet is heard. Tap it to jump to either tab. The ? next to the menu opens this guide at the right chapter.
+The port is a number from 1 to 65535. Reticulum nodes often use 4242.
+The presets can be fetched from https://api.meshcore.nz/api/v1/config
+The pretend Meshtastic and MeshCore nodes and the fox go away. Real radios stay connected.
+The pretend Meshtastic and MeshCore nodes go away. Real radios stay connected.
+The primary channel
+The radio couldn't start. Check the settings are ones this board supports.
+The radio is off, so the RNode hears nothing. Set its radio and turn it on to listen; Wildcat never transmits from here.
+The radio is off, so the RNode measures nothing. Turn it on (the Radio key) to see the noise floor and whatever it hears. Wildcat only listens; nothing is transmitted in this phase.
+The radio isn't set
+The recipient doesn't have this channel
+The recipient's key isn't known yet
+The referee calls it …, but your node hasn't heard of it yet. Pick it, or wait.
+The referee takes you off the board. You can join again with the code.
+The ring is … m: standing inside it counts as a find.
+The round is over.
+The round starts when every piece is hidden. Your node joins each piece; the GO comes over the radio.
+The rounds so far are forgotten on this phone.
+The same block rnodeconf --info prints over USB, from the EEPROM read over Bluetooth. The signature line is the one difference: rnodeconf validates it with its signing keys; Wildcat checks the checksum and that a signature is present.
+The signal changes as you walk.
+The spot
+The two networks can't hear each other. The Bridge in this app relays a channel between them.
+Their end refused the message.
+Their messages disappear from Wildcat, you get no notifications from them, and the bridge won't relay them. Unblock any time in Safety.
+Their messages disappear from Wildcat, you get no notifications from them, and the bridge won't relay them. Unblock any time in … → Safety.
+These are saved chats. Connect your MeshCore node to send.
+These are saved chats\(store.historyLabel.map { 
+They follow warmer and colder until they're right on one.
+They only accept messages with a stamp. Wildcat on iPhone can't make stamps yet.
+They see the circle (or the spot) and your teaser. The message stays locked until they stand on the spot.
+Thinknode M1
+Thinknode M2
+Thinknode M3
+Thinknode M4
+Thinknode M5
+Thinknode M6
+Thinknode M7
+Thinknode M8
+Thinknode M9
+This RNode runs firmware …. Reticulum needs … or newer: update it with rnodeconf on a computer.
+This board can do at most … dBm.
+This board is built for …–… MHz.
+This board is built for …–… MHz. 
+This channel isn't on your node any more. Its saved chat stays readable here.
+This disconnects \(link.session.me?.name ?? 
+This ends practice on both networks.
+This iPhone can't scan QR codes here. Paste the link or key instead.
+This mesh also uses …-byte route hashes. Wildcat can't set that yet: set it to match in the MeshCore app.
+This node
+This node already has … private channel\(privateCount == 1 ? 
+This node has no region yet, so it won't transmit. Pick your region, give it a name, and it's ready.
+This node now
+This node's channels and direct chats.
+This one's mine
+This one's mine: add to My Mesh
+This phone
+This phone is an end point: it never relays other people's traffic, and never passes internet traffic onto the radio.
+This phone isn't an admin for that node
+This radio
+This radio isn't in My Mesh any more.
+This release
+This repeater isn't in your contacts any more.
+This retunes the node: it stops hearing anyone still on its old settings.
+This uses your location to work out where you are. iOS asks next.
+This uses your location.
+Three pieces at most.
+Ticker
+Ticks
+Tight (about 30 m)
+Tiles
+Time left
+Time left …
+Time limit
+Time limit, minutes
+Time ran out
+Time ran out.
+Time's up
+Time: … (…)
+Timed out
+Times
+Times as this phone saw them: the hider's phone timed its round, yours timed your own from the GO, within a few seconds.
+To
+To send through the Den, add its **Operator password** in **Den settings**.
+To the area
+To the spot
+To …
+To: … Subject: …  
+ToRadio
+Today
+Tokens
+Too long for MeshCore: … of … bytes. Shorten the message or teaser.
+Too long for one packet
+Too many wrong codes. You're locked out of this hunt.
+Top right on every tab, for the whole app: **Bridge**, **Map (both networks)**, **Radio log**, **Firmware**, **Guide**, **Safety**, **About Wildcat Mesh**, **Den (base station)** and **Keep raw packets**.
+Touch and hold to copy
+Trace
+Trace again
+Trace now
+Trace route
+Trace the route
+Trace to …
+Traceroute
+Tracker
+Tracker T1000 E Pro
+Tracker: sends its position often and sleeps the rest of the time.
+Trail Node
+Trail Relay
+TrailRunner
+TrailRunner: Anyone hearing OAK?
+Trails
+Transmit enabled
+Transmit power
+Transmit power … dBm, so walking closer really changes the signal
+Transmit power: \(MeshCoreFormat.minus(
+Transmit power: \(lora.txPower == 0 ? 
+Transmit power: … dBm
+Transport
+Trend
+Trend · 2 min
+Troubleshooting
+Try again
+Try again later.
+Tue 14:02
+Turn around, or try another way.
+Turn back and try another direction.
+Turn back towards it.
+Turn on
+Turn slowly in place: your body blocks signal, so the strongest direction is usually the way to go.
+Turn this node into the fox?
+Turn this node into your Den?
+Turned on, but a node isn't connected (or is still loading). It goes live by itself.
+Twc Mesh V4
+Two ways out: an RNode over Bluetooth, and an optional internet link to a node you choose. The internet link works only while Wildcat is open.
+Two-Way Street
+Type
+Type a frequency this board can use first.
+Type the address and port of a Reticulum node: your own computer, or a public one you choose. Wildcat comes with none. Whoever runs that node can see this phone's internet address; your messages stay encrypted end to end. It works while Wildcat is open.
+Type the address of a Reticulum node.
+Type the code on …'s label, walk to a hiding spot, set it down, then tap **Hidden here** while you stand next to it.
+Type the node's address and port above, or turn the internet link off, to start.
+Type your name in Fox Hunt first.
+US
+US 915
+US 915 · Long Fast · slot 20
+USA
+USA - Southern California
+USA / Canada
+USB
+USB-C, no app needed
+UTC
+Ukraine 433
+Ukraine 868
+Unblock
+Unblock any time in Menu → Safety
+Under **Send**, pick a Meshtastic / MeshCore channel, one person (Meshtastic), or a link or QR code (no radio). Tap **Leave it**.
+Under each received message: hops ("direct", "2 hops") and signal. "Through the internet" (MQTT, Meshtastic) means it didn't arrive by radio.
+Understanding Reticulum
+Unencrypted data to the plain destination ….
+Unfavourite
+United States (915 MHz)
+Unknown
+Unknown product %02x
+Unknown version
+Unlocked
+Unnamed
+Unphone
+Unreadable
+Unsigned
+Unstar
+Unverified
+Unverified: no announce heard from this sender yet, so the signature couldn't be checked.
+Up
+Up to 8 channels. Slot 0 is the **primary**: where the node's automatic broadcasts go (position, node info), and what sets its frequency. A private key is a random 256-bit key.
+Up to 8. Wildcat warns you if there's no WGHUNT hunt channel.
+Up to date
+Up to date, newer than Wildcat has tested
+Up to the node's limit (40 on current firmware). Slot 0 is **Public**. A private key is a random 128-bit key.
+Update available: 2.7.15 → 2.7.26
+Update available: … → …
+Update … firmware
+Updated …
+Updates your … channel to the hider's key. Then joins every piece.
+Updates your … channel to the host's key. Then joins.
+Updating firmware
+Updating over Bluetooth? Close Wildcat first: a node talks to one app at a time.
+Uptime
+Use a computer: open the web flasher in Chrome or Edge, plug the node in by USB and pick your board.
+Use a frequency you're allowed to use where you are (in the US, 902–928 MHz is licence-free). All four radio settings must match the other RNode exactly.
+Use pings, traces and adverts sparingly (the app limits pings).
+Use the PIN on the node's screen, or 123456 on nodes without one. On MeshCore you can change it in **Node settings** (**Set PIN**).
+Use the right band for your country: the **Region** on Meshtastic, your local preset on MeshCore. It's the law.
+Use where I'm standing
+User-Agent
+VN
+Version …
+Very Long Slow
+Very close.
+Via … repeater\($0 == 1 ? 
+Vietnam (Deprecated)
+Vietnam (Narrow)
+WARMER
+WB
+WG
+WG 
+WG END FOX7 MAYA WINS 1/2 FOUND · TIME UP
+WG END FOX7 YOU WINS 1/1 FOUND
+WG END … 
+WG FOUND … … #… …
+WG GO … HUNT IS LIVE · FOX … · SIG <rssi> <snr> · FOUND <code>
+WG HUNT
+WG HUNT FOX7 LIVE … 1 HUNTERS … FOUND FOX ZEUZ
+WG HUNT NONE
+WG HUNT … … … … HUNTERS … FOUND FOX …
+WG NO <verb> [hunt] <reason…>
+WG NO FOUND FOX7 BADCODE …/5
+WG NO FOUND FOX7 LOCKED
+WG NO FOUND FOX7 NEED CODE
+WG NO FOUND NO HUNT
+WG NO FOUND … BADCODE …/…
+WG NO FOUND … LOCKED
+WG NO FOUND … NEED CODE
+WG NO FOUND … NOT STARTED
+WG NO FOUND … OVER
+WG NO JOIN NO HUNT
+WG NO JOIN … OVER
+WG NO SIG FORMAT · WG SIG -88 6.5
+WG OK FOUND FOX7 #1 +… CODE\(rf ? 
+WG OK FOUND … #… +… … …
+WG OK JOIN FOX7 … 1 HUNTING LIVE FOX ZEUZ · SIG <rssi> <snr> · FOUND <code>
+WG OK JOIN … … … HUNTING … FOX … · SIG <rssi> <snr> · FOUND <code>
+WG OK LEAVE FOX7
+WG OK LEAVE …
+WG SIG FOX7 -88
+WG SIG FOX7 -88 6
+WG W FOX7 … … BEST … BRG 0…
+WG W … … … BEST …
+WG …
+WGBRIDGE
+WGG
+WGG1
+WGHUNT
+WGHUNT · slot …
+WILDCAT MESH
+WINS
+WITH FRIENDS
+WPT
+Wait for their adverts, or send yours so they answer.
+Waiting
+Waiting for Bluetooth…
+Waiting for GPS…
+Waiting for a good GPS fix…
+Waiting for its first verdict.
+Waiting for the RNode's radio.
+Waiting for the RNode: is it in range and switched on? Reticulum retries every few seconds.
+Waiting for the answer (up to a minute)…
+Waiting for the hider…
+Waiting for the internet link.
+Waiting for the referee to name the fox. You can also pick it.
+Waiting for the referee…
+Waiting for the trace to come back…
+Waiting for ……
+Waiting for …… (can take up to 30 s over several hops)
+Waiting to hear the fox directly. It beacons about once a minute.
+Waiting to hear the fox directly…
+Waiting to hear … directly. It beacons about once a minute.
+Waiting to hear … itself… Tap Ping to ask it.
+Waiting · left …
+Waiting.
+Walk
+Walk 
+Walk a little way and watch the number: bigger is closer.
+Walk a loop of stops in your park, a clue at each one.
+Walk around a little: after a few readings spread over 15 m, the radar shows where it gets stronger.
+Walk or drive. Each beacon carries **no location**: the Den reports whether it heard it, and your phone pins the answer to where you were.
+Walk to a hiding spot, set … down, then tap **Hidden here** while you stand next to it.
+Walk. The signal rises as your own radio hears the fox louder: warmer or colder. **Ticks** taps faster as you get closer.
+Walked
+Walks
+Walks, drives and dead spots
+Warmer
+Warmer.
+Weak
+Weakest
+Web flasher, from a computer
+What Wildcat is and what you need
+What are these numbers?
+What changes
+What does a trace show?
+What happened (optional):
+What is a base?
+What is a client?
+What is a companion?
+What is a mute client?
+What is a repeater?
+What is a room server?
+What is a router?
+What is a sensor?
+What is a tracker?
+What is this node?
+What is this?
+What it does
+What other people see in their contacts and on maps; it travels in every advert.
+What should people see?
+What the Den heard this week
+What works?
+What's this?
+What?
+When someone leaves you a gift over the mesh, or sends you a gift link, it shows up here, locked until you stand on the spot.
+When something doesn't work
+Where it was
+Where to find public nodes (reticulum.network)
+Which mesh are you joining?
+Which node is the fox?
+Who may ask this node for readings: battery voltage, its position, and sensors like temperature. "Contacts I allow" means contacts you've given permission in the MeshCore app.
+Who's playing?
+Wildcat
+Wildcat Bag
+Wildcat Den
+Wildcat Mesh
+Wildcat Mesh is an independent app and is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.
+Wildcat Mesh is free software under the GNU GPL v3
+Wildcat Mesh is one app for two kinds of LoRa mesh radio: **Meshtastic** and **MeshCore**. Your phone talks to your own Meshtastic / MeshCore node over Bluetooth; the node does the radio work. Connect one of each at the same time and the **Bridge** joins the two networks.
+Wildcat Mesh report
+Wildcat Nag
+Wildcat Solar
+Wildcat \(info?[
+Wildcat already tried 3 times. Try **Reset route** on the contact, move higher, then **Retry**.
+Wildcat asks for your location once, when you apply.
+Wildcat autotest
+Wildcat couldn't get this phone's location.
+Wildcat couldn't get this phone's location. Allow location access, or go back and choose not to share.
+Wildcat hasn't seen a hunt channel yet. Connect your everyday node that has WGHUNT first, or make a new one here and share it with hunters afterwards.
+Wildcat practice
+Wildcat reads only the header; the contents are encrypted. **Access code** packets come from a Reticulum network with a name and passphrase set. The RNode can't hear Meshtastic or MeshCore: it listens on Reticulum's own sync word, on its own settings.
+Wildcat runs the official Reticulum stack (RNS and LXMF by Mark Qvist, unmodified) and talks to your RNode over Bluetooth. Messages are end-to-end encrypted by Reticulum.
+Wildcat ships no node list and connects only to the address you type. The link works only while Wildcat is open. The node's operator can see your phone's internet address and when you are connected, but not your messages: they stay encrypted end to end. Your phone never relays other people's traffic, and never passes internet traffic onto your radio.
+Wildcat works with what you allow. Without Bluetooth it can't reach a node, but practice mode still works. Fox Hunt, Daily Fox, Geo Gifts and coverage walks use your location while the app is open; without it, just those parts are unavailable. Your choices live in the Settings app if you ever want to change them.
+Wildcat-Nag
+WildcatMesh
+WildcatNag
+WildcatRNodeInterface[RNode over Bluetooth]
+Win by
+Windmill RPT
+Wio E5
+Wiphone
+Wismesh Tag
+Wismesh Tap
+Wismesh Tap V2
+With a Den paired, **Host on the Den** lets it referee a hunt with friends. Only hunt repeaters you're allowed to walk up to: many sit on private property.
+With no node, the code on the label is how you claim: this phone checks it.
+With the iPhone Camera or Wildcat. It adds … to their node and joins all … pieces of …. No node? They get the GPS guide.
+With the iPhone Camera or Wildcat. It adds … to their node and joins ….
+With the reason: **No path** (they haven't announced where your phone can hear them), **needs a stamp** (see below), or no answer.
+Within those 35 seconds, **RNode console → Find RNodes**, then tap the RNode. iOS asks for the PIN: type the six digits.
+Within those 35 seconds, tap the RNode above. iOS asks for the PIN; type the six digits.
+Within …. Look around!
+Word filter
+Write a 4-digit code on it and hide it.
+Write the message (up to 140 bytes) and an optional teaser they see before it opens.
+Wrong code (… tries used).
+Wrong password, or the repeater said no.
+XCTestConfigurationFilePath
+XIAO ESP32S3
+YOU
+YOU FOUND IT
+YOUR SPOTS · FOR PICK-UP
+YOUR TRAIL · \(play.walked < 1000 ? 
+Yes
+Yes! Bringing the spare antenna
+Yes. On the bridged channel, start a message with @name ("@MAYA hello") to send it privately to that person on the other network. Their direct reply comes back to the sender.
+You
+You can change this any time in
+You ended the hunt.
+You found them, so pick them up: they are yours to hide in round ….
+You found …!
+You found …! +…
+You hide the pieces. \(players >= 3 ? 
+You need a Meshtastic / MeshCore node with Bluetooth, or one of each. For MeshCore that means the **Companion** (Bluetooth) firmware. No account.
+You win the game!
+You're hosting a Fox Hunt (\(referee.board?.hunt.code ?? 
+You're hosting …
+You're inside the area. Search it!
+You're refereeing a Hunt game (\(gamePlay.game?.code ?? 
+You're right on it.
+You: 
+You: hi
+You: ok, I'll swing by
+Your Meshtastic and MeshCore nodes, the bridge, and the latest messages.
+Your Reticulum identity lives on this phone only. It is not in backups and does not move to a new phone.
+Your address
+Your base station referees
+Your channels
+Your collection
+Your collection and your ground: Nodedex, achievements, Territory and coverage walks.
+Your friend
+Your gift
+Your gift was opened
+Your ground
+Your hunt
+Your hunt · \(referee.board?.hunt.code ?? 
+Your hunter screen
+Your iPhone remembers this RNode from before it was flashed, but the RNode no longer has the keys. 
+Your message
+Your name
+Your name on Reticulum
+Your node
+Your node already has …. Joining is one tap.
+Your node didn't send it
+Your node disconnected. Beacons paused.
+Your node doesn't hear … above its claim line yet. Found the box anyway? The code works.
+Your node doesn't know this contact
+Your node forgets it until it's heard again
+Your node hasn't heard any node that shares its position yet. Give it a few minutes.
+Your node hasn't heard any other nodes yet. Switch the pieces on near it: any small Meshtastic node on a battery works.
+Your node hasn't heard anyone. Give it a minute.
+Your node hasn't heard … in the last two minutes. Hidden here still works, with the usual claim line.
+Your node heard it but hasn't saved it. Messaging it adds it too.
+Your node heard the fox strongly in the last 5 minutes.
+Your node hears each piece as you hide it, and referees the round for the hunters.
+Your node hears the Den on a walk.
+Your node hears the fox, and hunt moves travel on its WGHUNT channel. Or practice with a pretend fox.
+Your node hears the fox.
+Your node hears the fox. On MeshCore? Try the repeater hunt on Play.
+Your node hears the pieces as you hide them and referees the hunt. Hunting with no node? Scan the hider's QR code below.
+Your node hears the repeater's adverts and relayed traffic.
+Your node hears … directly, stronger than the claim line. Look around you for the box.
+Your node is disconnected: hunters get no answers until it's back.
+Your node keeps running; Wildcat just stops listening to it.
+Your node needs the WGHUNT channel: hunters talk to you on it.
+Your node needs the WGHUNT channel: hunters talk to you on it. Add it in Node settings (or make a fox first; it creates one).
+Your node referees every piece while the round runs. Keep the app open and your node near you.
+Your node refused it
+Your node's name travels in its adverts: it's what other people see in their contacts and on maps. Pick something they'll recognise, like a call sign or a first name and a place.
+Your node's send queue is full
+Your nodes haven't heard anyone yet.
+Your phone referees the hunt through it, on the WGHUNT channel.
+Your phone referees the hunt through your node: hunters scan one QR code to join. No Den, no Pi.
+Your phone referees; hunters scan one QR
+Your phone relays messages between one Meshtastic channel and one MeshCore channel. Keep Wildcat open and both nodes connected.
+Your radios
+Your radios on both networks
+Your radios on both networks, and what each one does.
+Your radios, and what each one does.
+Your spots are on the map, in case anything is left to pick up.
+Your walked tiles and the Den's frontier
+ZEUZ
+Zeus the Fox
+[LaunchTiming] … +\(Int(ms.rounded())) ms
+[MC]
+[MC] MAYA: Howdy
+[MC] MAYA: hi
+[MT]
+[MT] GO: What?
+[MT] STAY: hi
+[MT] STAY: …
+[RNodeAutoTest] …
+[ReticulumAutoTest] …
+[\(chars.map { 
+\($0.shortName ?? 
+\(FoxReadout.format(Double($0), unit: .rssi)) dBm
+\(FoxReadout.format(Double(rssi), unit: .rssi)) dBm
+\(Geo.format(Geo.distance(here, g.hintCenter))) away
+\(Int($0.rounded()))
+\(Int((value / max(zone, 0.01) * 100).rounded())) percent of the way to the claim zone
+\(Int(abs(value).rounded()))
+\(Int(m.rounded()))
+\(Int(metres.rounded()))
+\(Int(metres.rounded())) m
+\(Int(t.explored(within: 3000, of: d) * 100))% of the land within 3 km of the Den explored
+\(MeshCoreFormat.minus(
+\(Set($0.conversationChats.map(\.origin)).count)
+\(Set(nodes.map(\.network)).count)
+\(game?.code ?? 
+\(i.online ? 
+\(line.direction == .sent ? 
+\(names.randomElement() ?? 
+\(online ? 
+\(p.name ?? 
+\(players >= 3 ? 
+\(s.me?.name ?? 
+\(sent[i].openedBy ?? 
+\(snr.formatted(.number.precision(.fractionLength(0...2)))) dB
+\\
+\\"
+\\\\
+\u{201C}…\u{201D}
+\u{FFFD}
+] as? String ?? 
+^[+-]?\d+(\.\d+)?$
+^all
+_0
+a blocked sender on MeshCore: not relayed
+a few stops
+a gift from…
+a header with no data after it
+a node each
+a packet
+a17c0de5b3aa49f18e2d6c7b8a9f0e1d
+a1b2c3
+a1b2c3d4 · 910.525 MHz · SF7 · fw v1.17.1
+a1b2c3…
+a4 › c4
+abcdefghijklmnopqrstuvwxyz0123456789.-
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._~
+about
+active
+add
+add contact
+add=true
+added
+address
+advert
+after set
+ago
+alert
+allowedAlways
+alreadyAdvertising
+always-on relay
+amber
+announce
+announced
+antenna.radiowaves.left.and.right
+antenna.radiowaves.left.and.right.slash
+any time
+api/hunt/…
+api/state
+app init
+app start
+application/json
+area … away
+arrow.clockwise
+arrow.counterclockwise
+arrow.down
+arrow.down.circle.fill
+arrow.down.right
+arrow.left.arrow.right
+arrow.right
+arrow.triangle.branch
+arrow.up
+arrow.up.arrow.down
+arrow.up.circle
+arrow.up.right
+arrow.up.right.square
+arrow.uturn.right
+arrowshape.turn.up.left
+arrowtriangle.down.fill
+arrowtriangle.right.fill
+arrowtriangle.up.fill
+asking the host
+asshole
+at
+attributeNotFound
+attributeNotLong
+auth
+authenticatedSignedWrites
+authentication
+b20e7741
+bad
+bandwidth
+batt 
+battery
+battery | …% …
+battery …%
+beeping
+begin: no central, ignoring (…)
+best \(hunt.best.map { MeshCoreFormat.minus(
+best …
+best … dB
+best … dBm
+beta
+bg
+bitch
+bitches
+blocked by name
+bluetooth …
+board
+book
+both networks
+both nodes
+bridge
+bridge off
+bridge.enabled
+bridge.log
+bridge.mc
+bridge.mcName
+bridge.mt
+bridge.mtName
+bridged both ways · \(radioName ?? 
+broadcast
+bubble.left
+bubble.left.and.bubble.right
+bullshit
+c41977e25b0a93d1f00c
+c41977e25b0a93d1f00c7e
+cache request
+calendar
+camera
+cancelPeripheralConnection …
+cancelled
+carried a gift to MeshCore
+carried a gift to Meshtastic
+central not powered on (\(central.map { RNodeBLELog.name($0.state) } ?? 
+central state: … authorization=… 
+central.connect … (…); state … → connecting
+ch
+ch util
+ch …
+ch5
+ch:
+ch:…
+channel
+channel | rssi … dBm · noise … dBm · airtime …% / …% · load …% / …%
+channel …
+channel_name
+channels
+channels/compact
+characteristics: 
+chat
+chat-failed
+checkmark
+checkmark.circle
+checkmark.circle.fill
+checkmark.seal
+checkmark.seal.fill
+checksum OK
+chevron.down
+chevron.left.forwardslash.chevron.right
+chevron.right
+chevron.up
+chevron.up.chevron.down
+chink
+circle
+circle.hexagongrid
+circle.slash
+claim line … dBm
+class
+clock
+cloud.fog
+code
+coding rate
+codingrate
+colder
+com.thebench.wildcatgames
+com.thebench.wildcatgames.den
+com.thebench.wildcatgames.reticulum
+command
+command status
+companion
+companion-v1.17.1
+confirmed
+connect
+connect failed: …
+connect …: retrievePeripherals → … [\(known.map(RNodeBLELog.describe).joined(separator: 
+connect() via retrievePeripherals
+connect(…)
+connect: iOS doesn't know that identifier; state → failed
+connected
+connected to …
+connected, discovering services
+connectedFor=\(connectedAt.map { String(format: 
+connecting
+connecting …
+connectionFailed
+connectionLimitReached
+connectionTimeout
+copy
+copy, quiet on my side too.
+copy, seeing it through the bridge
+coverage
+coverage?hours=720
+cpu
+create
+crypto
+cunt
+custom
+dB
+dB SNR
+dBm
+dBm · SNR \(snr.map { String(format: 
+datagram to channel … (… bytes)
+day
+days
+dead
+dead-5
+debug.keepRawPackets
+decoded
+default
+delivered
+delivered …
+den
+den-meshd
+den-observatory
+den.url
+denied
+detail
+detect
+detected: …
+device hash
+device query
+dex-10
+dex-50
+diag: …
+didConnect … maxWrite withResponse=… 
+didDisconnectPeripheral … error=… 
+didDiscoverCharacteristics for … error=… 
+didDiscoverServices … error=… 
+didFailToConnect … error=… 
+didModifyServices … invalidated=[\(invalidatedServices.map(\.uuid.uuidString).joined(separator: 
+didUpdateName …
+didUpdateNotificationState … isNotifying=… 
+didUpdateValue … error=… 
+didUpdateValue …: first notification, … bytes (later ones aren't logged)
+didWriteValue … error=… 
+didWriteValue …: first write acknowledged, no error (later ones aren't logged)
+direct
+direct message
+direct route
+direction
+disconnect() by the user: peripheral=\(peripheral.map(RNodeBLELog.describe) ?? 
+disconnected
+disconnecting
+discoverCharacteristics([RX, TX]) for NUS
+display_name
+dm
+dm!x
+dm:
+doc.on.clipboard
+doc.on.doc
+doc.plaintext
+doc.text
+doc.text.magnifyingglass
+docs.meshcore.io: updating nRF and ESP32 nodes
+dot.radiowaves.forward
+dot.radiowaves.left.and.right
+dot.radiowaves.up.forward
+dropped a message from a blocked sender
+dropped a message with an invalid signature
+dup …
+e.g. MAYA Trail
+e.g. Trail Crew
+e4a09b6d5c3f2e1d0c9b8a7f6e5d4c3b
+earlier radio
+east
+echo: 
+either
+ellipsis
+ellipsis.circle
+en
+en_US_POSIX
+encrypted to someone
+encryption
+encryptionTimedOut
+end
+ended
+envelope
+err …
+error
+error | …
+error: …
+error=… pairingError=… linkDrop=… peripheral state=…
+event
+everyone on the channel
+exact spot
+example.org:4242
+exclamationmark.bubble
+exclamationmark.circle
+exclamationmark.triangle
+exclamationmark.triangle.fill
+expected firmware hash
+explore
+explore.json
+explore.maxDistance
+extendedProperties
+eye.slash
+fag
+faggot
+fail: "…" peripheral=\(peripheral.map(RNodeBLELog.describe) ?? 
+failed
+far
+figure.run
+figure.walk
+figure.walk.motion
+firmware
+firmware hash
+firmware hash OK
+firmware hash differs
+firmware new enough for Reticulum
+firmware too old for Reticulum (needs 1.52+)
+firmware version
+firmware.checked
+firmware.manifest
+first reading
+first screen
+first-contact
+fix 
+flag.2.crossed
+flag.checkered
+flags
+flame
+flame.fill
+flasher.meshcore.io
+flasher.meshtastic.org
+flood
+flood · 44 B · 63 ms
+forwards everyone's messages
+found
+found it
+found … UART devices, … RNodes: \(rnodes.map { 
+found … of …
+fox
+fox-1
+fox-streak-3
+fox-streak-7
+fox_code
+foxhunt
+frequency
+frequency, bandwidth and TX power
+from
+from 1 destination
+from 3 destinations
+from \(r.fromName ?? 
+from first reading
+from the spot
+from your phone's GPS, not the radio
+from … destination\(n == 1 ? 
+frontier-8
+fuck
+fucked
+fucker
+fucking
+fucks
+fw 1.8.2
+fw …
+gamecontroller
+gearshape
+generating
+get CR
+get SF
+get TX power
+get bandwidth
+get channel …
+get contacts
+get frequency
+get radio
+get radio state
+get tx
+gift
+gift too big for MeshCore (… bytes)
+gifts
+gifts.json
+globe
+group
+group.com.thebench.wildcatgames
+guest
+guide
+h:…
+hairline 7%
+hand.raised
+hand.raised.slash
+hardware
+hash
+health
+heard
+heard 
+heard MeshCore channel …: relaying to Meshtastic
+heard \(FoxReadout.ago(Date().timeIntervalSince(h)))
+heard announce <…> "\(peer.name ?? 
+heard by 3 repeaters
+heard by …
+heard by … repeater\(n == 1 ? 
+heard direct
+heard directly by your node
+heard lately
+heard the last hop
+heard | 
+heard … on Meshtastic channel …: relaying to MeshCore
+heartbeat
+heartbeat \(String(format: 
+hello
+hello again from Wildcat (autotest)
+hello from Wildcat (autotest)
+hello? is this the Wildcat beta
+here
+hexagon
+hexagon.fill
+hi
+hiding · connect your node
+hiding · your node
+hike
+hold to copy
+home base for your radios
+hop limit …/…
+hops
+host
+host connected: …
+host:port
+hosted-hunt.json
+hot
+hourglass
+house
+house.lodge
+how Reticulum reaches people
+how long ago
+http://
+http://my-den:5050 or 100.x.y.z:5050
+https
+https://
+https://apps.apple.com/app/nrf-device-firmware-update/id1624454660
+https://docs.meshcore.io/faq/
+https://flasher.meshcore.io
+https://flasher.meshtastic.org
+https://meshtastic.org/docs/getting-started/flashing-firmware/
+https://redthoroughbred.github.io/wildcat/
+https://redthoroughbred.github.io/wildcat/#source
+https://redthoroughbred.github.io/wildcat/firmware.json
+https://redthoroughbred.github.io/wildcat/privacy.html
+https://reticulum.network/manual/gettingstartedfast.html#bootstrapping-connectivity
+hunt-channel
+hunt-game.json
+hunt.code
+hunt.name
+hunt.ticks
+hunting · scans your QR
+hw
+iOS
+iOS holds a stale bond for \(remembered ?? 
+iPhone15,4
+id
+identity
+identity event without a 64-byte key
+identity: … · python \(model.pythonReadyMs.map { 
+identity_hash
+in
+in progress
+in the last day
+indicate
+indicateEncryptionRequired
+inf
+info | …
+info.circle
+insufficientAuthentication
+insufficientAuthorization
+insufficientEncryption
+insufficientEncryptionKeySize
+insufficientResources
+interfaces
+interfaces: 
+interference \(MeshCoreFormat.minus(
+internet
+interrupted
+invalidAttributeValueLength
+invalidHandle
+invalidOffset
+invalidParameters
+invalidPdu
+iphone.radiowaves.left.and.right
+isConnectable=?
+isConnectable=…
+joined
+json
+just now
+keepalive
+keeps posts to catch up on
+key
+key.radiowaves.forward
+key: value
+kike
+km
+laptopcomputer
+largecircle.fill.circle
+last RSSI \(MeshCoreFormat.minus(
+last connected …
+last heard
+last hop
+last known
+last used
+last …
+last ……
+launched with …
+leGattExceededBackgroundNotificationLimit
+leGattNearBackgroundNotificationLimit
+leave
+legendary
+license-…
+licenses
+lightbulb
+line
+line.3.horizontal
+line.3.horizontal.decrease.circle
+link
+link RTT
+link close
+link identify
+link init: authorization=… isDenied=… state=… lastNode=\(lastNodeID?.uuidString ?? 
+link lost
+link proof
+link request proof
+link=… pending=…
+links
+links, proofs, paths
+list
+list.bullet
+list.bullet.rectangle
+listen: setting … MHz · … kHz · SF … · CR … · … dBm, then radio on
+listening
+live
+lobby
+localName="…"
+location
+location.north.fill
+location.slash
+lock
+lock.square
+locked
+log
+login
+loglevel
+logout
+lxmf
+lxmf-identity
+macOS
+made 
+magnifyingglass
+mailto:…?subject=Wildcat%20Mesh
+mailto:…?subject=…
+mailto:…?subject=…&body=\(encode(body(f)))
+manners
+manufacturer=\(m.map { String(format: 
+map
+mappin.and.ellipse
+mappin.slash
+masked
+masked · 204 B
+max
+max write: … with response, … without
+mc:
+mc:…
+mcu
+mc…
+me
+megaphone
+memory … before → … running
+meshcore
+meshcore-
+meshcore-….json
+meshcore.autoReconnect
+meshcore.contactSort
+meshcore.heardSort
+meshcore.lastArchive
+meshcore.lastNode
+meshcore.lastRead
+meshcore.pw.
+meshcore.replaced
+meshcore://channel/add?
+meshcore://channel/add?name=
+meshcore://channel/add?… or 8b3387e9…
+meshlink.autoReconnect
+meshlink.lastNode
+meshtastic
+meshtastic-
+meshtastic-716c668c.json
+meshtastic.lastArchive
+meshtastic.lastNode
+meshtastic.org docs, every board
+message
+message \(m.incoming ? 
+message … …
+message_state
+messages
+messages.json
+messages.json.migrated-
+messages.networkHintDismissed
+method
+min
+mine
+mode
+mode \(s.hunt.mode ?? 
+more than 400 m
+more than … m
+mosquitto
+motherfucker
+mountain.2
+mqtt
+mt:
+mt:…
+mt…
+my-mesh.json
+mymesh
+mymesh.howItWorks
+nRF Device Firmware Update
+nRF52 Promicro Diy
+nRF52 Unknown
+nRF52 boards
+nRF52840
+nRF52840 Pca10059
+name
+name:
+names
+name|hash
+nan
+neighbors
+network
+never
+never from this phone
+never heard
+never repeats
+new (will be saved to the Keychain)
+new identity …… 
+new identity …… (saved to the Keychain: …)
+nigga
+nigger
+nil
+no FromNum; polling FromRadio every second
+no RNode found; still scanning
+no advert
+no answer to \(inflight.map { String(describing: $0) } ?? 
+no answer to detect
+no answer to …, moving on
+no answer to …, reading it back
+no answer yet
+no bearing yet
+no bytes
+no confirmation after 3 tries
+no fix
+no id (name only)
+no node
+no node needed
+no position
+no repeater heard it
+no route
+no route yet
+no signal
+no spot in your invite
+no spot yet
+no_path
+node
+node.example.org
+nodes
+noisy
+noisy channel
+none
+none (0x%02x)
+none (flood)
+none yet
+north
+north-east
+north-west
+not Reticulum
+not connected
+not delivered
+not found
+not found yet
+not heard on air yet
+not heard yet
+not heard yet: power it up near your node
+not our peripheral, ignoring
+not reconnecting (wantsReconnect=…, reconnects=…)
+not reported
+not reported (USB power, or no battery)
+not saved: Keychain refused it
+not sent
+not sent · …
+not set
+not shared
+not started
+not started: Python isn't in this build (tools/reticulum/fetch.sh, then build again)
+not started: …
+not the TX subscription we wanted (uuid match=…), ignoring
+notConnected
+notDetermined
+note
+note: 
+nothing yet
+notify
+notifyEncryptionRequired
+now
+num
+number
+of 8
+of …
+off
+off or not both connected: your MeshCore message stays on MeshCore
+off or not both connected: your Meshtastic message stays on Meshtastic
+off: 
+ok
+ok, back
+ok, back at the trailhead
+on
+on the Den
+online
+only
+op
+openCom XL
+opened
+operationCancelled
+operationNotSupported
+operator-token
+opportunistic
+or less
+other
+other params
+out and back
+outOfSpace
+outbound
+over 5 km
+over RF
+over the air since boot: … bytes received · … bytes sent
+overflow=[\(s.map(\.uuidString).joined(separator: 
+packet | … bytes, rssi … snr …
+packets, last RSSI/SNR
+pair
+paired or dropped during startup
+pairedAt=\(pairedAt.map { 
+pairing-class error: giving up with \(staleBond ? 
+pairingError=… inflight=\(inflight?.label ?? 
+pairingError=… linkDrop=… ours=… link=… wasReady=… 
+pairingError=… staleBond=…
+pairingError=… … bytes
+paperplane
+params
+path
+path 
+path request
+path requests
+path response
+path …
+pawprint
+peerRemovedPairingInformation
+pencil
+peripheral state=… (first write; the note: → lines list the rest)
+peripheralDisconnected
+persist
+person
+person.2
+person.2.wave.2
+phones OK
+plain
+platform
+play.fill
+play.players
+plugged in
+plus
+plus.circle
+point.3.connected.trianglepath.dotted
+point.3.filled.connected.trianglepath.dotted
+point.topleft.down.to.point.bottomright.curvepath
+port
+pos
+powered
+poweredOff
+poweredOn
+powersaving
+practice
+practice radio
+prepareQueueFull
+private
+private_key
+proof
+proofs
+pubkey
+public
+purple
+python
+python exited …
+python … ready in \(spike.pythonReadyMs.map(String.init) ?? 
+python_exited
+p…
+qrcode
+qrcode.viewfinder
+questionmark
+questionmark.circle
+questionmark.square.dashed
+queue …
+queued
+quiet
+quiet channel
+radio
+radio off
+radio on
+radio on, receive only: packets follow as `heard |` lines
+radius
+random
+range-10k
+range-1k
+range-3k
+read
+read EEPROM
+read failed: …
+read-only
+readNotPermitted
+reading counters
+ready
+ready: \(session.productText ?? 
+ready: … contacts, … channels
+ready: … nodes, … channels
+ready?
+reason
+reboot
+received
+reconnect … scheduled in 1.5 s
+reconnect … skipped: state=… peripheral=\(self.peripheral.map(RNodeBLELog.describe) ?? 
+reconnect …/… with the peripheral from didDisconnect
+reconnectLast: \(lastNodeID?.uuidString ?? 
+reconnecting the last RNode
+reconnecting the last RNode (\(link.lastNodeName ?? 
+rectangle.portrait.and.arrow.right
+redthoroughbreds@gmail.com
+reflash with rnodeconf
+region_scope
+rejected
+relay \(String(format: 
+relayed
+release build
+remapped
+remote command
+remove contact
+repeaters
+reports readings
+request
+requestNotSupported
+reset path
+reset: state … → … (inflight=\(inflight?.label ?? 
+resetting
+resource
+resource advertisement
+resource cancel (receiver)
+resource cancel (sender)
+resource hashmap update
+resource proof
+resource request
+response
+restored
+restoring SF …
+restricted
+resync
+retard
+retarded
+reticulum
+reticulum-…
+reticulum.address
+reticulum.composerNote
+reticulum.displayName
+reticulum.internet.host
+reticulum.internet.on
+reticulum.internet.port
+reticulum.internetHost
+reticulum.internetOn
+reticulum.internetPort
+reticulum.internetRunning
+reticulum.json
+reticulum.message
+reticulum.newAddress
+reticulum.phase
+reticulum.plannedRadio
+reticulum.radioSettings
+reticulum.send
+reticulum.start
+reticulum.startError
+reticulum.stop
+return
+review.lastAskedVersion
+rf
+rf-attested
+rf-witnessed
+rnode
+rnode-ble.log
+rnode.autoReconnect
+rnode.lastName
+rnode.lastNode
+rnodeconf
+rnodeconf --autoinstall
+rnodeconf --info
+rns
+role
+rosette
+route · …
+ruler
+running
+rx air 
+rxb
+s1
+s2
+s3
+s4
+s5
+s6
+s7
+s8
+safety
+safety.blocked
+safety.filterWords
+save
+save … failed: …
+saved
+saved to the Keychain
+scan
+scan hit: "…" … rssi=… isRNode=… peripheral.name=\(cached.map { 
+scan: state … → scanning; scanForPeripherals(withServices: […])
+scent mode
+scope
+secret
+segment
+send
+send direct
+send to channel …
+sending
+sending · try …
+sending…
+sends its position
+sends readings
+sends, receives, repeats
+sensor
+sent
+sent \(l.way == .toMeshCore ? 
+sent again to … (id \(secondID ?? 
+sent by flood
+sent it
+sent to … (id \(sentID ?? 
+serviceData=… entries
+services
+services: 
+services: …
+services=[\(s.map(\.uuidString).joined(separator: 
+services=[\(services.map { 
+set
+set CR …
+set PIN
+set SF …
+set TX power … dBm
+set bandwidth … Hz
+set channel …
+set frequency … Hz
+set name
+set other params
+set position
+set power …
+set radio
+set time
+set: masked by an access code
+setNotifyValue(true) for TX …; peripheral state=… — iOS pairs now if the RNode asks
+setting SF … (was …)
+setup
+shared
+shit
+signal
+signal + code
+signal/…?minutes=5
+signature invalid
+signature_validated
+signed
+since Tuesday
+since when
+single
+single · direct · 188 B · −101 dBm · SNR 6.5
+skipped …: Reticulum is driving the RNode
+slider.horizontal.3
+slot
+slot 20
+slot …
+slut
+snapshot.json
+snr
+solicited=[\(s.map(\.uuidString).joined(separator: 
+solo
+some noise
+some noise on the channel
+someone on MeshCore
+somewhere around here
+soon
+sos
+south
+south-east
+south-west
+spic
+spot
+spot in
+spreading factor
+spreadingfactor
+square.2.layers.3d
+square.and.arrow.up
+square.and.pencil
+square.stack.3d.up
+square.stack.3d.up.fill
+stale
+stamp
+stamp_cost
+stamps
+star
+star.circle.fill
+star.slash
+start
+start: internet \(plan.internet?.line ?? 
+start: tcp \(spike.internetOn ? 
+start; last node \(link.lastNodeName ?? 
+startBluetooth: creating CBCentralManager on main (authorization=…)
+startSession: … startup commands, … queued
+started
+started <…> RNS … LXMF … Python … crypto "…" · RNS … ms · LXMF … ms
+started: <…>
+starting again in the same run
+starts at GO
+starts with the hunt
+stat rssi
+stat rx
+stat tx
+state
+state … → ready
+state: …
+state=… …
+status request
+steady
+stop
+stop.fill
+stopScan (state=…, pending=…)
+stopped
+stopping, to start again
+stopping: …
+storage
+straight line
+strong
+subscribe failed because the link dropped; waiting for didDisconnect
+subscribe failed: …
+subscribed to TX: the link is encrypted/paired as far as iOS is concerned; starting the session
+subscribed; max write … without response
+success
+swatchpalette
+symbol … ms · preamble … sym (… ms) · CSMA slot … ms · DIFS … ms
+sync message
+t1
+t2
+t3
+t4
+tcp
+tcp://
+testtube.2
+text
+text.alignleft
+textformat
+the Den
+the Den's radio
+the RNode
+the fox code must be 4 digits
+the internet link
+the spots aren't remembered and hunters with no node get no guide. The game still works.
+thermometer.medium
+this RNode
+this RNode's own
+this needs a radio
+this radio
+through the internet
+through …
+tiles-200
+tiles-25
+time's up
+time,lat,lon,accuracy_m,kind,snr_db,rssi_dbm 
+timeout
+timings_ms
+to
+to the edge
+too much to relay: dropped the oldest waiting line
+tooManyLEPairedDevices
+trace (… hops)
+tranny
+transmit power
+transport
+trash
+triangle.fill
+trouble
+try practice instead
+try …
+two-way
+tx
+tx 
+tx %.1f %%
+txPower=…
+txb
+txpower
+txt
+type
+type 1
+type 2 (in transport)
+unauthorized
+undecodable frame \(data.prefix(1).map { String(format: 
+under 500 m
+unknown
+unknownDevice
+unlikelyError
+unread
+unreadable
+unreadable …: …; kept as \(aside?.lastPathComponent ?? 
+unset
+unsupported
+unsupportedGroupType
+unverified
+up 
+updated 
+uptime
+user
+uuidNotAllowed
+v1.17.1
+v1.17.1-d929643
+v1.8.2 (practice)
+v2/api/
+ver
+via
+via 
+via STAY
+via Wildcat Bag
+via transport
+via transport · 1 hop · 190 B
+via …
+via … rpt
+waiting for GPS
+waiting for referee
+waiting for the first reading
+walk
+walk for a bearing
+walk-10
+walked
+walks
+wand.and.stars
+warmer
+waveform
+waveform.path.ecg
+weak
+well
+west
+wetback
+whore
+wildcat-
+wildcat-*
+wildcat-hunt|<game id>|<piece>|<code>
+wildcat-hunt|…|…|…
+wildcat-log.1.txt
+wildcat-log.txt
+wildcat-meshd
+wildcat-observatory
+wildcat.debuglog
+wildcat.reticulum.submit
+wildcat.rnode.ble-log
+wildcat.savefile
+wildcat://channel
+wildcat://channel#…
+wildcat://gift/
+wildcat://hunt/
+wildcat://huntgame/
+wildcat://open
+wildcatnode1
+wildcatnode2
+will reconnect when it's back in range
+within about 25 m
+within about … m
+withoutResponse=…; state … → starting; discoverServices([NUS])
+wrench.and.screwdriver
+write
+write failed: …
+writeNotPermitted
+writeValue … bytes to RX … type=\(type == .withResponse ? 
+writeWithoutResponse
+writing leave to RX before cancelling
+xmark
+xmark.circle
+xmark.circle.fill
+xmark.octagon
+xmark.octagon.fill
+you
+you chose
+you hid … · they hunt
+you're in the area
+your node
+your practice node
+your radio, never repeats
+yours
+yyyy-MM-dd
+yyyy-MM-dd HH:mm:ss
+yyyy-MM-dd HH:mm:ss.SSS
+yyyyMMdd-HHmmss
+{ … }
+|?
+~…
+~… ms air
+© 2026 Seth Egger
+°C
+· filtered
+— \(from ?? 
+“…”
+“…”. That is this board's old name: it calls itself … now, but iOS still lists it as …
+••••
+… 
+…  … 
+… (0x\(String(format: 
+… (or … other)
+… (unchanged)
+… (…)
+… +…
+… / …
+… 0x
+… < … 
+… > … 
+… B
+… B · …
+… B · … frame\(h.airFrames == 1 ? 
+… FOUND … OF …
+… FOUND … OF … IN
+… KITE: Hi from the LongFast crowd 👋 anyone on MeshCore?
+… KITE: LongFast is busy today, 14 nodes heard
+… MHz - … MHz
+… MHz on the RNode
+… MT · … MC
+… WINS 
+… […]
+… \($0.online ? 
+… \(connected ? name : 
+… announce\(a.count == 1 ? 
+… announce\(c[.announce] == 1 ? 
+… bit
+… byte\(n == 1 ? 
+… bytes
+… bytes: a long message takes many packets and a long time over LoRa.
+… channel
+… code=…
+… crossed
+… d
+… d ago
+… dB SNR
+… dBm
+… dBm on the RNode
+… data
+… day\(d == 1 ? 
+… firmware
+… fixes · bearing from your walk
+… fixes · walk wider (15 m+)
+… found the fox, #… after … min.
+… found ….
+… h
+… h ago
+… heard
+… heard · … dead · … heard the Den
+… hint\(run.hints == 1 ? 
+… hop\($0 == 1 ? 
+… hop\(h == 1 ? 
+… hops
+… hops away
+… hops: past Reticulum's limit of …
+… hour\(h == 1 ? 
+… is blocked: not relayed
+… is hiding the pieces
+… is set up.
+… is the latest stable … release.
+… kHz on the RNode
+… kbps on air · radio \(s.parameters.radioOn == true ? 
+… km
+… layer
+… locked
+… locked gift\(gifts.locked.count == 1 ? 
+… m
+… mentioned …: direct message on MeshCore
+… mentioned …: direct message on Meshtastic
+… min
+… min ago
+… min … s · … walked · … pings
+… modem
+… mqtt
+… ms
+… new
+… node\(n.count == 1 ? 
+… of 4 for a bearing
+… of 8
+… of 8 channels
+… of up to …
+… of …
+… of … bytes (MeshCore packets are smaller: keep message + teaser under …)
+… of … found · … round\(st.roundsHunted == 1 ? 
+… of … hidden
+… of … joined
+… on both networks
+… on …
+… other
+… other Bluetooth UART device\(others == 1 ? 
+… other UART device\(others == 1 ? 
+… packet\(total == 1 ? 
+… packets seen
+… people
+… piece\(pieces.count == 1 ? 
+… pkts
+… placed
+… points · \(Int(f.timeIntervalSince(run.started) / 60)) min · … walked
+… points · … walked · … pings · … hints
+… radios connected · … heard
+… readings
+… readings · … from traffic it relayed
+… rounds, … min each. You swap who hides every round.
+… s
+… s ago
+… saved.
+… saved. The node restarts to apply it: reconnect in about 20 seconds.
+… sent. The value shown is what the RNode reports back.
+… signal
+… stops
+… telemetry
+… telemetry: ….
+… told the network it exists and how to reach it, \(p.hops == 0 ? 
+… unread
+… walked
+… walked · … pings
+… will transmit on
+… wins
+… wins the game.
+… wins!
+… | freq … MHz · bw … kHz · txp … dBm · SF … · CR … · radio …
+… · \(name.isEmpty ? 
+… · best \(hunt.best.map { MeshCoreFormat.minus(
+… · best …
+… · direct
+… · every node nearby needs the same region and preset
+… · heard …× · first …
+… · last hop
+… · off
+… · what most MeshCore nodes nearby use
+… · …
+… · … kHz · SF… · CR 4/… · … dBm
+… · … · …
+… · … · … min · … hunting · … found
+… · ……
+… …
+… … (…)
+… … in the last 30 seconds
+… … more bytes
+… … … 
+… …: …
+… ↔ \(meshcore.session.label(.channel(b)))
+…"
+…#…#…
+…%
+…% over the hour
+…(…)
+…, \(got ? 
+…, last connected
+…, reconnecting (…/…)
+…, …\(thread.direct ? 
+…,\(p.snr.map { String($0) } ?? 
+…,…,…,\(p.accuracy.map { String($0) } ?? 
+…-\(sender_id ?? 
+…-…
+…-…-…
+…-…-…-\(s.firmware ?? 
+…. Listening. …
+…. Signal … of 100
+….bad-…
+….csv
+….json
+…/200 bytes. Sent as a direct message by the Den's radio.
+…/…
+…/… B
+…/… FOUND
+…/… bytes
+…:
+…: 
+…: the node didn't confirm it. Check it's still connected and try again.
+…: the practice node didn't take it.
+…: …
+…: …, …
+…: …\(unit.map { 
+…:…
+…>…
+…\(via.map { 
+…d
+…d 
+…d …h
+…h
+…h …m
+…m
+…s
+…|…|…|…
+…–… m
+………
+← EEPROM … bytes
+← channel … \(name.isEmpty ? 
+← device …
+← error \(code.map(String.init) ?? 
+← frame \(data.first.map { String(format: 
+← message
+← ok
+← packet … bytes
+← self info …
+← …
+← … contacts
+→ MAYA
+→ …
+→ … (… bytes)
+⇄ 
+⇄ Live
+⇄ MC
+⇄ MT
+⇄ \(network == .meshcore ? 
+−1.0
+−10
+−101 dBm · SNR 6.5
+−105
+−108
+−112
+−125
+−150
+−150 points each: first how far, then which way.
+−20
+−3.2
+−3.25
+−3.25 dB
+−45 dBm
+−65
+−85
+−97
+−97 dBm
+≈ … ms
+≡ **Menu → Den (base station) → Enter Den address**, e.g. 100.x.y.z:5050.
+≡ Menu
+▮▮▮▯▯ ok · 6.8 dB
+● MeshCore · via Wildcat Bag
+● Meshtastic · via STAY
+● Practice
+● STAY · 5
+● heard 4 s ago
+❤️
+🎁 Geo Gift (… bytes)
+🕸️Wildcat Nag
