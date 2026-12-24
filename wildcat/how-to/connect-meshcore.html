@@ -1,55 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How do I connect a MeshCore radio? · Wildcat Mesh</title>
 <meta name="description" content="Connect a MeshCore companion node to Wildcat Mesh on iPhone: Find MeshCore nodes, the PIN, why repeaters never appear in the list, and what to check when it fails.">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
-<meta property="og:title" content="How do I connect a MeshCore radio?">
-<meta property="og:description" content="Connect a MeshCore companion node to Wildcat Mesh on iPhone: Find MeshCore nodes, the PIN, why repeaters never appear in the list, and what to check when it fails.">
-<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/how-to/connect-meshcore.html">
-<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="apple-itunes-app" content="app-id=6816781840">
-<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/how-to/connect-meshcore.html">
-<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=6"><link rel="stylesheet" href="../docs.css?v=6">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "How-To", "item": "https://redthoroughbred.github.io/wildcat/how-to/"}, {"@type": "ListItem", "position": 3, "name": "How do I connect a MeshCore radio?", "item": "https://redthoroughbred.github.io/wildcat/how-to/connect-meshcore.html"}]}, {"@type": "HowTo", "name": "How do I connect a MeshCore radio?", "description": "Open the MeshCore tab, tap Find MeshCore nodes , and tap your node under Found nearby . The node must run MeshCore's Companion (Bluetooth) firmware. If iOS asks for a PIN, it is usually 123456 on a node with no screen.", "step": [{"@type": "HowToStep", "position": 1, "text": "Switch the node on. Close any other MeshCore app, on your phone and on your computer. A node talks to one app at a time."}, {"@type": "HowToStep", "position": 2, "text": "In Wildcat, open the MeshCore tab."}, {"@type": "HowToStep", "position": 3, "text": "Tap Find MeshCore nodes . The first time, iOS asks to use Bluetooth: allow it."}, {"@type": "HowToStep", "position": 4, "text": "Under Found nearby , tap your node. Rows read Companion · Bluetooth · tap to connect , strongest signal first."}, {"@type": "HowToStep", "position": 5, "text": "If iOS asks for a PIN, type the one on the node's screen. On nodes without a screen it's usually 123456."}], "image": "https://redthoroughbred.github.io/wildcat/assets/guide/meshcore-connect.jpg"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "My repeater isn't in the list", "acceptedAnswer": {"@type": "Answer", "text": "It never will be. Repeaters and room servers don't appear here: they have no phone Bluetooth. They show up in Contacts once your own node hears their advert. To manage one, see manage a repeater ."}}, {"@type": "Question", "name": "It says Not a MeshCore companion node.", "acceptedAnswer": {"@type": "Answer", "text": "The board is running something else: Meshtastic, or MeshCore's repeater firmware. Wildcat needs the Companion (Bluetooth) build."}}, {"@type": "Question", "name": "It says Couldn't subscribe … If asked for a PIN, try 123456.", "acceptedAnswer": {"@type": "Answer", "text": "The pairing didn't complete. See pairing fails ."}}, {"@type": "Question", "name": "The Setup key says Name!, Radio! or Setup!", "acceptedAnswer": {"@type": "Answer", "text": "The node still has its default name, or radio settings that match no MeshCore preset. Set it up ."}}]}]}</script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/" aria-current="page">How-To</a><a href="../guide/">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
-<main id="main">
-<article class="task has-shot">
-<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../how-to/">How-To</a><span class="sep">/</span><span aria-current="page">How do I connect a MeshCore radio?</span></nav>
-<header class="task-head">
-<p class="pills"><span class="topic-pill">Connect</span><span class="net-pill mc"><i></i>MeshCore</span></p>
-<h1>How do I connect a MeshCore radio?</h1>
-<p class="answer">Open the <strong>MeshCore</strong> tab, tap <strong>Find MeshCore nodes</strong>, and tap your node under <strong>Found nearby</strong>. The node must run MeshCore&#x27;s Companion (Bluetooth) firmware. If iOS asks for a PIN, it is usually 123456 on a node with no screen.</p>
-<p class="needs"><b>You need</b>A node running MeshCore&#x27;s Companion (Bluetooth) firmware, switched on and near the phone.</p>
-</header>
-<div class="task-grid">
-<div class="task-body">
-<h2 id="steps">Steps</h2>
-<ol class="steps"><li>Switch the node on. Close any other MeshCore app, on your phone and on your computer.<span class="sub">A node talks to one app at a time.</span></li><li>In Wildcat, open the <strong>MeshCore</strong> tab.</li><li>Tap <strong>Find MeshCore nodes</strong>. The first time, iOS asks to use Bluetooth: allow it.</li><li>Under <strong>Found nearby</strong>, tap your node. Rows read <strong>Companion · Bluetooth · tap to connect</strong>, strongest signal first.</li><li>If iOS asks for a PIN, type the one on the node&#x27;s screen. On nodes without a screen it&#x27;s usually 123456.</li></ol>
-<div class="see">The node&#x27;s name with <strong>Connecting over Bluetooth…</strong>, then <strong>Syncing contacts and channels…</strong>. Then <strong>This radio</strong> shows the name, <strong>Connected · BLE</strong>, a one-line summary such as &quot;All good. Hearing 3 nodes&quot;, and the readouts <strong>Battery</strong>, <strong>Nodes</strong>, <strong>Best SNR</strong> and <strong>Last heard</strong>.</div>
-<h2 id="next-time">Next time</h2>
-<p>Wildcat reconnects by itself when you open the app and a couple of seconds after a dropped link. Otherwise tap <strong>Reconnect the last one</strong>.</p>
-<h2 id="if-it-doesn-t-work">If it doesn&#x27;t work</h2>
-<div class="faq"><details><summary>My repeater isn&#x27;t in the list</summary><p>It never will be. Repeaters and room servers don&#x27;t appear here: they have no phone Bluetooth. They show up in <strong>Contacts</strong> once your own node hears their advert. To manage one, see <a href="../how-to/manage-a-repeater.html">manage a repeater</a>.</p></details><details><summary>It says Not a MeshCore companion node.</summary><p>The board is running something else: Meshtastic, or MeshCore&#x27;s repeater firmware. Wildcat needs the Companion (Bluetooth) build.</p></details><details><summary>It says Couldn&#x27;t subscribe … If asked for a PIN, try 123456.</summary><p>The pairing didn&#x27;t complete. See <a href="../fix/pairing-fails.html">pairing fails</a>.</p></details><details><summary>The Setup key says Name!, Radio! or Setup!</summary><p>The node still has its default name, or radio settings that match no MeshCore preset. <a href="../how-to/set-up-meshcore-node.html">Set it up</a>.</p></details></div>
-<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/set-up-meshcore-node.html"><span class="kind">How-To</span>How do I set up a new MeshCore node?</a></li><li><a href="../how-to/send-first-message.html"><span class="kind">How-To</span>How do I send my first message?</a></li><li><a href="../how-to/add-a-meshcore-contact.html"><span class="kind">How-To</span>How do I get someone into my MeshCore contacts?</a></li><li><a href="../fix/radio-not-found.html"><span class="kind">Fix</span>Why can&#x27;t Wildcat Mesh find my radio?</a></li><li><a href="../fix/pairing-fails.html"><span class="kind">Fix</span>Why does pairing fail or keep asking for a PIN?</a></li></ul></section>
-</div>
-<figure class="shot"><img class="phone" src="../assets/guide/meshcore-connect.jpg" alt="The MeshCore tab with no radio connected and a Find MeshCore nodes button" width="540" height="1174"><figcaption>Before: no radio connected</figcaption></figure>
-</div>
-<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
-<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../how-to/set-up-new-node.html"><span>Before</span>How do I set up a brand-new Meshtastic node?</a><a class="pn next" href="../how-to/set-up-meshcore-node.html"><span>Next</span>How do I set up a new MeshCore node?</a></nav>
-<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
-</article>
-</main>
-<footer>
-<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
-<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
-<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
-<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
-<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<link rel="canonical" href="https://wildcatmesh.com/how-to/connect-meshcore">
+<meta http-equiv="refresh" content="0; url=https://wildcatmesh.com/how-to/connect-meshcore">
+<script>location.replace("https://wildcatmesh.com/how-to/connect-meshcore" + location.search + location.hash)</script>
+<style>body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:34em;margin:16vh auto;padding:0 22px;color:#1c1c1e;background:#f7f6f2}h1{font-size:24px;margin:0 0 10px}a{color:#0a58ca}small{display:block;margin-top:28px;color:#6b6b70;font-size:13px}@media(prefers-color-scheme:dark){body{color:#ececf0;background:#09090b}a{color:#8ab4ff}small{color:#9a9aa2}}</style>
+</head><body>
+<h1>This page has moved</h1>
+<p>The Wildcat Mesh site now lives at wildcatmesh.com. This page is at <a href="https://wildcatmesh.com/how-to/connect-meshcore">wildcatmesh.com/how-to/connect-meshcore</a>.</p>
+<small>Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project.</small>
+</body></html>

@@ -792,6 +792,7 @@ def titles_unique(pages: list[Page]):
 
 # ------------------------------------------------------------------ main
 def main():
+    raise SystemExit('MOVED 2026-12-24: the WattBench pages now live in the thewattbench-site repo (thewattbench.com) and the Wildcat Mesh pages in wildcatmesh-site (wildcatmesh.com). The .html files here only forward to the new addresses, and this script would overwrite them. Change the new repos instead.')
     check_only = "--check" in sys.argv
     howtos = load("howto", "howto")
     fixes = load("fix", "fix")

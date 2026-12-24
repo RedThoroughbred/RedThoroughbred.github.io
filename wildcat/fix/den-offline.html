@@ -1,56 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Why does the Den show as offline? · Wildcat Mesh</title>
 <meta name="description" content="The Den screen in Wildcat Mesh says Offline or can&#x27;t reach the Den? It applies only to a full Den base station. Check the address, the network and the password.">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
-<meta property="og:title" content="Why does the Den show as offline?">
-<meta property="og:description" content="The Den screen in Wildcat Mesh says Offline or can&#x27;t reach the Den? It applies only to a full Den base station. Check the address, the network and the password.">
-<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/fix/den-offline.html">
-<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="apple-itunes-app" content="app-id=6816781840">
-<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/fix/den-offline.html">
-<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=6"><link rel="stylesheet" href="../docs.css?v=6">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Troubleshooting", "item": "https://redthoroughbred.github.io/wildcat/fix/"}, {"@type": "ListItem", "position": 3, "name": "Why does the Den show as offline?", "item": "https://redthoroughbred.github.io/wildcat/fix/den-offline.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the Den show as offline?", "acceptedAnswer": {"@type": "Answer", "text": "The Den screen is only for a full Den: a computer with a node, running the Wildcat Den software, which isn't public yet. If you have one, check that your phone is on the same network or Tailscale, and that the address under Den settings is right."}}, {"@type": "Question", "name": "Can't reach the Den. Is Tailscale on, and is the Pi running?", "acceptedAnswer": {"@type": "Answer", "text": "No answer from the address. Work through the list above."}}, {"@type": "Question", "name": "The Den address isn't a valid URL.", "acceptedAnswer": {"@type": "Answer", "text": "Check for typing mistakes. An address and a port, with no spaces."}}, {"@type": "Question", "name": "The Den needs the operator password for that. Add it in Den settings.", "acceptedAnswer": {"@type": "Answer", "text": "Reading works without it. Sending a message through the Den needs the operator password."}}, {"@type": "Question", "name": "The Den isn't reachable. Check Tailscale.", "acceptedAnswer": {"@type": "Answer", "text": "Shown when you start a coverage walk with no Den reachable."}}, {"@type": "Question", "name": "The games server isn't reachable.", "acceptedAnswer": {"@type": "Answer", "text": "Hosting a hunt on the Den needs its games service as well."}}]}]}</script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/">Guide</a><a href="../fix/" aria-current="page">Fix it</a><a href="../glossary.html">Words</a></nav></header>
-<main id="main">
-<article class="task">
-<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../fix/">Troubleshooting</a><span class="sep">/</span><span aria-current="page">Why does the Den show as offline?</span></nav>
-<header class="task-head">
-<p class="pills"><span class="topic-pill">Fix</span><span class="net-pill mt"><i></i>Meshtastic</span></p>
-<h1>Why does the Den show as offline?</h1>
-<p class="answer">The Den screen is only for a full Den: a computer with a node, running the Wildcat Den software, which isn&#x27;t public yet. If you have one, check that your phone is on the same network or Tailscale, and that the address under <strong>Den settings</strong> is right.</p>
-
-</header>
-<div class="task-grid">
-<div class="task-body">
-<h2 id="if-you-don-t-run-a-full-den">If you don&#x27;t run a full Den</h2>
-<p>Nothing is wrong. The app says so itself: <strong>A Den is optional</strong>. Every game works with just phones and nodes. A node set up with <em>Make this node my Den</em> is a plain base station and never appears on this screen. See <a href="../how-to/base-station.html">base station</a>.</p>
-<h2 id="if-you-do">If you do</h2>
-<ol class="steps"><li>Check the computer and the Den software are running.</li><li>Put the phone on the same Wi-Fi, or connect Tailscale on the phone.</li><li>Open <strong>≡</strong> › <strong>Den (base station)</strong>, tap <strong>Settings</strong> and check the <strong>Den address</strong>. It looks like 100.x.y.z:5050.</li><li>If iOS asked to let the app find devices on your local network and you said no, allow it under Settings › Wildcat Mesh.</li><li>Pull down on the Den screen to refresh.</li></ol>
-<h2 id="what-the-app-s-messages-mean">What the app&#x27;s messages mean</h2>
-<div class="faq"><details><summary>Can&#x27;t reach the Den. Is Tailscale on, and is the Pi running?</summary><p>No answer from the address. Work through the list above.</p></details><details><summary>The Den address isn&#x27;t a valid URL.</summary><p>Check for typing mistakes. An address and a port, with no spaces.</p></details><details><summary>The Den needs the operator password for that. Add it in Den settings.</summary><p>Reading works without it. Sending a message through the Den needs the operator password.</p></details><details><summary>The Den isn&#x27;t reachable. Check Tailscale.</summary><p>Shown when you start a coverage walk with no Den reachable.</p></details><details><summary>The games server isn&#x27;t reachable.</summary><p>Hosting a hunt on the Den needs its games service as well.</p></details></div>
-<h2 id="good-to-know">Good to know</h2>
-<p>The app connects only to the address you type. Nothing goes anywhere else.</p>
-<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/base-station.html"><span class="kind">How-To</span>How do I make a node an always-on base station?</a></li><li><a href="../how-to/coverage-walk.html"><span class="kind">How-To</span>How do I map where my mesh reaches?</a></li></ul></section>
-</div>
-
-</div>
-<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
-<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../fix/no-notifications.html"><span>Before</span>Why don&#x27;t I get notifications for new messages?</a><span class="pn none"></span></nav>
-<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
-</article>
-</main>
-<footer>
-<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
-<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
-<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
-<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
-<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<link rel="canonical" href="https://wildcatmesh.com/fix/den-offline">
+<meta http-equiv="refresh" content="0; url=https://wildcatmesh.com/fix/den-offline">
+<script>location.replace("https://wildcatmesh.com/fix/den-offline" + location.search + location.hash)</script>
+<style>body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:34em;margin:16vh auto;padding:0 22px;color:#1c1c1e;background:#f7f6f2}h1{font-size:24px;margin:0 0 10px}a{color:#0a58ca}small{display:block;margin-top:28px;color:#6b6b70;font-size:13px}@media(prefers-color-scheme:dark){body{color:#ececf0;background:#09090b}a{color:#8ab4ff}small{color:#9a9aa2}}</style>
+</head><body>
+<h1>This page has moved</h1>
+<p>The Wildcat Mesh site now lives at wildcatmesh.com. This page is at <a href="https://wildcatmesh.com/fix/den-offline">wildcatmesh.com/fix/den-offline</a>.</p>
+<small>Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project.</small>
+</body></html>

@@ -1,77 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wildcat Mesh: Privacy Policy</title>
 <meta name="description" content="Wildcat Mesh collects no data. Everything stays on your iPhone and your own radios.">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Wildcat Mesh">
-<meta property="og:title" content="Wildcat Mesh: Privacy Policy">
-<meta property="og:description" content="Wildcat Mesh collects no data. Everything stays on your iPhone and your own radios.">
-<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/privacy.html">
-<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Wildcat Mesh app icon with the line: One iPhone app for Meshtastic®, MeshCore and Reticulum radios">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Wildcat Mesh: Privacy Policy"><meta name="twitter:description" content="Wildcat Mesh collects no data. Everything stays on your iPhone and your own radios."><meta name="twitter:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png">
-<meta name="apple-itunes-app" content="app-id=6816781840">
-<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/privacy.html">
-<link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="styles.css?v=6"></head><body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="./">Home</a><a href="how-to/">How-To</a><a href="guide/">Guide</a><a href="fix/">Fix it</a><a href="glossary.html">Words</a></nav></header>
-
-<main id="main" class="prose">
-<p class="label">Privacy</p>
-<h1>Privacy Policy</h1><p class="meta">Last updated: November 20, 2026</p>
-<p>Wildcat Mesh is an iPhone app for your own Meshtastic, MeshCore and RNode LoRa radios, made by Seth Egger.</p>
-<p class="callout"><strong>We do not collect any data.</strong> The app has no accounts, no analytics, no advertising and no tracking, and it has no servers of ours to send anything to.</p>
-
-<h2>What stays on your iPhone</h2>
-<ul>
-<li>Your chats, contacts, the radios in My Mesh, block list, gifts and settings are stored only in the app's storage on your iPhone. Deleting the app deletes them.</li>
-<li>Secrets you enter (repeater admin passwords, the Den access token, a remembered hunt channel) are kept in the iPhone Keychain.</li>
-<li>The Home Screen widget reads a small summary the app writes on the same iPhone.</li>
-<li>The camera is used only to scan QR codes for channels and fox hunts. Nothing it sees is saved or sent.</li>
-</ul>
-
-<h2>Your radios and the mesh</h2>
-<ul>
-<li>The app talks to your radios over Bluetooth. Bluetooth stays active in the background only to keep your radios connected.</li>
-<li>Messages you send are transmitted <strong>by your radio</strong> over the LoRa mesh. Anyone on a channel can read what is sent on it, and the Public channel is readable by everyone nearby. Private channels are encrypted by the radio firmware with the channel's key. Radios that relay traffic to the internet (MQTT) may carry mesh messages further.</li>
-<li>If you choose to set your radio's position from the phone, your radio broadcasts that position on the mesh.</li>
-</ul>
-
-<h2>Location</h2>
-<p>Location is used on your iPhone for Fox Hunt, Daily Fox, Territory, Geo Gifts, coverage walks and, if you choose, setting your radio's position. It is never sent to us. A Geo Gift you leave carries its hint area (a circle near the spot, or the exact spot if you choose) in readable form, and when you open someone's gift, Wildcat sends an "opened" receipt over the mesh so its sender knows you reached the spot. Maps are shown with Apple Maps.</p>
-
-<h2>The optional Den</h2>
-<p>If you set up a Den (a base station you run yourself, for example on a Raspberry Pi), the app connects only to the address you enter, on your own network or VPN. Nothing goes to us.</p>
-
-<h2>Firmware check</h2>
-<p>Starting with version 1.1, when you tap <strong>Check for updates</strong> (Node settings → Firmware, or Menu → Firmware), the app downloads a public list of the latest Meshtastic and MeshCore firmware versions from this website. Nothing about you or your radios is sent, and your radio's version is compared on your iPhone. The app never does this on its own. As with any website, our host (GitHub Pages) may log the requesting IP address; we don't receive it.</p>
-<h2>RNode and Reticulum (beta)</h2>
-<ul>
-<li>Starting with version 2.0, the app can connect to an RNode (a Reticulum LoRa modem) over Bluetooth and exchange messages on a Reticulum network. The messages are sent by your RNode over LoRa, or over the internet link if you turn it on, encrypted end to end between your iPhone and the other person's device. There is no server of ours in between.</li>
-<li>Your Reticulum identity (the keys behind your address) is created on your iPhone and kept in the iPhone Keychain. It is not included in backups and never leaves the phone.</li>
-<li>Reticulum conversations and the list of people your RNode has heard are stored only in the app's storage on your iPhone. Deleting the app deletes them.</li>
-<li>When you tap <strong>Announce</strong>, your RNode broadcasts your Reticulum address and the name you typed, so that others can write to you. Anyone in radio range can receive that.</li>
-<li>The internet link is off unless you turn it on. When it is on, the app connects only to the address you type: a Reticulum node run by you or by someone you choose, never by us. That node's operator can see your iPhone's internet address and when you are connected, and your announces travel on through it. Your messages stay encrypted end to end. We receive nothing.</li>
-</ul>
-
-<h2>Reports and sharing</h2>
-<ul>
-<li><strong>Report…</strong> opens an email draft addressed to the developer with the message you're reporting. Nothing is sent unless you send that email.</li>
-<li>Hunt invites and gift links leave the app only when you share them (for example with a QR code or the share sheet).</li>
-<li>Notifications are local to your iPhone. There is no push service.</li>
-</ul>
-
-<h2>Children</h2><p>The app does not knowingly collect information from anyone, including children.</p>
-<h2>Changes</h2><p>If this policy changes, the new version will be published at this address with a new date.</p>
-<h2>Contact</h2><p><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20privacy">redthoroughbreds@gmail.com</a>. If you email us, your address and message are used only to reply or to act on a report.</p>
-</main>
-
-<footer>
-<nav class="links" aria-label="Footer"><a href="./">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="how-to/">How-To</a><a href="guide/">User guide</a><a href="fix/">Troubleshooting</a><a href="glossary.html">Mesh words</a><a href="privacy.html">Privacy policy</a><a href="./#support">Support</a></nav>
-<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
-<p class="made also">Also by Seth: <a href="../wattbench/">WattBench</a>, a live power meter for the FNIRSI FNB58 USB meter, on your iPhone. DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.</p>
-<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a></p>
-<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
-<p>FNIRSI and FNB58 are trademarks of their respective owners. Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<link rel="canonical" href="https://wildcatmesh.com/privacy">
+<meta http-equiv="refresh" content="0; url=https://wildcatmesh.com/privacy">
+<script>location.replace("https://wildcatmesh.com/privacy" + location.search + location.hash)</script>
+<style>body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:34em;margin:16vh auto;padding:0 22px;color:#1c1c1e;background:#f7f6f2}h1{font-size:24px;margin:0 0 10px}a{color:#0a58ca}small{display:block;margin-top:28px;color:#6b6b70;font-size:13px}@media(prefers-color-scheme:dark){body{color:#ececf0;background:#09090b}a{color:#8ab4ff}small{color:#9a9aa2}}</style>
+</head><body>
+<h1>This page has moved</h1>
+<p>The Wildcat Mesh site now lives at wildcatmesh.com. This page is at <a href="https://wildcatmesh.com/privacy">wildcatmesh.com/privacy</a>.</p>
+<small>Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project.</small>
+</body></html>

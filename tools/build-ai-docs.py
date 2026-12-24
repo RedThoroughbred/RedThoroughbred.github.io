@@ -165,6 +165,8 @@ def full_txt(section, mds) -> str:
 
 
 def main() -> int:
+    if CFG_PATH.name == "ai-docs-wattbench.json":
+        raise SystemExit('MOVED 2026-12-24: the WattBench pages now live in the thewattbench-site repo (thewattbench.com) and the Wildcat Mesh pages in wildcatmesh-site (wildcatmesh.com). The .html files here only forward to the new addresses, and this script would overwrite them. Change the new repos instead.')
     check = "--check" in sys.argv
     files = {}
     missing = []

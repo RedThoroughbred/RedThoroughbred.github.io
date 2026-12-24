@@ -321,6 +321,7 @@ def page() -> str:
 
 
 if __name__ == "__main__":
+    raise SystemExit('MOVED 2026-12-24: the WattBench pages now live in the thewattbench-site repo (thewattbench.com) and the Wildcat Mesh pages in wildcatmesh-site (wildcatmesh.com). The .html files here only forward to the new addresses, and this script would overwrite them. Change the new repos instead.')
     out = page()
     (SITE / "ideas.html").write_text(out)
     print(f"wrote wattbench/ideas.html: {len(IDEAS)} ideas, {len(out):,} bytes")

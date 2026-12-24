@@ -1,80 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fox Hunt: hide a radio, find it by signal · Wildcat Mesh</title>
 <meta name="description" content="How Fox Hunt works in Wildcat Mesh: making a fox, hosting from your phone, joining by QR or code, reading the signal, claiming the find, scoring, solo hunts.">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
-<meta property="og:title" content="Fox Hunt: hide a radio, find it by signal">
-<meta property="og:description" content="How Fox Hunt works in Wildcat Mesh: making a fox, hosting from your phone, joining by QR or code, reading the signal, claiming the find, scoring, solo hunts.">
-<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/guide/fox-hunt.html">
-<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="apple-itunes-app" content="app-id=6816781840">
-<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/guide/fox-hunt.html">
-<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=6"><link rel="stylesheet" href="../docs.css?v=6">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://redthoroughbred.github.io/wildcat/guide/"}, {"@type": "ListItem", "position": 3, "name": "Fox Hunt: hide a radio, find it by signal", "item": "https://redthoroughbred.github.io/wildcat/guide/fox-hunt.html"}]}, {"@type": "TechArticle", "headline": "Fox Hunt: hide a radio, find it by signal", "description": "How Fox Hunt works in Wildcat Mesh: making a fox, hosting from your phone, joining by QR or code, reading the signal, claiming the find, scoring, solo hunts.", "isPartOf": {"@type": "CreativeWork", "name": "Wildcat Mesh user guide", "url": "https://redthoroughbred.github.io/wildcat/guide/"}}]}</script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/" aria-current="page">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
-<main id="main">
-<article class="chapter-page">
-<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../guide/">Guide</a><span class="sep">/</span><span aria-current="page">Fox Hunt: hide a radio, find it by signal</span></nav>
-<div class="chap-grid">
-<nav class="chap-nav" aria-label="Chapters"><details><summary>Chapter 9 of 15</summary><ol><li><a href="../guide/start-here.html"><span class="no">01</span>Start here</a></li><li><a href="../guide/finding-your-way.html"><span class="no">02</span>The five tabs</a></li><li><a href="../guide/connect-a-radio.html"><span class="no">03</span>Connect a radio</a></li><li><a href="../guide/meshtastic.html"><span class="no">04</span>Meshtastic</a></li><li><a href="../guide/meshcore.html"><span class="no">05</span>MeshCore</a></li><li><a href="../guide/reticulum.html"><span class="no">06</span>Reticulum (beta)</a></li><li><a href="../guide/messages.html"><span class="no">07</span>Messages</a></li><li><a href="../guide/bridge.html"><span class="no">08</span>Bridge and My Mesh</a></li><li class=on><a href="../guide/fox-hunt.html"><span class="no">09</span>Fox Hunt</a></li><li><a href="../guide/daily-fox-and-explore.html"><span class="no">10</span>Daily Fox and Explore</a></li><li><a href="../guide/geo-gifts.html"><span class="no">11</span>Geo Gifts</a></li><li><a href="../guide/safety.html"><span class="no">12</span>Safety</a></li><li><a href="../guide/base-station.html"><span class="no">13</span>Base station</a></li><li><a href="../guide/practice-and-manners.html"><span class="no">14</span>Practice and manners</a></li><li><a href="../guide/when-things-go-wrong.html"><span class="no">15</span>Troubleshooting</a></li></ol></details></nav>
-<div class="chap-body">
-<p class="label"><span class="no">09</span>Fox Hunt</p>
-<h1>Fox Hunt: hide a radio, find it by signal</h1>
-<p class="lede">One person hides a spare Meshtastic node, the fox. Everyone else follows its signal with their own node and phone. The first to reach it and type the code on the box wins.</p>
-<ul class="toc"><li><a href="#what-you-need">What you need</a></li><li><a href="#the-three-roles">The three roles</a></li><li><a href="#make-the-fox">Make the fox</a></li><li><a href="#host">Host</a></li><li><a href="#join">Join</a></li><li><a href="#read-the-screen">Read the screen</a></li><li><a href="#ping">Ping</a></li><li><a href="#claim">Claim</a></li><li><a href="#scoring">Scoring</a></li><li><a href="#how-it-ends">How it ends</a></li><li><a href="#solo-hunt">Solo hunt</a></li><li><a href="#play-fair-play-safe">Play fair, play safe</a></li></ul>
-<h2 id="what-you-need">What you need</h2>
-<ul><li>Every hunter: an iPhone with Wildcat Mesh and a Meshtastic node.</li><li>The host: the same, plus a second node to hide.</li><li>No internet, no base station.</li></ul>
-<p>To see how it feels first, <a href="../how-to/try-without-a-radio.html">try a practice hunt</a> with no radio at all.</p>
-<h2 id="the-three-roles">The three roles</h2>
-<div class="tablewrap"><table class="t"><thead><tr><th>Role</th><th>Who</th><th>What it does</th></tr></thead><tbody><tr><td>Fox</td><td>A spare node in a box</td><td>Sits still and answers pings</td></tr><tr><td>Referee</td><td>The host&#x27;s phone, through the host&#x27;s node</td><td>Answers joins, keeps score, checks the code</td></tr><tr><td>Hunter</td><td>Everyone else</td><td>Walks towards the stronger signal</td></tr></tbody></table></div>
-<h2 id="make-the-fox">Make the fox</h2>
-<p>Connect the spare node, open <strong>Node settings</strong> and use <strong>Make this node the fox</strong>. It strips the node down to the hunt channel, drops its power to 10 dBm and hides its location. Write a 4-digit code on the box. Full steps: <a href="../how-to/make-a-fox.html">make a fox</a>.</p>
-<div class="warn">The app&#x27;s hunt screens say the fox beacons about once a minute. A fox made this way sends a heartbeat only once an hour. Hunters hear it by tapping <strong>Ping now</strong>.</div>
-<h2 id="host">Host</h2>
-<p>Open <strong>Play</strong> › <strong>Fox Hunt</strong> › <strong>Host from this phone</strong>. Pick the fox, enter its code, and choose:</p>
-<ul><li><strong>How a find counts</strong>: <strong>Code</strong>, <strong>Signal</strong> or <strong>Either</strong>.</li><li>A time limit: <strong>None</strong>, <strong>10</strong>, <strong>20</strong>, <strong>30</strong> or <strong>45</strong> minutes.</li></ul>
-<p>Tap <strong>Open the lobby</strong> and show hunters the QR code. When they are all listed, tap <strong>Start the hunt</strong>. Full steps: <a href="../how-to/host-a-fox-hunt.html">host a Fox Hunt</a>.</p>
-<p>The lobby has no cancel button; start and then end the hunt to drop it. To play as well, tap <strong>Hunt too, on this phone</strong>.</p>
-<h2 id="join">Join</h2>
-<p>Scan the host&#x27;s QR code and tap <strong>Join the hunt</strong>. That adds the hunt channel to your node and joins in one go. Or type the <strong>Hunt code</strong> and tap <strong>Join</strong>. Full steps: <a href="../how-to/join-a-fox-hunt.html">join a Fox Hunt</a>.</p>
-<p>You land on the hunt screen as soon as the host&#x27;s phone answers, even before the host starts.</p>
-<h2 id="read-the-screen">Read the screen</h2>
-<ul><li><strong>Signal</strong>: the big number. Bigger is closer. SNR in dB when the node reports it, otherwise RSSI in dBm.</li><li><strong>Warmer</strong>, <strong>Colder</strong>, <strong>Steady</strong>: now against 30 seconds ago.</li><li><strong>Trend</strong>: the last two minutes as a line.</li><li><strong>Hops</strong>: <strong>direct</strong> or <strong>relayed</strong>. Only direct readings tell you about distance.</li><li>The line of advice underneath, such as <em>Turn back and try another direction.</em></li><li>The radar shows a bearing only when the referee can work one out, which needs your node to share its position. Often it stays on <strong>waiting for referee</strong>.</li></ul>
-<p>Tips that work: walk 30 metres before judging a change. Turn slowly on the spot; your body blocks signal, so the strongest direction is usually the way to go. Get out from between buildings.</p>
-<h2 id="ping">Ping</h2>
-<p><strong>Ping now</strong> asks the fox to answer, which gives a fresh reading. One ping per 30 seconds: pings cost airtime everyone shares.</p>
-<h2 id="claim">Claim</h2>
-<p>Tap <strong>Found it</strong>, type the code on the box, tap <strong>Claim the find</strong>. Five wrong codes lock you out of that hunt.</p>
-<h2 id="scoring">Scoring</h2>
-<div class="tablewrap"><table class="t"><thead><tr><th>Place</th><th>Points</th></tr></thead><tbody><tr><td>1st</td><td>100</td></tr><tr><td>2nd</td><td>70</td></tr><tr><td>3rd</td><td>50</td></tr><tr><td>After that</td><td>30</td></tr></tbody></table></div>
-<p>A bonus is added when the radio backs up the claim: +50 when the fox itself relayed your claim (<strong>RF WITNESSED</strong>), +25 when your node heard the fox strongly just before (<strong>RF ATTESTED</strong>).</p>
-<p>The winner is whoever found it first, whatever the points.</p>
-<h2 id="how-it-ends">How it ends</h2>
-<p>The host taps <strong>End hunt</strong>, the time runs out, or every hunter still playing has found the fox. Hunters see <strong>HUNT OVER</strong> or <strong>TIME&#x27;S UP</strong>. The ending is one radio message; a hunter who misses it can tap <strong>Leave</strong>.</p>
-<h2 id="solo-hunt">Solo hunt</h2>
-<p>No host, no code. Open <strong>Play</strong> › <strong>Solo hunt</strong>, tap any node and the hunt starts. Your own walk gives the bearing after four readings spread over 15 metres. Tap <strong>Found it</strong> when you get there; the app takes your word. See <a href="../how-to/solo-hunt.html">solo hunt</a>.</p>
-<p>On MeshCore the solo game is <a href="../how-to/hunt-a-repeater.html">Repeater hunt</a>.</p>
-<h2 id="play-fair-play-safe">Play fair, play safe</h2>
-<ul><li>Hide the fox on public ground or your own, where people may walk.</li><li>Watch where you are going, not the screen.</li><li>Use the hunt channel, not the public one, so the game doesn&#x27;t fill everyone&#x27;s airtime.</li></ul>
-<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/join-a-fox-hunt.html"><span class="kind">How-To</span>How do I join a Fox Hunt?</a></li><li><a href="../how-to/host-a-fox-hunt.html"><span class="kind">How-To</span>How do I host a Fox Hunt from my iPhone?</a></li><li><a href="../how-to/make-a-fox.html"><span class="kind">How-To</span>How do I turn a spare node into the fox?</a></li><li><a href="../how-to/solo-hunt.html"><span class="kind">How-To</span>How do I hunt a node on my own?</a></li><li><a href="../fix/cant-hear-the-fox.html"><span class="kind">Fix</span>Why can&#x27;t I hear the fox?</a></li><li><a href="../fix/game-invite-not-arriving.html"><span class="kind">Fix</span>Why isn&#x27;t my Fox Hunt invite or join getting through?</a></li></ul></section>
-<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
-<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../guide/bridge.html"><span>Before</span>The bridge and My Mesh</a><a class="pn next" href="../guide/daily-fox-and-explore.html"><span>Next</span>The Daily Fox and Explore</a></nav>
-</div>
-</div>
-</article>
-<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
-</main>
-<footer>
-<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
-<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
-<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
-<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
-<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<link rel="canonical" href="https://wildcatmesh.com/guide/fox-hunt">
+<meta http-equiv="refresh" content="0; url=https://wildcatmesh.com/guide/fox-hunt">
+<script>location.replace("https://wildcatmesh.com/guide/fox-hunt" + location.search + location.hash)</script>
+<style>body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:34em;margin:16vh auto;padding:0 22px;color:#1c1c1e;background:#f7f6f2}h1{font-size:24px;margin:0 0 10px}a{color:#0a58ca}small{display:block;margin-top:28px;color:#6b6b70;font-size:13px}@media(prefers-color-scheme:dark){body{color:#ececf0;background:#09090b}a{color:#8ab4ff}small{color:#9a9aa2}}</style>
+</head><body>
+<h1>This page has moved</h1>
+<p>The Wildcat Mesh site now lives at wildcatmesh.com. This page is at <a href="https://wildcatmesh.com/guide/fox-hunt">wildcatmesh.com/guide/fox-hunt</a>.</p>
+<small>Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project.</small>
+</body></html>

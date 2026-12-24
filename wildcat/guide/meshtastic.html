@@ -1,71 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Meshtastic tab · Wildcat Mesh</title>
 <meta name="description" content="Everything on the Meshtastic tab of Wildcat Mesh: node status, region and radio settings, nodes heard, channels and keys, traceroute and node settings.">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Wildcat Mesh">
-<meta property="og:title" content="The Meshtastic tab">
-<meta property="og:description" content="Everything on the Meshtastic tab of Wildcat Mesh: node status, region and radio settings, nodes heard, channels and keys, traceroute and node settings.">
-<meta property="og:url" content="https://redthoroughbred.github.io/wildcat/guide/meshtastic.html">
-<meta property="og:image" content="https://redthoroughbred.github.io/wildcat/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="apple-itunes-app" content="app-id=6816781840">
-<link rel="canonical" href="https://redthoroughbred.github.io/wildcat/guide/meshtastic.html">
-<link rel="icon" href="../assets/icon.png"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><link rel="stylesheet" href="../styles.css?v=6"><link rel="stylesheet" href="../docs.css?v=6">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wildcat Mesh", "item": "https://redthoroughbred.github.io/wildcat/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://redthoroughbred.github.io/wildcat/guide/"}, {"@type": "ListItem", "position": 3, "name": "The Meshtastic tab", "item": "https://redthoroughbred.github.io/wildcat/guide/meshtastic.html"}]}, {"@type": "TechArticle", "headline": "The Meshtastic tab", "description": "Everything on the Meshtastic tab of Wildcat Mesh: node status, region and radio settings, nodes heard, channels and keys, traceroute and node settings.", "isPartOf": {"@type": "CreativeWork", "name": "Wildcat Mesh user guide", "url": "https://redthoroughbred.github.io/wildcat/guide/"}}]}</script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="top"><a class="brand" href="../"><img src="../assets/icon.png" alt="" width="32" height="32"><span>Wildcat Mesh</span></a><nav aria-label="Site"><a href="../">Home</a><a href="../how-to/">How-To</a><a href="../guide/" aria-current="page">Guide</a><a href="../fix/">Fix it</a><a href="../glossary.html">Words</a></nav></header>
-<main id="main">
-<article class="chapter-page">
-<nav class="crumbs" aria-label="You are here"><a href="../">Wildcat Mesh</a><span class="sep">/</span><a href="../guide/">Guide</a><span class="sep">/</span><span aria-current="page">The Meshtastic tab</span></nav>
-<div class="chap-grid">
-<nav class="chap-nav" aria-label="Chapters"><details><summary>Chapter 4 of 15</summary><ol><li><a href="../guide/start-here.html"><span class="no">01</span>Start here</a></li><li><a href="../guide/finding-your-way.html"><span class="no">02</span>The five tabs</a></li><li><a href="../guide/connect-a-radio.html"><span class="no">03</span>Connect a radio</a></li><li class=on><a href="../guide/meshtastic.html"><span class="no">04</span>Meshtastic</a></li><li><a href="../guide/meshcore.html"><span class="no">05</span>MeshCore</a></li><li><a href="../guide/reticulum.html"><span class="no">06</span>Reticulum (beta)</a></li><li><a href="../guide/messages.html"><span class="no">07</span>Messages</a></li><li><a href="../guide/bridge.html"><span class="no">08</span>Bridge and My Mesh</a></li><li><a href="../guide/fox-hunt.html"><span class="no">09</span>Fox Hunt</a></li><li><a href="../guide/daily-fox-and-explore.html"><span class="no">10</span>Daily Fox and Explore</a></li><li><a href="../guide/geo-gifts.html"><span class="no">11</span>Geo Gifts</a></li><li><a href="../guide/safety.html"><span class="no">12</span>Safety</a></li><li><a href="../guide/base-station.html"><span class="no">13</span>Base station</a></li><li><a href="../guide/practice-and-manners.html"><span class="no">14</span>Practice and manners</a></li><li><a href="../guide/when-things-go-wrong.html"><span class="no">15</span>Troubleshooting</a></li></ol></details></nav>
-<div class="chap-body">
-<p class="label"><span class="no">04</span>Meshtastic</p>
-<h1>The Meshtastic tab</h1>
-<p class="lede">The <strong>Meshtastic</strong> tab is your node&#x27;s dashboard: how it is doing, what it hears, its channels, and every setting you would otherwise need a computer for.</p>
-<ul class="toc"><li><a href="#this-radio">This radio</a></li><li><a href="#radio">Radio</a></li><li><a href="#heard-nearby">Heard nearby</a></li><li><a href="#chats">Chats</a></li><li><a href="#channels-and-keys">Channels and keys</a></li><li><a href="#manage">Manage</a></li><li><a href="#node-settings">Node settings</a></li><li><a href="#firmware">Firmware</a></li></ul>
-<h2 id="this-radio">This radio</h2>
-<p>The card on top has the node&#x27;s name and role, its ID and firmware, and one sentence in plain words: for example that it is hearing six nodes, two of them direct, or that the channel is busy. Below are readouts for <strong>Battery</strong>, <strong>Channel use</strong>, <strong>Best SNR</strong>, <strong>Uptime</strong> and <strong>Heard</strong>.</p>
-<p>Four keys sit under it:</p>
-<div class="tablewrap"><table class="t"><thead><tr><th>Key</th><th>Shows</th><th>Opens</th></tr></thead><tbody><tr><td><strong>Link</strong></td><td>BLE</td><td>The disconnect question</td></tr><tr><td><strong>Setup</strong></td><td>Node, or a red <strong>Region!</strong></td><td><strong>Node settings</strong></td></tr><tr><td><strong>Bridge</strong></td><td>The bridge&#x27;s state</td><td><strong>Bridge</strong></td></tr><tr><td><strong>GPS</strong></td><td>Fixed, On, Off or None</td><td><strong>Node settings</strong></td></tr></tbody></table></div>
-<h2 id="radio">Radio</h2>
-<p>A row of chips: frequency band, preset, slot, hop limit and power. Underneath is a reminder that every node nearby needs the same region and preset. If the region is missing it says: <strong>No region set: this node won&#x27;t transmit until you pick one.</strong></p>
-<p>Region first, always: <a href="../how-to/set-region.html">set the region</a>. The rest is in <a href="../how-to/meshtastic-radio-settings.html">radio settings</a>.</p>
-<h2 id="heard-nearby">Heard nearby</h2>
-<p>The five nodes heard most recently, with <strong>Direct</strong> or the number of hops, a signal grade and how long ago. <strong>All nodes</strong> opens the full list, where you can search and filter. <strong>Map</strong> shows the ones that share a position.</p>
-<p>Tap any node for its page. There you can message it, <a href="../how-to/traceroute.html">trace the route</a>, star it, add it to <strong>My Mesh</strong>, block it, or remove it from the node&#x27;s list. See <a href="../how-to/find-a-node.html">find a node</a>.</p>
-<h2 id="chats">Chats</h2>
-<p>Your node&#x27;s channels, up to eight, then direct threads. Each channel row says what kind it is:</p>
-<ul><li><strong>Default key · public: everyone on Meshtastic</strong> can read it.</li><li><strong>Private key · only radios with it can read it.</strong></li><li><strong>No key · sent in the clear.</strong></li></ul>
-<h2 id="channels-and-keys">Channels and keys</h2>
-<p>A channel is a name and a key. Everyone with the same pair can read each other. Your node holds one primary channel and up to seven more.</p>
-<ul><li><a href="../how-to/add-meshtastic-channel.html">Add a channel</a> by scanning a Wildcat Mesh code inside the app, or by typing a name and making a key.</li><li><a href="../how-to/share-meshtastic-channel.html">Share a channel</a> with a QR code or link.</li></ul>
-<div class="warn">The app reads and makes its own channel codes only. A channel link or QR code made by another Meshtastic app isn&#x27;t accepted; the app says <strong>That isn&#x27;t a Meshtastic channel link.</strong> And scan channel codes with the scanner in <strong>Node settings</strong>, not with the iPhone Camera.</div>
-<h2 id="manage">Manage</h2>
-<div class="tablewrap"><table class="t"><thead><tr><th>Row</th><th>What it is</th></tr></thead><tbody><tr><td><strong>My Mesh</strong></td><td>The radios you own</td></tr><tr><td><strong>Solo hunt</strong></td><td>Hunt any node by its signal</td></tr><tr><td><strong>Nodes</strong></td><td>Everything your node knows</td></tr><tr><td><strong>Node settings</strong></td><td>Name, radio, role, channels. Reads <strong>Set up this node</strong> while no region is set</td></tr><tr><td><strong>Bridge</strong></td><td>Relay a channel to MeshCore</td></tr><tr><td><strong>RNode console</strong></td><td>For Reticulum radios</td></tr></tbody></table></div>
-<h2 id="node-settings">Node settings</h2>
-<p>Changes are sent to the node over Bluetooth. The app signs in to the node first, sends the change and tells you when it is saved. Radio and role changes restart the node; wait about 20 seconds.</p>
-<ul><li><a href="../how-to/node-name-and-role.html">Name and role</a></li><li><a href="../how-to/set-node-position.html">Position</a></li><li><a href="../how-to/meshtastic-radio-settings.html">Radio settings</a></li><li><a href="../how-to/check-firmware.html">Firmware check</a></li><li><strong>One tap</strong>: <a href="../how-to/make-a-fox.html">make this node the fox</a> or <a href="../how-to/base-station.html">a base station</a></li></ul>
-<p>If a change doesn&#x27;t stick, see <a href="../fix/settings-did-not-save.html">settings did not save</a>.</p>
-<h2 id="firmware">Firmware</h2>
-<p>The app can tell you whether your node&#x27;s firmware is the latest stable release, and how to update it. It doesn&#x27;t install firmware itself.</p>
-<section class="related"><h2 id="related">Related</h2><ul class="rel"><li><a href="../how-to/set-region.html"><span class="kind">How-To</span>How do I set the region on a Meshtastic node?</a></li><li><a href="../how-to/set-up-new-node.html"><span class="kind">How-To</span>How do I set up a brand-new Meshtastic node?</a></li><li><a href="../how-to/add-meshtastic-channel.html"><span class="kind">How-To</span>How do I join or add a Meshtastic channel?</a></li><li><a href="../how-to/node-name-and-role.html"><span class="kind">How-To</span>How do I change my Meshtastic node&#x27;s name or role?</a></li><li><a href="../how-to/meshtastic-radio-settings.html"><span class="kind">How-To</span>How do I change the preset, hop limit or power on a Meshtastic node?</a></li><li><a href="../how-to/traceroute.html"><span class="kind">How-To</span>How do I trace the route to a Meshtastic node?</a></li></ul></section>
-<p class="asof">Checked against Wildcat Mesh 2.0.1 for iPhone. Button and screen names are written as they appear in the app.</p>
-<nav class="prevnext" aria-label="More pages"><a class="pn prev" href="../guide/connect-a-radio.html"><span>Before</span>Connecting a radio</a><a class="pn next" href="../guide/meshcore.html"><span>Next</span>The MeshCore tab and repeaters</a></nav>
-</div>
-</div>
-</article>
-<aside class="getband"><img src="../assets/icon.png" alt="" width="44" height="44" loading="lazy"><p><b>Wildcat Mesh is free on the App Store.</b> No account, no ads. No radio yet? <a href="../how-to/try-without-a-radio.html">Practice mode</a> lets you try it first.</p><a class="badge" href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8"><img src="../assets/badge-black.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a></aside>
-</main>
-<footer>
-<nav class="links" aria-label="Footer"><a href="../">Home</a><a href="https://apps.apple.com/app/apple-store/id6816781840?pt=118946621&ct=site&mt=8">App Store</a><a href="../how-to/">How-To</a><a href="../guide/">User guide</a><a href="../fix/">Troubleshooting</a><a href="../glossary.html">Mesh words</a><a href="../privacy.html">Privacy policy</a><a href="../#source">Source code</a><a href="mailto:redthoroughbreds@gmail.com?subject=Wildcat%20Mesh%20support">Support</a></nav>
-<p class="made">Made by <a href="https://getwithit.io">Seth Egger</a>, an independent developer in Kentucky. Wildcat Mesh is not affiliated with or endorsed by Meshtastic LLC, the Meshtastic project or the MeshCore project.</p>
-<p class="official">Official project sites: <a class="ext" href="https://meshtastic.org/" target="_blank" rel="noopener"><span class="dot mt" aria-hidden="true"></span>Meshtastic</a> <a class="ext" href="https://meshcore.io/" target="_blank" rel="noopener"><span class="dot mc" aria-hidden="true"></span>MeshCore</a> <a class="ext" href="https://reticulum.network/" target="_blank" rel="noopener"><span class="dot rt" aria-hidden="true"></span>Reticulum</a></p>
-<p class="made">Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project. Meshtastic software components are released under various licenses, see GitHub for details. No warranty is provided - use at your own risk.</p>
-<p>Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
-<p>© 2026 Seth Egger</p>
-</footer>
-</div></body></html>
+<link rel="canonical" href="https://wildcatmesh.com/guide/meshtastic">
+<meta http-equiv="refresh" content="0; url=https://wildcatmesh.com/guide/meshtastic">
+<script>location.replace("https://wildcatmesh.com/guide/meshtastic" + location.search + location.hash)</script>
+<style>body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;max-width:34em;margin:16vh auto;padding:0 22px;color:#1c1c1e;background:#f7f6f2}h1{font-size:24px;margin:0 0 10px}a{color:#0a58ca}small{display:block;margin-top:28px;color:#6b6b70;font-size:13px}@media(prefers-color-scheme:dark){body{color:#ececf0;background:#09090b}a{color:#8ab4ff}small{color:#9a9aa2}}</style>
+</head><body>
+<h1>This page has moved</h1>
+<p>The Wildcat Mesh site now lives at wildcatmesh.com. This page is at <a href="https://wildcatmesh.com/guide/meshtastic">wildcatmesh.com/guide/meshtastic</a>.</p>
+<small>Meshtastic® is a registered trademark of Meshtastic LLC. Wildcat Mesh is not affiliated with Meshtastic LLC or the MeshCore project.</small>
+</body></html>
